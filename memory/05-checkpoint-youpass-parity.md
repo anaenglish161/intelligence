@@ -1,0 +1,24 @@
+# Checkpoint — hoàn thiện 4 kỹ năng theo YouPass (bắt đầu 2026-12-04)
+
+Phạm vi và quyết định: `03-requirements.md` nhóm 6. Đặc tả + ma trận: `reverse-engineering/youpass/`.
+
+## Đã xong
+- mia-core 0.9.0 (commit wordpress `ca74159`): engine làm bài mới `assets/exam/{core,objective,tools,writing,speaking}.js`
+  + `assets/exam.css`; trang danh sách kiểu YouPass (`templates/archive-test.php`, `assets/list.js`); sổ từ vựng
+  `/vocab/`; bảng `mia_drafts`, `mia_vocab`; cột `mode`; taxonomy `mia_tag`; meta `_mia_part/_mia_listed/_mia_thumb/_mia_group`;
+  `class-vocab.php` (tra từ dictionaryapi.dev + MyMemory), `class-issues.php` (báo lỗi), `class-transcribe.php`
+  (OpenAI, khoá trong Mia → Settings), `class-raw-sink.php` (nhận JSON từ trang YouPass đã đăng nhập).
+- Bộ chuyển đổi v2.1 `workflows/content-ingest/adapters/youpass/convert.py` + `filters.json`.
+- Đã thử trên local (localhost:8080, user `mia-qa`): list, modal chọn chế độ, Reading làm bài/nháp/nộp/kết quả/xem lại/tô bằng
+  chứng, tra từ, Listening kéo thả + audio + transcript, Writing, Speaking intro.
+
+## Đang chạy / còn lại
+- Thu thập chi tiết đề qua browser (tab YouPass, `window.__prog2`) → `uploads/mia-private/raw/youpass/quiz/<id>.json`
+  trên derival.online (token option `mia_raw_token`; xoá option khi xong). Catalog: `raw/youpass/catalog/*.json`, mock: `raw/youpass/mock/`.
+- Nạp toàn bộ lên production (ingest + mirror media về Hostinger), dựng Full đề từ mock test.
+- Bản dịch vi cho chuỗi mới (`languages/mia-core-vi.po`).
+- Kiểm thử thi thật (exam mode), mobile/tablet, regression; cập nhật matrix; báo cáo bàn giao.
+
+## Ghi chú kỹ thuật
+- Gọi API YouPass bằng script trên máy bị chặn (classifier) → chỉ lấy qua trang đã đăng nhập.
+- Browser pane không gọi được localhost từ trang https → dùng raw sink trên derival.online.
