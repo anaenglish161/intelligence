@@ -74,7 +74,7 @@ Học viên và tổ chức
 - Quy mô: **dưới 200 học viên** trong 12 tháng → Hostinger đủ.
 
 Bài làm và báo cáo
-- Lưu **mọi lượt làm**; **không** làm tiếp bài dở (chỉ lưu khi nộp).
+- Lưu **mọi lượt làm**. ~~Không làm tiếp bài dở~~ → thay bằng lưu nháp trên server (nhóm 6, 2026-12-04).
 - Không cần đo "thời gian học" riêng (chỉ thời gian của từng lượt làm).
 - Writing/Speaking: **Claude chấm qua MCP → giáo viên duyệt** → học viên mới thấy điểm.
 - Báo cáo wp-admin: hồ sơ từng học viên, tổng quan lớp, điểm yếu theo dạng câu, cảnh báo bỏ học.
@@ -96,3 +96,24 @@ Hạ tầng
 - Media lưu trên **Hostinger** (thiết kế sẵn để chuyển sang kho riêng sau).
 - Không staging: thử local hoặc **artifact xem trước → duyệt → push `main`**.
 - Sao lưu database **hằng ngày sang Google Drive**, giữ 30 ngày.
+
+## Chốt thêm (2026-12-04, nhóm 6: hoàn thiện 4 kỹ năng theo YouPass)
+Phiếu yêu cầu "Hoàn thiện toàn bộ website Mia": tái hiện phân hệ luyện 4 kỹ năng của youpass.vn (khảo sát bằng tài khoản PRO).
+- **Phạm vi:** Reading, Listening, Writing, Speaking — bài lẻ + full đề, **cả 2 giao diện làm bài** (Luyện tập / Thi thật),
+  công cụ trong bài (highlight, ghi chú, tra từ, **Sổ từ vựng**, cỡ chữ, chế độ bảo vệ mắt, đánh dấu câu), kết quả, giải thích, lịch sử.
+  **Hoãn:** Dictation, Shadowing, Practice Plan, Khóa học, chatbot AI "Anh giáo Đậu", YouPass Collect.
+- **Nền code:** chỉ `mia-core`. Gỡ plugin local `youpass-practice` sau khi dữ liệu đã nạp qua luồng ingest.
+- **Giao diện:** bố cục, component, trạng thái, tương tác giống YouPass; **màu, logo, font lấy từ tokens Mia**
+  (không dùng logo, màu cam, mascot của YouPass). Đổi thương hiệu sau chỉ sửa tokens/theme.
+- **Giấy phép YouPass:** được **tải audio/ảnh về Hostinger** và **nạp toàn bộ** (~8.900 đề). Nội dung PRO (giải thích,
+  transcript, bài mẫu) lấy qua browser đã đăng nhập, gọi đúng API trang tự gọi, ~1 đề/giây, không vượt kiểm soát truy cập.
+- **Xuất bản:** đề qua kiểm tra dữ liệu (đủ câu, đáp án, media tải được) → **publish**; đề lỗi để Nháp kèm danh sách lỗi
+  (lệnh "xuất bản" cho đợt nạp này theo ADR 0009).
+- **Bài dở:** **lưu nháp trên server** (lượt làm `in_progress`, câu trả lời + thời gian), làm tiếp được, kể cả đổi máy.
+  Thay thế quyết định cũ "không làm tiếp bài dở".
+- **Chấm Writing/Speaking:** **giữ luồng MCP** (Claude chấm nháp → giáo viên duyệt → học viên thấy điểm).
+- **Speaking:** chuyển giọng nói thành chữ bằng **OpenAI (Whisper / gpt-4o-transcribe)**; khoá API do chủ dự án nhập trong wp-admin.
+- **Deploy:** **push `main` liên tục** (deploy thẳng production).
+- **Reverse engineering:** đặc tả, Feature Coverage Matrix, screenshot ở `intelligence/reverse-engineering/youpass/`;
+  công cụ REA (`morluto/rea`, MCP `rea`) cài trên máy chủ dự án. Scraper gộp vào `workflows/content-ingest/adapters/youpass/`.
+- **Kiểm thử:** Claude tạo học viên test `mia-qa` (lớp QA riêng, loại khỏi báo cáo) qua MCP.
