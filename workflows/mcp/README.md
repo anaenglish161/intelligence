@@ -24,7 +24,7 @@ Quyền của Claude = quyền của người bấm Allow (giáo viên chỉ th�
 ## 3. Công cụ
 | Đọc | Ghi |
 |---|---|
-| `mia_list_classes`, `mia_list_students`, `mia_get_student`, `mia_list_attempts`, `mia_get_attempt`, `mia_class_overview`, `mia_weak_types`, `mia_inactive_students`, `mia_grading_queue`, `mia_list_items`, `mia_get_item` | `mia_save_review_draft`, `mia_save_report`, `mia_ingest_item`, `mia_upload_media`, `mia_create_student`, `mia_update_student` |
+| `mia_list_classes`, `mia_list_students`, `mia_get_student`, `mia_list_attempts`, `mia_get_attempt`, `mia_class_overview`, `mia_weak_types`, `mia_inactive_students`, `mia_grading_queue`, `mia_list_items`, `mia_get_item` | `mia_save_review_draft`, `mia_save_report`, `mia_ingest_item`, `mia_publish_items`, `mia_upload_media`, `mia_create_student`, `mia_update_student` |
 
 - Không có công cụ xoá. Mọi lệnh ghi có nhật ký (bảng `wp_mia_data_log`, cột method = `MCP`).
 - Mật khẩu trả về từ `mia_create_student` / `reset_password` chỉ đưa cho admin, không lưu đi đâu khác.

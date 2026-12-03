@@ -1,6 +1,8 @@
 """Validate and upload Mia ingest envelopes (one JSON file per test) to WordPress.
 
-    python ingest.py <folder-or-files> [--site https://derival.online] [--dry-run]
+    python ingest.py <folder-or-files> [--site https://derival.online] [--dry-run] [--publish]
+
+--publish only when the owner's request explicitly says to publish (ADR 0009); otherwise tests stay drafts.
 
 Envelope: {"source": "origin:id", "title", "skill", "program", "kind", "duration_sec", "task", "content": {schema v2}}
 Auth (first that is set):
@@ -28,8 +30,8 @@ def auth_headers():
     return {}
 
 
-def post(site, path, body):
-    req = urllib.request.Request(site.rstrip("/") + "/wp-json/mia-core/v1/" + path, data=json.dumps(body).encode(), method="POST",
+def post(site, path, body=None, method="POST"):
+    req = urllib.request.Request(site.rstrip("/") + "/wp-json/mia-core/v1/" + path, data=None if body is None else json.dumps(body).encode(), method=method,
                                  headers={"Content-Type": "application/json", "User-Agent": "mia-ingest", **auth_headers()})
     try:
         with urllib.request.urlopen(req, timeout=120) as r:
@@ -39,10 +41,12 @@ def post(site, path, body):
 
 
 def main():
+    sys.stdout.reconfigure(encoding="utf-8")  # Vietnamese titles on Windows consoles
     ap = argparse.ArgumentParser()
     ap.add_argument("paths", nargs="+")
     ap.add_argument("--site", default=os.environ.get("MIA_SITE", "https://derival.online"))
     ap.add_argument("--dry-run", action="store_true", help="validate only")
+    ap.add_argument("--publish", action="store_true", help="publish valid tests (only when the owner asked)")
     a = ap.parse_args()
     files = [f for p in a.paths for f in (sorted(Path(p).glob("*.json")) if Path(p).is_dir() else [Path(p)])]
     counts = {"created": 0, "updated": 0, "unchanged": 0, "invalid": 0, "failed": 0}
@@ -56,7 +60,7 @@ def main():
         if a.dry_run:
             print(f"ok      {f.name}")
             continue
-        res = post(a.site, "ingest", env)
+        res = post(a.site, "ingest", {**env, "publish": a.publish})
         if "result" in res:
             counts[res["result"]] += 1
             print(f"{res['result']:9} {env['source']:20} item {res['item_id']} [{res['status']}] {res.get('preview') or ''}")

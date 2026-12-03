@@ -62,7 +62,7 @@
 
 ## Chốt thêm (2026-12-03, nhóm 5: nhân rộng — học viên, nhập liệu, MCP)
 Nguồn và phạm vi
-- Nguồn YouPass cho học viên thật: **chưa chốt** (cần giấy phép/thoả thuận). Dữ liệu cào chỉ dùng làm mẫu (local / thử nghiệm) cho tới khi có quyết định.
+- Nguồn YouPass: **đã có giấy phép** (2026-12-03). Lấy trực tiếp từ API YouPass hoặc trình duyệt đã đăng nhập; dữ liệu cào trên ổ D chỉ để thử, không thuộc luồng vận hành.
 - Đợt đầu chỉ làm giao diện **IELTS**. Database thiết kế chung cho mọi chương trình (Starters/Movers/Flyers, KET/PET, tiếng Trung HSK/YCT…).
 - Loại nội dung: chỉ đề luyện thi như YouPass; bài học, video, flashcard, bài tập giao về làm sau.
 - Đổi CPT `mia_test` → **`mia_item`**, thêm phân loại Chương trình / Cấp độ / Ngôn ngữ đích (URL `/tests/`, `/test/...` giữ nguyên).
@@ -88,8 +88,9 @@ MCP / Claude
 
 Nhập nội dung
 - Luồng nhập chung, mỗi nguồn một adapter. Đợt đầu: Claude đọc tài liệu (PDF/Word/ảnh), Excel/Google Sheets mẫu, dữ liệu đã cào trên máy (chỉ làm mẫu).
-- Đề mới vào ở trạng thái **Nháp, admin duyệt**. Sửa đề đã có người làm → **tạo phiên bản mới, giữ kết quả cũ**.
+- Đề mới mặc định **Nháp**; chỉ xuất bản khi câu yêu cầu của chủ dự án nói "xuất bản" (ADR 0009). Sửa đề đã có người làm → **tạo phiên bản mới, giữ kết quả cũ**.
 - Workflow nhập liệu viết rõ trong `intelligence` (chạy được trên phiên Claude cloud).
+- Vận hành bằng **một yêu cầu trên claude.ai** (claude.ai/code hoặc chat + Claude in Chrome), không cần máy desktop; Claude ghi bằng user `mia_agent` riêng (ADR 0009, `workflows/cloud-ops/`).
 
 Hạ tầng
 - Media lưu trên **Hostinger** (thiết kế sẵn để chuyển sang kho riêng sau).

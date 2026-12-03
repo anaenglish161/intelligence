@@ -30,8 +30,10 @@ Repo này là nguồn sự thật cho AI khi làm việc với các repo của `
 | `grading/` | Claude chấm nháp Writing/Speaking qua MCP |
 | `reports/` | Viết báo cáo đánh giá học viên |
 | `mcp/` | Kết nối Claude Code / cloud / claude.ai với site |
+| `cloud-ops/` | Vận hành bằng một yêu cầu trên claude.ai (môi trường cloud, YouPass, xuất bản) |
 | `google-sync/` | Đồng bộ Google Sheets + sao lưu Drive (Apps Script) |
 
 ## Skills
+- `.claude/skills/content-sync/`: **một yêu cầu → đề lên site** (YouPass, tài liệu, Sheets). Đọc khi được bảo nạp/đồng bộ/xuất bản đề.
 - `skills/wordpress-data/`: đọc/sửa dữ liệu trên derival.online (SQL, file, media, options) qua Mia Data API.
   Khi được giao việc với dữ liệu trên site đang chạy, đọc `SKILL.md` trước.
