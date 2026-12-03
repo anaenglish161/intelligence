@@ -59,3 +59,39 @@
 - Được đưa **dữ liệu cào từ youpass.vn** (mẫu nhỏ, khoảng 5 đề mỗi kỹ năng) lên derival.online để thử luồng WordPress ↔ GitHub và thiết kế UI/UX.
 - Đề mẫu là post `mia_test` (slug `yp-<id>`, meta `_mia_source = youpass:<id>`), trạng thái **private**. Công cụ: `youpass/to_mia.py` (trên máy chủ dự án, không nằm trong repo).
 - Audio/ảnh của đề mẫu vẫn trỏ về `cms.youpass.vn`, chưa tải lên Hostinger.
+
+## Chốt thêm (2026-12-03, nhóm 5: nhân rộng — học viên, nhập liệu, MCP)
+Nguồn và phạm vi
+- Nguồn YouPass cho học viên thật: **chưa chốt** (cần giấy phép/thoả thuận). Dữ liệu cào chỉ dùng làm mẫu (local / thử nghiệm) cho tới khi có quyết định.
+- Đợt đầu chỉ làm giao diện **IELTS**. Database thiết kế chung cho mọi chương trình (Starters/Movers/Flyers, KET/PET, tiếng Trung HSK/YCT…).
+- Loại nội dung: chỉ đề luyện thi như YouPass; bài học, video, flashcard, bài tập giao về làm sau.
+- Đổi CPT `mia_test` → **`mia_item`**, thêm phân loại Chương trình / Cấp độ / Ngôn ngữ đích (URL `/tests/`, `/test/...` giữ nguyên).
+
+Học viên và tổ chức
+- Tài khoản: **admin cấp** (lẻ + hàng loạt) **và tự đăng ký**; tự đăng ký **không cần email**, **chờ admin duyệt**. Quên mật khẩu (không email) → admin đặt lại.
+- Vai trò: admin, **giáo viên**, học viên; có **Lớp học**, giáo viên chỉ xem/chấm học viên lớp mình. Không phụ huynh, không thời hạn tài khoản.
+- Hồ sơ học viên: họ tên, ngày sinh, giới tính (+ tên đăng nhập, lớp).
+- Quy mô: **dưới 200 học viên** trong 12 tháng → Hostinger đủ.
+
+Bài làm và báo cáo
+- Lưu **mọi lượt làm**; **không** làm tiếp bài dở (chỉ lưu khi nộp).
+- Không cần đo "thời gian học" riêng (chỉ thời gian của từng lượt làm).
+- Writing/Speaking: **Claude chấm qua MCP → giáo viên duyệt** → học viên mới thấy điểm.
+- Báo cáo wp-admin: hồ sơ từng học viên, tổng quan lớp, điểm yếu theo dạng câu, cảnh báo bỏ học.
+- Xuất dữ liệu: Excel, CSV, JSON, đồng bộ Google Sheets tự động.
+
+MCP / Claude
+- Dùng từ Claude Code/desktop, claude.ai (custom connector, cần OAuth) và phiên Claude trên cloud.
+- Claude **thấy đầy đủ** hồ sơ học viên (họ tên, ngày sinh, giới tính).
+- Claude được **ghi**: điểm chấm nháp + nhận xét, báo cáo đánh giá, nhập đề mới (dạng Nháp), **quản lý tài khoản**. Mọi lần ghi phải có nhật ký.
+- Mia Data API: **luôn bật** (quyết định của chủ dự án).
+
+Nhập nội dung
+- Luồng nhập chung, mỗi nguồn một adapter. Đợt đầu: Claude đọc tài liệu (PDF/Word/ảnh), Excel/Google Sheets mẫu, dữ liệu đã cào trên máy (chỉ làm mẫu).
+- Đề mới vào ở trạng thái **Nháp, admin duyệt**. Sửa đề đã có người làm → **tạo phiên bản mới, giữ kết quả cũ**.
+- Workflow nhập liệu viết rõ trong `intelligence` (chạy được trên phiên Claude cloud).
+
+Hạ tầng
+- Media lưu trên **Hostinger** (thiết kế sẵn để chuyển sang kho riêng sau).
+- Không staging: thử local hoặc **artifact xem trước → duyệt → push `main`**.
+- Sao lưu database **hằng ngày sang Google Drive**, giữ 30 ngày.
