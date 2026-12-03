@@ -31,3 +31,9 @@
 - File audio (đề Listening, bài ghi âm Speaking): **lưu trên Hostinger** (thư viện media / uploads). Cần theo dõi dung lượng.
 - Đăng nhập: **email + mật khẩu** (trang riêng, không dùng wp-login) và **Google**.
 - Ngôn ngữ giao diện: **song ngữ Việt / Anh ngay từ đầu**, có nút chuyển. Đề thi bằng tiếng Anh.
+
+## Chốt thêm (2026-12-03, nhóm 3: làm bài và soạn đề)
+- Dạng đề: **luyện từng phần (quiz)**, **đề full (mock test)**, **luyện theo dạng câu hỏi**.
+- Công cụ khi làm bài: **đồng hồ đếm ngược, tự nộp khi hết giờ**; **highlight và ghi chú**; **tra từ và sổ từ vựng**; **đánh dấu câu để xem lại**.
+- Kết quả: **điểm và band**; **giải thích từng câu** (song ngữ, tô sáng đoạn chứa thông tin); **thống kê tiến bộ**; **cho làm lại, lưu lịch sử**.
+- Soạn đề: **form trực quan trong wp-admin** và **nhập hàng loạt từ file** (mẫu Excel/Sheets).
