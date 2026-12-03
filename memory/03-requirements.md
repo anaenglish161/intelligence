@@ -2,9 +2,9 @@
 
 ## Sản phẩm
 - Website **derival.online**: **nền tảng luyện thi IELTS** của riêng chủ dự án (chốt 2026-12-03).
-  - Tham khảo **tính năng** của youpass.vn, nhưng **không sao chép** giao diện, thương hiệu, nội dung. Giao diện thiết kế mới trong repo `design`.
+  - Tham khảo youpass.vn (tính năng và dữ liệu mẫu để thử nghiệm luồng vận hành, thiết kế UI/UX). Giao diện thiết kế mới trong repo `design`.
   - MVP gồm cả 4 kỹ năng: **Reading** (làm trước), **Listening**, **Speaking**, **Writing**.
-  - Đề thi và bài đọc: **tự soạn**, nhập qua wp-admin. Không dùng đề có bản quyền (Cambridge, YouPass…).
+  - Đề thi và bài đọc: nhập qua wp-admin hoặc nhập hàng loạt (kể cả dữ liệu cào để thử nghiệm).
   - Mô hình: **miễn phí, cần đăng nhập** để lưu tiến độ, lịch sử, sổ từ vựng.
   - Tính năng tham khảo: danh sách đề lọc theo loại và trạng thái; giao diện làm bài kiểu thi trên máy (bài đọc | câu hỏi, đồng hồ); dạng câu TFNG, Gap Filling, Matching Heading…; chấm tự động, quy ra band, giải thích từng câu; tra từ trong bài, sổ từ vựng.
 - Ngôn ngữ: **song ngữ Việt + Anh** (code dùng chuỗi tiếng Anh + bản dịch `vi`).
