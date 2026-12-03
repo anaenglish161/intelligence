@@ -1,0 +1,170 @@
+{
+ "source": "mia:listening-bicycle-history",
+ "title": "Listening – A short history of the bicycle (lecture)",
+ "skill": "listening",
+ "program": "academic",
+ "kind": "practice",
+ "duration_sec": 600,
+ "task": "",
+ "content": {
+  "schema_version": 2,
+  "sections": [
+   {
+    "key": "p1",
+    "title": "A short history of the bicycle (lecture)",
+    "blocks": [
+     {
+      "type": "audio",
+      "url": "https://derival.online/wp-content/uploads/2026/12/listening-bicycle-history.mp3",
+      "transcript_html": "<p>Today I&#x27;m going to talk about the early history of the bicycle. The first machine that we might recognise as a bicycle appeared in Germany in eighteen seventeen. It was invented by Karl Drais, and it had two wheels but no pedals. Riders pushed themselves along with their feet, and because of this it was sometimes called a running machine. It was made almost entirely of wood, which made it quite heavy.</p><p>In the eighteen sixties, pedals were attached directly to the front wheel. These machines were popular in France, but they were very uncomfortable to ride on the stone streets of the time, and people gave them the nickname boneshaker.</p><p>To go faster, manufacturers then made the front wheel bigger and bigger. This led to the penny-farthing in the eighteen seventies. It was fast, but it was also dangerous, because riders sat very high and could easily fall forwards. For this reason it was mainly ridden by young men.</p><p>The big change came in eighteen eighty-five with the so-called safety bicycle, designed in England by John Kemp Starley. It had two wheels of the same size and a chain that connected the pedals to the back wheel. A few years later, air-filled tyres were added, which made cycling much more comfortable.</p><p>The safety bicycle was cheap enough for ordinary workers, and it gave many women a new sense of freedom, because they could travel independently. In fact, the bicycle even influenced fashion, as women began to wear shorter skirts and looser clothing for riding.</p>",
+      "media": 47
+     }
+    ],
+    "groups": [
+     {
+      "key": "g1",
+      "interaction": "gap",
+      "question_type": "note_completion",
+      "title": "Questions 31–40",
+      "instructions_html": "<p>Complete the notes below. Write <b>ONE WORD AND/OR A NUMBER</b> for each answer.</p>",
+      "content_html": "<h4>The early bicycle</h4><p><b>Drais's machine</b></p><ul><li>appeared in Germany in <span class=\"mia-gap\" data-q=\"q31\"></span></li><li>had two wheels but no <span class=\"mia-gap\" data-q=\"q32\"></span></li><li>known as a running <span class=\"mia-gap\" data-q=\"q33\"></span></li><li>heavy because it was made of <span class=\"mia-gap\" data-q=\"q34\"></span></li></ul><p><b>1860s</b></p><ul><li>popular in <span class=\"mia-gap\" data-q=\"q35\"></span>; very uncomfortable, so called the <span class=\"mia-gap\" data-q=\"q36\"></span></li></ul><p><b>Penny-farthing (1870s)</b></p><ul><li>fast but dangerous; mainly ridden by young <span class=\"mia-gap\" data-q=\"q37\"></span></li></ul><p><b>Safety bicycle (1885)</b></p><ul><li>a chain connected the pedals to the <span class=\"mia-gap\" data-q=\"q38\"></span> wheel</li><li>later, air-filled <span class=\"mia-gap\" data-q=\"q39\"></span> were added</li><li>social impact: freedom for women; even changed <span class=\"mia-gap\" data-q=\"q40\"></span></li></ul>",
+      "options": [],
+      "questions": [
+       {
+        "key": "q31",
+        "number": 31,
+        "prompt_html": "",
+        "answer": [
+         "1817"
+        ],
+        "explanation": {
+         "vi": "\"appeared in Germany in eighteen seventeen\".",
+         "en": ""
+        }
+       },
+       {
+        "key": "q32",
+        "number": 32,
+        "prompt_html": "",
+        "answer": [
+         "pedals"
+        ],
+        "explanation": {
+         "vi": "\"it had two wheels but no pedals\".",
+         "en": ""
+        }
+       },
+       {
+        "key": "q33",
+        "number": 33,
+        "prompt_html": "",
+        "answer": [
+         "machine"
+        ],
+        "explanation": {
+         "vi": "\"it was sometimes called a running machine\".",
+         "en": ""
+        }
+       },
+       {
+        "key": "q34",
+        "number": 34,
+        "prompt_html": "",
+        "answer": [
+         "wood"
+        ],
+        "explanation": {
+         "vi": "\"made almost entirely of wood, which made it quite heavy\".",
+         "en": ""
+        }
+       },
+       {
+        "key": "q35",
+        "number": 35,
+        "prompt_html": "",
+        "answer": [
+         "France"
+        ],
+        "explanation": {
+         "vi": "\"These machines were popular in France\".",
+         "en": ""
+        }
+       },
+       {
+        "key": "q36",
+        "number": 36,
+        "prompt_html": "",
+        "answer": [
+         "boneshaker"
+        ],
+        "accept": [
+         "bone-shaker",
+         "bone shaker"
+        ],
+        "explanation": {
+         "vi": "\"people gave them the nickname boneshaker\".",
+         "en": ""
+        }
+       },
+       {
+        "key": "q37",
+        "number": 37,
+        "prompt_html": "",
+        "answer": [
+         "men"
+        ],
+        "explanation": {
+         "vi": "\"it was mainly ridden by young men\".",
+         "en": ""
+        }
+       },
+       {
+        "key": "q38",
+        "number": 38,
+        "prompt_html": "",
+        "answer": [
+         "back"
+        ],
+        "accept": [
+         "rear"
+        ],
+        "explanation": {
+         "vi": "\"a chain that connected the pedals to the back wheel\".",
+         "en": ""
+        }
+       },
+       {
+        "key": "q39",
+        "number": 39,
+        "prompt_html": "",
+        "answer": [
+         "tyres"
+        ],
+        "accept": [
+         "tires"
+        ],
+        "explanation": {
+         "vi": "\"air-filled tyres were added\".",
+         "en": ""
+        }
+       },
+       {
+        "key": "q40",
+        "number": 40,
+        "prompt_html": "",
+        "answer": [
+         "fashion"
+        ],
+        "explanation": {
+         "vi": "\"the bicycle even influenced fashion\".",
+         "en": ""
+        }
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "extra": {}
+ }
+}

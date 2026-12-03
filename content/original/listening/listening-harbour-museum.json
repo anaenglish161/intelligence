@@ -1,0 +1,246 @@
+{
+ "source": "mia:listening-harbour-museum",
+ "title": "Listening – A tour of the Harbour Museum",
+ "skill": "listening",
+ "program": "academic",
+ "kind": "practice",
+ "duration_sec": 600,
+ "task": "",
+ "content": {
+  "schema_version": 2,
+  "sections": [
+   {
+    "key": "p1",
+    "title": "A tour of the Harbour Museum",
+    "blocks": [
+     {
+      "type": "audio",
+      "url": "https://derival.online/wp-content/uploads/2026/12/listening-harbour-museum.mp3",
+      "transcript_html": "<p>Good morning, everyone, and welcome to the Harbour Museum. My name is Peter and I&#x27;ll be your guide today. Before we start, a few practical points.</p><p>The museum has three floors. On the ground floor you&#x27;ll find the shop and the café, which serves lunch from twelve until two thirty. The main exhibition about the history of the port is on the first floor, and the second floor is used for temporary exhibitions. At the moment there&#x27;s an exhibition of old maps, which closes at the end of this month.</p><p>Photography is allowed everywhere except in the map exhibition, because strong light can damage the paper. Please also leave large bags in the lockers next to the main entrance. They cost one pound, but you get the coin back when you open the locker again.</p><p>Our tour today will last about ninety minutes. We&#x27;ll begin with the model of the old harbour, which shows the port as it looked around eighteen fifty. Then we&#x27;ll move on to the ships room, where you can see the engine of a steam boat. That&#x27;s the favourite part for most children. The tour finishes in the education centre, where you can try on sailors&#x27; clothes.</p><p>If you&#x27;d like to explore further after the tour, I recommend the lighthouse just outside the museum. It&#x27;s open in the afternoons only, and tickets are sold at the museum desk, not at the lighthouse itself. Right, let&#x27;s get started.</p>",
+      "media": 48
+     }
+    ],
+    "groups": [
+     {
+      "key": "g1",
+      "interaction": "choice",
+      "question_type": "mcq",
+      "title": "Questions 11–15",
+      "instructions_html": "<p>Choose the correct letter, <b>A, B</b> or <b>C</b>.</p>",
+      "options": [],
+      "questions": [
+       {
+        "key": "q11",
+        "number": 11,
+        "prompt_html": "The café serves lunch until",
+        "options": [
+         {
+          "key": "A",
+          "html": "12.00."
+         },
+         {
+          "key": "B",
+          "html": "2.30."
+         },
+         {
+          "key": "C",
+          "html": "3.00."
+         }
+        ],
+        "answer": [
+         "B"
+        ],
+        "explanation": {
+         "vi": "\"serves lunch from twelve until two thirty\".",
+         "en": ""
+        }
+       },
+       {
+        "key": "q12",
+        "number": 12,
+        "prompt_html": "The temporary exhibition is about",
+        "options": [
+         {
+          "key": "A",
+          "html": "ships."
+         },
+         {
+          "key": "B",
+          "html": "old maps."
+         },
+         {
+          "key": "C",
+          "html": "the history of the port."
+         }
+        ],
+        "answer": [
+         "B"
+        ],
+        "explanation": {
+         "vi": "Tầng 2 dành cho triển lãm tạm thời: \"an exhibition of old maps\". Lịch sử cảng là triển lãm chính ở tầng 1.",
+         "en": ""
+        }
+       },
+       {
+        "key": "q13",
+        "number": 13,
+        "prompt_html": "Photography is not allowed in the map exhibition because",
+        "options": [
+         {
+          "key": "A",
+          "html": "the maps are very valuable."
+         },
+         {
+          "key": "B",
+          "html": "light can damage the paper."
+         },
+         {
+          "key": "C",
+          "html": "it disturbs other visitors."
+         }
+        ],
+        "answer": [
+         "B"
+        ],
+        "explanation": {
+         "vi": "\"because strong light can damage the paper\".",
+         "en": ""
+        }
+       },
+       {
+        "key": "q14",
+        "number": 14,
+        "prompt_html": "What does the guide say about the lockers?",
+        "options": [
+         {
+          "key": "A",
+          "html": "Visitors get their money back."
+         },
+         {
+          "key": "B",
+          "html": "They cost two pounds."
+         },
+         {
+          "key": "C",
+          "html": "They are on the first floor."
+         }
+        ],
+        "answer": [
+         "A"
+        ],
+        "explanation": {
+         "vi": "\"They cost one pound, but you get the coin back\" – tủ ở cạnh lối vào chính.",
+         "en": ""
+        }
+       },
+       {
+        "key": "q15",
+        "number": 15,
+        "prompt_html": "How long will the tour last?",
+        "options": [
+         {
+          "key": "A",
+          "html": "about 60 minutes"
+         },
+         {
+          "key": "B",
+          "html": "about 90 minutes"
+         },
+         {
+          "key": "C",
+          "html": "about two hours"
+         }
+        ],
+        "answer": [
+         "B"
+        ],
+        "explanation": {
+         "vi": "\"Our tour today will last about ninety minutes.\"",
+         "en": ""
+        }
+       }
+      ]
+     },
+     {
+      "key": "g2",
+      "interaction": "gap",
+      "question_type": "gap_fill",
+      "title": "Questions 16–20",
+      "instructions_html": "<p>Complete the sentences below. Write <b>ONE WORD AND/OR A NUMBER</b> for each answer.</p>",
+      "content_html": "<p>16. The model shows the harbour as it looked around <span class=\"mia-gap\" data-q=\"q16\"></span>.</p><p>17. In the ships room, visitors can see the <span class=\"mia-gap\" data-q=\"q17\"></span> of a steam boat.</p><p>18. In the education centre, visitors can try on sailors' <span class=\"mia-gap\" data-q=\"q18\"></span>.</p><p>19. The lighthouse is open in the <span class=\"mia-gap\" data-q=\"q19\"></span> only.</p><p>20. Tickets for the lighthouse are sold at the museum <span class=\"mia-gap\" data-q=\"q20\"></span>.</p>",
+      "options": [],
+      "questions": [
+       {
+        "key": "q16",
+        "number": 16,
+        "prompt_html": "",
+        "answer": [
+         "1850"
+        ],
+        "accept": [
+         "eighteen fifty"
+        ],
+        "explanation": {
+         "vi": "\"shows the port as it looked around eighteen fifty\".",
+         "en": ""
+        }
+       },
+       {
+        "key": "q17",
+        "number": 17,
+        "prompt_html": "",
+        "answer": [
+         "engine"
+        ],
+        "explanation": {
+         "vi": "\"you can see the engine of a steam boat\".",
+         "en": ""
+        }
+       },
+       {
+        "key": "q18",
+        "number": 18,
+        "prompt_html": "",
+        "answer": [
+         "clothes"
+        ],
+        "explanation": {
+         "vi": "\"where you can try on sailors' clothes\".",
+         "en": ""
+        }
+       },
+       {
+        "key": "q19",
+        "number": 19,
+        "prompt_html": "",
+        "answer": [
+         "afternoons"
+        ],
+        "accept": [
+         "afternoon"
+        ],
+        "explanation": {
+         "vi": "\"It's open in the afternoons only\".",
+         "en": ""
+        }
+       },
+       {
+        "key": "q20",
+        "number": 20,
+        "prompt_html": "",
+        "answer": [
+         "desk"
+        ],
+        "explanation": {
+         "vi": "\"tickets are sold at the museum desk, not at the lighthouse itself\".",
+         "en": ""
+        }
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "extra": {}
+ }
+}

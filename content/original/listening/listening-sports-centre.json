@@ -1,0 +1,185 @@
+{
+ "source": "mia:listening-sports-centre",
+ "title": "Listening – Joining a sports centre",
+ "skill": "listening",
+ "program": "academic",
+ "kind": "practice",
+ "duration_sec": 600,
+ "task": "",
+ "content": {
+  "schema_version": 2,
+  "sections": [
+   {
+    "key": "p1",
+    "title": "Joining a sports centre",
+    "blocks": [
+     {
+      "type": "audio",
+      "url": "https://derival.online/wp-content/uploads/2026/12/listening-sports-centre.mp3",
+      "transcript_html": "<p><b>Woman:</b> Good morning, Riverside Sports Centre. How can I help you?</p><p><b>Man:</b> Hi, I&#x27;d like to find out about joining the centre. I&#x27;ve just moved to the area.</p><p><b>Woman:</b> Of course. Can I start by taking your name?</p><p><b>Man:</b> Yes, it&#x27;s Daniel Harper. That&#x27;s H, A, R, P, E, R.</p><p><b>Woman:</b> Thank you, Mr Harper. And what&#x27;s your address?</p><p><b>Man:</b> Forty-two Elm Road. That&#x27;s E, L, M.</p><p><b>Woman:</b> Great. Now, we have two types of membership. The basic one costs twenty-five pounds a month and lets you use the gym and the swimming pool.</p><p><b>Man:</b> What about classes?</p><p><b>Woman:</b> For classes you&#x27;d need the standard membership, which is thirty-eight pounds a month. That includes yoga, cycling and dance.</p><p><b>Man:</b> I think the standard one sounds best. Is there a joining fee?</p><p><b>Woman:</b> Normally there&#x27;s a fee of twenty pounds, but this month it&#x27;s free for new members.</p><p><b>Man:</b> That&#x27;s good. When is the centre open?</p><p><b>Woman:</b> From Monday to Friday we open at six thirty in the morning and close at ten in the evening. At weekends we open at eight.</p><p><b>Man:</b> And is there anywhere to park?</p><p><b>Woman:</b> Yes, there&#x27;s a car park behind the building. It&#x27;s free for members, but you need to show your card.</p><p><b>Man:</b> Fine. What do I need to bring when I come in to sign up?</p><p><b>Woman:</b> Just some photo identification, like a passport or a driving licence. We take the photo for your membership card here, so you don&#x27;t need to bring one.</p><p><b>Man:</b> Okay. Could I come in on Thursday?</p><p><b>Woman:</b> Thursday is fine. Ask for Sophie at reception. That&#x27;s S, O, P, H, I, E. She&#x27;ll show you around.</p><p><b>Man:</b> Thanks very much. See you on Thursday.</p>",
+      "media": 49
+     }
+    ],
+    "groups": [
+     {
+      "key": "g1",
+      "interaction": "gap",
+      "question_type": "note_completion",
+      "title": "Questions 1–10",
+      "instructions_html": "<p>Complete the notes below. Write <b>ONE WORD AND/OR A NUMBER</b> for each answer.</p>",
+      "content_html": "<h4>Riverside Sports Centre – new member</h4><ul><li>Name: Daniel <span class=\"mia-gap\" data-q=\"q1\"></span></li><li>Address: 42 <span class=\"mia-gap\" data-q=\"q2\"></span> Road</li><li>Basic membership: £<span class=\"mia-gap\" data-q=\"q3\"></span> per month (gym and pool)</li><li>Standard membership includes yoga, cycling and <span class=\"mia-gap\" data-q=\"q4\"></span></li><li>Standard membership costs £<span class=\"mia-gap\" data-q=\"q5\"></span> per month</li><li>Joining fee this month: <span class=\"mia-gap\" data-q=\"q6\"></span></li><li>Opens on weekdays at <span class=\"mia-gap\" data-q=\"q7\"></span> a.m.</li><li>Opens at weekends at <span class=\"mia-gap\" data-q=\"q8\"></span> a.m.</li><li>Bring photo <span class=\"mia-gap\" data-q=\"q9\"></span></li><li>On Thursday, ask for <span class=\"mia-gap\" data-q=\"q10\"></span> at reception</li></ul>",
+      "options": [],
+      "questions": [
+       {
+        "key": "q1",
+        "number": 1,
+        "prompt_html": "",
+        "answer": [
+         "Harper"
+        ],
+        "explanation": {
+         "vi": "Người gọi đánh vần H-A-R-P-E-R.",
+         "en": ""
+        }
+       },
+       {
+        "key": "q2",
+        "number": 2,
+        "prompt_html": "",
+        "answer": [
+         "Elm"
+        ],
+        "explanation": {
+         "vi": "\"Forty-two Elm Road. That's E, L, M.\"",
+         "en": ""
+        }
+       },
+       {
+        "key": "q3",
+        "number": 3,
+        "prompt_html": "",
+        "answer": [
+         "25"
+        ],
+        "accept": [
+         "twenty-five",
+         "twenty five"
+        ],
+        "explanation": {
+         "vi": "\"The basic one costs twenty-five pounds a month\".",
+         "en": ""
+        }
+       },
+       {
+        "key": "q4",
+        "number": 4,
+        "prompt_html": "",
+        "answer": [
+         "dance"
+        ],
+        "explanation": {
+         "vi": "\"That includes yoga, cycling and dance.\"",
+         "en": ""
+        }
+       },
+       {
+        "key": "q5",
+        "number": 5,
+        "prompt_html": "",
+        "answer": [
+         "38"
+        ],
+        "accept": [
+         "thirty-eight",
+         "thirty eight"
+        ],
+        "explanation": {
+         "vi": "\"the standard membership, which is thirty-eight pounds a month\".",
+         "en": ""
+        }
+       },
+       {
+        "key": "q6",
+        "number": 6,
+        "prompt_html": "",
+        "answer": [
+         "free"
+        ],
+        "accept": [
+         "0",
+         "nothing"
+        ],
+        "explanation": {
+         "vi": "Bình thường 20 bảng, nhưng \"this month it's free for new members\".",
+         "en": ""
+        }
+       },
+       {
+        "key": "q7",
+        "number": 7,
+        "prompt_html": "",
+        "answer": [
+         "6.30"
+        ],
+        "accept": [
+         "6:30",
+         "six thirty",
+         "half past six"
+        ],
+        "explanation": {
+         "vi": "\"From Monday to Friday we open at six thirty in the morning\".",
+         "en": ""
+        }
+       },
+       {
+        "key": "q8",
+        "number": 8,
+        "prompt_html": "",
+        "answer": [
+         "8"
+        ],
+        "accept": [
+         "eight",
+         "8.00",
+         "8:00"
+        ],
+        "explanation": {
+         "vi": "\"At weekends we open at eight.\"",
+         "en": ""
+        }
+       },
+       {
+        "key": "q9",
+        "number": 9,
+        "prompt_html": "",
+        "answer": [
+         "identification"
+        ],
+        "accept": [
+         "ID"
+        ],
+        "explanation": {
+         "vi": "\"Just some photo identification\" – không cần mang ảnh vì trung tâm chụp tại chỗ.",
+         "en": ""
+        }
+       },
+       {
+        "key": "q10",
+        "number": 10,
+        "prompt_html": "",
+        "answer": [
+         "Sophie"
+        ],
+        "explanation": {
+         "vi": "\"Ask for Sophie at reception. That's S, O, P, H, I, E.\"",
+         "en": ""
+        }
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "extra": {}
+ }
+}
