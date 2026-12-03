@@ -94,6 +94,8 @@ def main():
     a = ap.parse_args()
 
     have = {} if a.dry_run else post(a.site, "ingest/sources?prefix=youpass:", method="GET")
+    if have == []:  # PHP encodes an empty map as []
+        have = {}
     if "error" in have:
         sys.exit(f"site refused: {have}")
     rows = todo(catalog(), have, a)
