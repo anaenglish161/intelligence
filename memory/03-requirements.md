@@ -1,13 +1,15 @@
 # Yêu cầu đã chốt (2026-12-03)
 
 ## Sản phẩm
-- Website **derival.online**: lĩnh vực **giáo dục / khoá học**.
+- Website **derival.online**: **nền tảng luyện thi IELTS** của riêng chủ dự án (chốt 2026-12-03).
+  - Tham khảo **tính năng** của youpass.vn, nhưng **không sao chép** giao diện, thương hiệu, nội dung. Giao diện thiết kế mới trong repo `design`.
+  - MVP gồm cả 4 kỹ năng: **Reading** (làm trước), **Listening**, **Speaking**, **Writing**.
+  - Đề thi và bài đọc: **tự soạn**, nhập qua wp-admin. Không dùng đề có bản quyền (Cambridge, YouPass…).
+  - Mô hình: **miễn phí, cần đăng nhập** để lưu tiến độ, lịch sử, sổ từ vựng.
+  - Tính năng tham khảo: danh sách đề lọc theo loại và trạng thái; giao diện làm bài kiểu thi trên máy (bài đọc | câu hỏi, đồng hồ); dạng câu TFNG, Gap Filling, Matching Heading…; chấm tự động, quy ra band, giải thích từng câu; tra từ trong bài, sổ từ vựng.
 - Ngôn ngữ: **song ngữ Việt + Anh** (code dùng chuỗi tiếng Anh + bản dịch `vi`).
-- Plugin `mia-core` sẽ quản lý:
-  - Khoá học và bài học
-  - Học viên và tiến độ học
-  - Thanh toán / đơn hàng
-  (Bản hiện tại chỉ để test deploy, chưa có các tính năng này.)
+- Plugin `mia-core` sẽ quản lý: đề thi và câu hỏi, học viên, lượt làm bài và tiến độ, sổ từ vựng.
+  Thanh toán **tạm hoãn** vì MVP miễn phí. (Bản hiện tại chỉ để test deploy.)
 
 ## Kỹ thuật
 - Theme: **mia-theme**, kiểu **classic** (PHP template).
