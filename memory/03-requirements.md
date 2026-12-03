@@ -47,3 +47,10 @@
   - Còn thiếu: logo SVG/PNG nền trong suốt, bản ngang, bản icon (favicon).
 - Phong cách: **tươi sáng, trẻ trung** (màu nổi, bo góc, minh hoạ).
 - Thiết bị: **máy tính và điện thoại ngang nhau**; giao diện làm bài phải thoải mái trên cả hai.
+
+## Chốt thêm (2026-12-03, Mia Data API)
+- Plugin có **REST API toàn quyền** đọc/sửa/xóa dữ liệu: SQL **không giới hạn**, mọi file trong **toàn bộ `wp-content`**, options, meta.
+- Xác thực: **API key riêng của plugin** (header `X-Mia-Api-Key`), tạo/thu hồi trong wp-admin → Công cụ → Mia Data API.
+- An toàn: **nhật ký**, **tự sao lưu trước khi sửa/xóa** (giữ **7 ngày**), **công tắc bật/tắt** (mặc định tắt).
+- Nằm trong **`mia-core`** (không tách plugin riêng). Skill và tài liệu ở `intelligence/skills/wordpress-data/`.
+- Chi tiết: ADR `decisions/0006-data-api.md`.

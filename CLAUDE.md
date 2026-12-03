@@ -19,6 +19,10 @@ Repo này là nguồn sự thật cho AI khi làm việc với các repo của `
 ## Bản đồ repo
 | Repo | Nội dung |
 |---|---|
-| `intelligence` | memory, quy ước, ADR |
+| `intelligence` | memory, quy ước, ADR, skills |
 | `design` | system design, kiến trúc, design tokens |
 | `wordpress` | `wp-content/themes/mia-theme`, `wp-content/plugins/mia-core`, workflow deploy |
+
+## Skills
+- `skills/wordpress-data/`: đọc/sửa dữ liệu trên derival.online (SQL, file, media, options) qua Mia Data API.
+  Khi được giao việc với dữ liệu trên site đang chạy, đọc `SKILL.md` trước.
