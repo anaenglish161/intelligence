@@ -14,6 +14,8 @@ và trên máy local.
 | kỹ năng (Reading/Listening/Writing/Speaking) | `--skill reading` … (không nói → mọi kỹ năng) |
 | "200 đề", "vài đề" | `--limit 200` (không nói số → hỏi lại; "tất cả", "đồng bộ" → `--all`) |
 | id cụ thể | `--ids 14038 13847` |
+| **link YouPass** (trang danh sách có bộ lọc, hoặc trang một đề) | `--url "<link>"` (lặp được). Ví dụ `luyen-thi/ielts/writing?task=1` → Writing Task 1; `practice/reading/14038` → đề 14038 |
+| "Task 1/2" (Writing), "Part 1/2/3" (Speaking) | `--task 1`, `--part 2` |
 | **"xuất bản"**, "publish", "cho học viên làm luôn" | `--publish` — **chỉ** khi câu yêu cầu của chủ dự án nói rõ. Không tự thêm. |
 
 Yêu cầu không rõ nguồn (tài liệu, Excel, Sheets) → dùng `workflows/content-ingest/README.md` và adapter tương ứng, bỏ qua bước 2.

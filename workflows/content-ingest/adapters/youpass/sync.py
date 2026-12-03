@@ -4,11 +4,13 @@
     python sync.py --ids 14038 13847 --publish            # these tests, published
     python sync.py --all                                  # every new/changed test, all skills
     python sync.py --skill writing --limit 5 --dry-run    # fetch + convert + validate, no upload
+    python sync.py --url "https://youpass.vn/luyen-thi/ielts/writing?task=1" --limit 50   # what that YouPass page lists
+    python sync.py --url https://youpass.vn/practice/reading/14038                      # one test by its page
 
 State lives on the site (source "youpass:<id>" + source_rev = YouPass date_updated), so re-runs only touch what changed.
 Network: api.youpass.vn, youpass.vn (reading/listening passages), the site. Auth: see ../../scripts/ingest.py.
 """
-import argparse, json, os, sys, time, urllib.error, urllib.request
+import argparse, json, os, re, sys, time, urllib.error, urllib.parse, urllib.request
 from pathlib import Path
 
 HERE = Path(__file__).parent
@@ -68,10 +70,32 @@ def detail(skill, it):
     return d
 
 
+def apply_urls(a):
+    """Turn YouPass page links into filters: /practice/<skill>/<id> -> --ids, /luyen-thi/ielts/<skill>?task=&part= -> --skill/--task/--part."""
+    for url in a.url or []:
+        u = urllib.parse.urlparse(url)
+        q = urllib.parse.parse_qs(u.query)
+        m = re.search(r"/(reading|listening|writing|speaking)(?:/(\d+))?/?$", u.path)
+        if not m:
+            sys.exit(f"unrecognised YouPass link: {url}")
+        if m.group(2):
+            a.ids = (a.ids or []) + [int(m.group(2))]
+            continue
+        a.skill = m.group(1)
+        if q.get("task"):
+            a.task = int(q["task"][0])
+        if q.get("part"):
+            a.part = int(q["part"][0])
+
+
 def todo(items, have, a):
     """Catalog entries to (re)import, newest first. --limit is applied to imported tests in main()."""
     rows = [(SKILL.get(it["type"]), it) for it in items]
     rows = [(s, it) for s, it in rows if s and (not a.skill or s == a.skill)]
+    if a.task:  # Writing Task 1/2
+        rows = [(s, it) for s, it in rows if s != "writing" or it.get("writing_task_type") == a.task]
+    if a.part:  # Speaking Part 1/2/3
+        rows = [(s, it) for s, it in rows if s != "speaking" or it.get("speaking_part_type") == a.part]
     if a.ids:
         want = set(a.ids)
         return [(s, it) for s, it in rows if it["id"] in want]
@@ -87,11 +111,15 @@ def main():
     ap.add_argument("--limit", type=int, default=20)
     ap.add_argument("--all", action="store_true", help="no limit")
     ap.add_argument("--ids", nargs="*", type=int)
+    ap.add_argument("--url", action="append", help="YouPass page link (list page with filters, or one test)")
+    ap.add_argument("--task", type=int, choices=[1, 2], help="Writing task")
+    ap.add_argument("--part", type=int, choices=[1, 2, 3], help="Speaking part")
     ap.add_argument("--publish", action="store_true", help="only when the owner's request says to publish")
     ap.add_argument("--dry-run", action="store_true")
     ap.add_argument("--site", default=os.environ.get("MIA_SITE", "https://derival.online"))
     ap.add_argument("--out", help="also save envelopes here (debugging)")
     a = ap.parse_args()
+    apply_urls(a)
 
     have = {} if a.dry_run else post(a.site, "ingest/sources?prefix=youpass:", method="GET")
     if have == []:  # PHP encodes an empty map as []
