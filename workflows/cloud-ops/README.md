@@ -35,20 +35,18 @@ Trạng thái nằm trên site (source + hash), nên chạy lại bao nhiêu l�
 
 ## Cài đặt một lần (chủ dự án làm)
 
-1. **User cho Claude:** wp-admin → Users → Add New, vai trò **Mia Agent**, tên `claude-agent`.
-   Hồ sơ user → Application Passwords → tạo `cloud-ops` → giữ lại mật khẩu (chỉ hiện một lần).
+1. **Khoá:** dùng khoá **Mia Data API** (wp-admin → Mia Data API). Một khoá cho mọi việc (quyết định của chủ dự án).
 2. **GitHub:** cài Claude GitHub App cho `anaenglish161/intelligence` (và `wordpress` nếu muốn sửa code từ cloud).
    Bật branch protection cho `main` của `wordpress` nếu muốn mọi thay đổi code đi qua PR.
 3. **Môi trường cloud** (claude.ai/code → Environments → New), tên `mia-ops`:
    - Network: **Limited**, giữ "Allow package managers", thêm:
      `derival.online`, `www.derival.online`, `api.youpass.vn`, `youpass.vn`, `cms.youpass.vn`
-   - Network secret cho host `derival.online`: header `Authorization` = `Basic <base64 của claude-agent:mật-khẩu-ứng-dụng>`.
-   - Biến môi trường (không bí mật): `MIA_SITE=https://derival.online`
+   - Biến môi trường: `MIA_API_KEY=<khoá Mia Data API>` và `MIA_SITE=https://derival.online`
    - Không cần setup script (Python 3 có sẵn, script chỉ dùng thư viện chuẩn).
 4. **claude.ai chat:** Settings → Connectors → thêm `https://derival.online/wp-json/mia-core/v1/mcp` (OAuth, bấm Cho phép);
    cài extension Claude in Chrome và đăng nhập YouPass trên Chrome đó.
 
-Thu hồi: xoá Application Password `cloud-ops` (cloud) hoặc mục OAuth trong Mia → Cài đặt (claude.ai).
+Thu hồi: tạo lại khoá Mia Data API rồi cập nhật biến môi trường (cloud) hoặc mục OAuth trong Mia → Cài đặt (claude.ai).
 
 ## Đã xây
 

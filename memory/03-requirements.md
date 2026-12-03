@@ -90,7 +90,7 @@ Nhập nội dung
 - Luồng nhập chung, mỗi nguồn một adapter. Đợt đầu: Claude đọc tài liệu (PDF/Word/ảnh), Excel/Google Sheets mẫu, dữ liệu đã cào trên máy (chỉ làm mẫu).
 - Đề mới mặc định **Nháp**; chỉ xuất bản khi câu yêu cầu của chủ dự án nói "xuất bản" (ADR 0009). Sửa đề đã có người làm → **tạo phiên bản mới, giữ kết quả cũ**.
 - Workflow nhập liệu viết rõ trong `intelligence` (chạy được trên phiên Claude cloud).
-- Vận hành bằng **một yêu cầu trên claude.ai** (claude.ai/code hoặc chat + Claude in Chrome), không cần máy desktop; Claude ghi bằng user `mia_agent` riêng (ADR 0009, `workflows/cloud-ops/`).
+- Vận hành bằng **một yêu cầu trên claude.ai** (claude.ai/code hoặc chat + Claude in Chrome), không cần máy desktop; Claude dùng **một khoá Mia Data API** cho mọi việc (ADR 0009, `workflows/cloud-ops/`).
 
 Hạ tầng
 - Media lưu trên **Hostinger** (thiết kế sẵn để chuyển sang kho riêng sau).

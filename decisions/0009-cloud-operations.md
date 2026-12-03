@@ -15,8 +15,8 @@ Dữ liệu cào trên ổ D chỉ dùng để thử, **không** thuộc luồng
 2. **Lấy nguồn trực tiếp, không lưu dữ liệu thô vào repo.** Đề lấy từ `api.youpass.vn` (đề công khai, không cần khoá)
    hoặc từ tab trình duyệt đã đăng nhập. WordPress là nơi giữ trạng thái: mỗi đề có `source` + hash, nên Claude hỏi site
    "đã có gì" thay vì ghi trạng thái vào repo.
-3. **Khoá truy cập:** user riêng vai trò `mia_agent` + Application Password, lưu thành *network secret* của môi trường
-   cloud (proxy tự gắn header cho `derival.online`, khoá không nằm trong VM, repo hay transcript). Không dùng khoá Mia Data API.
+3. **Khoá truy cập:** một khoá **Mia Data API** (`MIA_API_KEY`, quyền admin) cho mọi việc, lưu trong biến môi trường
+   của môi trường cloud. Chủ dự án chọn sự đơn giản thay vì user `mia_agent` riêng (dự án cá nhân, nhỏ). Không đưa khoá vào repo.
 4. **Xuất bản theo yêu cầu:** mặc định Nháp; chỉ xuất bản khi chính câu yêu cầu của chủ dự án nói "xuất bản".
    Đề bị cảnh báo khi kiểm tra luôn để Nháp. (Thay cho "Nháp, admin duyệt" ở `memory/03-requirements.md`.)
 5. **Một skill làm cửa vào:** `.claude/skills/content-sync/` trong `intelligence` đọc yêu cầu (nguồn, kỹ năng, số lượng,
@@ -26,7 +26,7 @@ Dữ liệu cào trên ổ D chỉ dùng để thử, **không** thuộc luồng
 **Hệ quả:**
 - mia-core cần thêm: `GET /ingest/sources?prefix=` (source → rev, để bỏ qua đề không đổi), cờ `publish` trong `/ingest`
   (cần quyền `mia_ingest`, ghi nhật ký), công cụ MCP `mia_publish_items`.
-- Chủ dự án làm một lần: user agent + Application Password, môi trường cloud (mạng + secret), cài GitHub App cho repo.
+- Chủ dự án làm một lần: môi trường cloud (mạng + `MIA_API_KEY`), cài GitHub App cho repo.
 - Thay đổi code plugin vẫn đi qua repo `wordpress` → push `main` → GitHub Actions deploy (có thể làm từ cloud; nên bật
   branch protection vì proxy không giới hạn nhánh được push).
 - Chi tiết vận hành: `workflows/cloud-ops/README.md`.

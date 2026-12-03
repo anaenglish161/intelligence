@@ -24,11 +24,10 @@ cd workflows/content-ingest/adapters/youpass
 python sync.py --skill reading --limit 5 --dry-run     # luôn thử trước khi chạy lớn (> 50 đề)
 python sync.py --skill reading --limit 200 [--publish]
 ```
-- Site: `$MIA_SITE` (mặc định `https://derival.online`). Khoá: trên cloud proxy tự gắn (network secret), không cần biến;
-  local dùng `MIA_WP_USER` + `MIA_WP_APP_PASSWORD`. **Không in, không lưu khoá.**
+- Site: `$MIA_SITE` (mặc định `https://derival.online`). Khoá: biến `MIA_API_KEY` (có sẵn trong môi trường `mia-ops`). **Không in, không lưu khoá.**
 - Đợt lớn: chạy nền, theo dõi dòng `==` cuối. Chạy lại an toàn: site nhớ `source` + `source_rev`, chỉ nạp phần mới/đổi.
 - Lỗi `Host not allowed` / 403 từ proxy → môi trường thiếu domain, xem "Cài đặt một lần" trong `workflows/cloud-ops/README.md`.
-- 401 `mia_login_required` → khoá sai/hết hạn: báo chủ dự án tạo lại Application Password, không thử cách khác.
+- 401 `mia_login_required` → khoá sai/hết hạn: báo chủ dự án kiểm tra `MIA_API_KEY` của môi trường, không thử cách khác.
 
 ## 3. Báo cáo (tiếng Việt, ngắn)
 - Dòng tổng `created / updated / unchanged / skipped / invalid / failed`.

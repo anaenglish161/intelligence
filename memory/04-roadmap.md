@@ -12,7 +12,7 @@
 - [x] Đợt 6 — OAuth cho claude.ai custom connector
 - [ ] Chủ dự án: tạo tài khoản học viên/giáo viên thật, cài Apps Script, tạo user Claude agent
 - [x] Đợt 7 — vận hành bằng một yêu cầu trên claude.ai: `sync.py` YouPass, `/ingest/sources`, `publish`, skill `content-sync` (ADR 0009, mia-core 0.8.0)
-- [ ] Chủ dự án: tạo môi trường cloud `mia-ops` + user `claude-agent` (`workflows/cloud-ops/README.md`), rồi thử nạp 5 đề mỗi kỹ năng
+- [ ] Chủ dự án: tạo môi trường cloud `mia-ops` với `MIA_API_KEY` (`workflows/cloud-ops/README.md`), rồi thử nạp 5 đề mỗi kỹ năng
 - [ ] Kho đề thật: nạp YouPass (đã có giấy phép) qua `content-sync`
 - [ ] Speaking: chuyển giọng nói thành chữ để Claude chấm được (còn mở)
 - [ ] Sổ từ vựng, tra từ, đề full mock test, thống kê nâng cao
