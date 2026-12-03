@@ -1,0 +1,366 @@
+{
+ "reading": [
+  {
+   "key": "part",
+   "label": "Passage (Độ khó)",
+   "options": [
+    {
+     "code": "passage_1",
+     "label": "Passage 1"
+    },
+    {
+     "code": "passage_2",
+     "label": "Passage 2"
+    },
+    {
+     "code": "passage_3",
+     "label": "Passage 3"
+    }
+   ]
+  },
+  {
+   "key": "source",
+   "label": "Nguồn tài liệu",
+   "options": [
+    {
+     "code": "YPBUILDER",
+     "label": "Gói Luyện đề PRO"
+    },
+    {
+     "code": "YOUPASS_SIMULATION",
+     "label": "YouPass Simulation"
+    },
+    {
+     "code": "YOUPASS_COLLECT",
+     "label": "YouPass Collect đề thi"
+    },
+    {
+     "code": "CAM",
+     "label": "C10-C20"
+    },
+    {
+     "code": "RECENT_TESTS",
+     "label": "Actual Tests"
+    },
+    {
+     "code": "OTHER_SOURCES",
+     "label": "Các nguồn khác"
+    }
+   ]
+  },
+  {
+   "key": "qtype",
+   "label": "Loại câu hỏi",
+   "options": [
+    {
+     "code": "MATCHING_HEADING",
+     "label": "Matching Headings"
+    },
+    {
+     "code": "TRUE_FALSE",
+     "label": "True - False - Not Given"
+    },
+    {
+     "code": "YES_NO",
+     "label": "Yes - No - Not Given"
+    },
+    {
+     "code": "MULTIPLE_CHOICE_ONE",
+     "label": "Multiple Choice (One Answer)"
+    },
+    {
+     "code": "MATCHING_INFO",
+     "label": "Matching Information"
+    },
+    {
+     "code": "MATCHING_FEATURES",
+     "label": "Matching Features"
+    },
+    {
+     "code": "MULTIPLE_CHOICE_MANY",
+     "label": "Multiple Choice (Many Answers)"
+    },
+    {
+     "code": "MAP_DIAGRAM_LABEL",
+     "label": "Map, Diagram Label"
+    },
+    {
+     "code": "FILL_BLANK",
+     "label": "Gap Filling"
+    },
+    {
+     "code": "OTHERS",
+     "label": "Other Types"
+    }
+   ]
+  }
+ ],
+ "listening": [
+  {
+   "key": "part",
+   "label": "Section",
+   "options": [
+    {
+     "code": "section_1",
+     "label": "Section 1"
+    },
+    {
+     "code": "section_2",
+     "label": "Section 2"
+    },
+    {
+     "code": "section_3",
+     "label": "Section 3"
+    },
+    {
+     "code": "section_4",
+     "label": "Section 4"
+    }
+   ]
+  },
+  {
+   "key": "source",
+   "label": "Nguồn tài liệu",
+   "options": [
+    {
+     "code": "YPBUILDER",
+     "label": "Gói Luyện đề PRO"
+    },
+    {
+     "code": "YOUPASS_SIMULATION",
+     "label": "YouPass Simulation"
+    },
+    {
+     "code": "YOUPASS_COLLECT",
+     "label": "YouPass Collect đề thi"
+    },
+    {
+     "code": "CAM",
+     "label": "C10-C20"
+    },
+    {
+     "code": "RECENT_TESTS",
+     "label": "Actual Tests"
+    },
+    {
+     "code": "OTHER_SOURCES",
+     "label": "Các nguồn khác"
+    }
+   ]
+  },
+  {
+   "key": "qtype",
+   "label": "Loại câu hỏi",
+   "options": [
+    {
+     "code": "FILL_BLANK",
+     "label": "Gap Filling"
+    },
+    {
+     "code": "MAP_DIAGRAM_LABEL",
+     "label": "Map, Diagram Label"
+    },
+    {
+     "code": "MULTIPLE_CHOICE_ONE",
+     "label": "Multiple Choice (One Answer)"
+    },
+    {
+     "code": "MATCHING_INFO",
+     "label": "Matching Information"
+    },
+    {
+     "code": "MULTIPLE_CHOICE_MANY",
+     "label": "Multiple Choice (Many Answers)"
+    },
+    {
+     "code": "MATCHING",
+     "label": "Matching"
+    },
+    {
+     "code": "OTHERS",
+     "label": "Other Types"
+    }
+   ]
+  }
+ ],
+ "writing": [
+  {
+   "key": "part",
+   "label": "Task",
+   "options": [
+    {
+     "code": "WRITING-TASK-1",
+     "label": "Task 1"
+    },
+    {
+     "code": "WRITING-TASK-2",
+     "label": "Task 2"
+    }
+   ]
+  },
+  {
+   "key": "source",
+   "label": "Nguồn tài liệu",
+   "options": [
+    {
+     "code": "YOUPASS_COLLECT",
+     "label": "YouPass Collect đề thi"
+    },
+    {
+     "code": "RECENT_TESTS",
+     "label": "Actual Tests"
+    },
+    {
+     "code": "FORECAST_Q3_2025",
+     "label": "Forecast T9-12/2025"
+    },
+    {
+     "code": "IELTS_INSIGHTS",
+     "label": "IELTS Insights"
+    },
+    {
+     "code": "CAM",
+     "label": "C10-C20"
+    }
+   ]
+  },
+  {
+   "key": "genre",
+   "label": "Dạng đề",
+   "options": [
+    {
+     "code": "AGREE-DISAGREE",
+     "label": "Agree or Disagree"
+    },
+    {
+     "code": "DISSCUSSION",
+     "label": "Discussion"
+    },
+    {
+     "code": "ADVANTAGES-DISADVANTAGES",
+     "label": "Advantages and Disadvantages"
+    },
+    {
+     "code": "CAUSES-EFFECTS-SOLUTIONS",
+     "label": "Causes, Problems and Solutions"
+    },
+    {
+     "code": "TWO-PART",
+     "label": "Two-Part Question"
+    },
+    {
+     "code": "POSITIVE-NEGATIVE",
+     "label": "Positive or Negative Development"
+    }
+   ]
+  },
+  {
+   "key": "genre1",
+   "label": "Dạng đề",
+   "options": [
+    {
+     "code": "LINE",
+     "label": "Line Graph"
+    },
+    {
+     "code": "BAR",
+     "label": "Bar Chart"
+    },
+    {
+     "code": "PIE",
+     "label": "Pie Chart"
+    },
+    {
+     "code": "TABLE",
+     "label": "Table"
+    },
+    {
+     "code": "MIXED",
+     "label": "Mixed Graph"
+    },
+    {
+     "code": "MAP",
+     "label": "Map"
+    },
+    {
+     "code": "PROCESS",
+     "label": "Process"
+    }
+   ]
+  },
+  {
+   "key": "source1",
+   "label": "Nguồn tài liệu",
+   "options": [
+    {
+     "code": "YOUPASS_COLLECT",
+     "label": "YouPass Collect đề thi"
+    },
+    {
+     "code": "RECENT_TESTS",
+     "label": "Actual Tests"
+    },
+    {
+     "code": "FORECAST_Q3_2025",
+     "label": "Forecast T9-12/2025"
+    },
+    {
+     "code": "IELTS_INSIGHTS",
+     "label": "IELTS Insights"
+    },
+    {
+     "code": "CAM",
+     "label": "C10-C20"
+    }
+   ]
+  }
+ ],
+ "speaking": [
+  {
+   "key": "source1",
+   "label": "Nguồn tài liệu",
+   "options": [
+    {
+     "code": "SPEAKING_ESSENTIAL_TOPICS",
+     "label": "Đề thường gặp"
+    },
+    {
+     "code": "SPEAKING_NEW_TOPICS",
+     "label": "Đề mới quý này"
+    },
+    {
+     "code": "SPEAKING_RETAINED_TOPICS",
+     "label": "Đề giữ từ quý trước"
+    }
+   ]
+  },
+  {
+   "key": "source2",
+   "label": "Nguồn tài liệu",
+   "options": [
+    {
+     "code": "SPEAKING_NEW_TOPICS",
+     "label": "Đề mới quý này"
+    },
+    {
+     "code": "SPEAKING_RETAINED_TOPICS",
+     "label": "Đề giữ từ quý trước"
+    }
+   ]
+  },
+  {
+   "key": "source3",
+   "label": "Nguồn tài liệu",
+   "options": [
+    {
+     "code": "SPEAKING_NEW_TOPICS",
+     "label": "Đề mới quý này"
+    },
+    {
+     "code": "SPEAKING_RETAINED_TOPICS",
+     "label": "Đề giữ từ quý trước"
+    }
+   ]
+  }
+ ]
+}
