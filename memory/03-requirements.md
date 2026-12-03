@@ -40,6 +40,10 @@
 
 ## Chốt thêm (2026-12-03, nhóm 4: thương hiệu)
 - Tên hiển thị: **Mia**.
-- Logo và màu thương hiệu: **chủ dự án đã có**, đang chờ gửi file logo và mã màu.
+- Logo và màu thương hiệu: **lấy từ Google Drive** (quét 2026-12-03), lưu tại `design/brand/`.
+  - Thương hiệu: **Mia English Education**. Logo: chữ "Mia" serif + mũ tốt nghiệp đỏ.
+  - Màu: navy `#0B3C7F` (chính), đỏ `#E82D28` (CTA), xanh trời `#52BCFD` (nhấn tươi), xám xanh `#63758C`, đỏ đậm `#9C0F0F`, trắng.
+  - Font: **Open Sans**.
+  - Còn thiếu: logo SVG/PNG nền trong suốt, bản ngang, bản icon (favicon).
 - Phong cách: **tươi sáng, trẻ trung** (màu nổi, bo góc, minh hoạ).
 - Thiết bị: **máy tính và điện thoại ngang nhau**; giao diện làm bài phải thoải mái trên cả hai.
