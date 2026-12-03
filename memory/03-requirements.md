@@ -37,3 +37,9 @@
 - Công cụ khi làm bài: **đồng hồ đếm ngược, tự nộp khi hết giờ**; **highlight và ghi chú**; **tra từ và sổ từ vựng**; **đánh dấu câu để xem lại**.
 - Kết quả: **điểm và band**; **giải thích từng câu** (song ngữ, tô sáng đoạn chứa thông tin); **thống kê tiến bộ**; **cho làm lại, lưu lịch sử**.
 - Soạn đề: **form trực quan trong wp-admin** và **nhập hàng loạt từ file** (mẫu Excel/Sheets).
+
+## Chốt thêm (2026-12-03, nhóm 4: thương hiệu)
+- Tên hiển thị: **Mia**.
+- Logo và màu thương hiệu: **chủ dự án đã có**, đang chờ gửi file logo và mã màu.
+- Phong cách: **tươi sáng, trẻ trung** (màu nổi, bo góc, minh hoạ).
+- Thiết bị: **máy tính và điện thoại ngang nhau**; giao diện làm bài phải thoải mái trên cả hai.
