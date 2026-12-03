@@ -54,3 +54,8 @@
 - An toàn: **nhật ký**, **tự sao lưu trước khi sửa/xóa** (giữ **7 ngày**), **công tắc bật/tắt** (mặc định tắt).
 - Nằm trong **`mia-core`** (không tách plugin riêng). Skill và tài liệu ở `intelligence/skills/wordpress-data/`.
 - Chi tiết: ADR `decisions/0006-data-api.md`.
+
+## Chốt thêm (2026-12-03, dữ liệu mẫu)
+- Được đưa **dữ liệu cào từ youpass.vn** (mẫu nhỏ, khoảng 5 đề mỗi kỹ năng) lên derival.online để thử luồng WordPress ↔ GitHub và thiết kế UI/UX.
+- Đề mẫu là post `mia_test` (slug `yp-<id>`, meta `_mia_source = youpass:<id>`), trạng thái **private**. Công cụ: `youpass/to_mia.py` (trên máy chủ dự án, không nằm trong repo).
+- Audio/ảnh của đề mẫu vẫn trỏ về `cms.youpass.vn`, chưa tải lên Hostinger.
