@@ -1,0 +1,66 @@
+{
+ "source": "mia:speaking-p3-education",
+ "title": "Speaking Part 3 – Education and teachers",
+ "skill": "speaking",
+ "program": "academic",
+ "kind": "practice",
+ "duration_sec": 600,
+ "task": "3",
+ "content": {
+  "schema_version": 2,
+  "sections": [
+   {
+    "key": "speaking",
+    "title": "Speaking Part 3 – Education and teachers",
+    "blocks": [],
+    "groups": [
+     {
+      "key": "g1",
+      "interaction": "speech",
+      "question_type": "",
+      "questions": [
+       {
+        "key": "q1",
+        "number": 1,
+        "prompt_html": "What qualities make a good teacher?",
+        "cue_card_html": "",
+        "time_limit": 60,
+        "samples": [
+         {
+          "idea": "Kiên nhẫn và truyền cảm hứng",
+          "content": "<p>I'd say patience is the most important quality, because students learn at different speeds. A good teacher also needs to inspire curiosity rather than simply deliver information, since students now can find facts online anyway.</p>",
+          "vocab": [
+           {
+            "value": "inspire curiosity",
+            "meaning": "khơi gợi sự tò mò"
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "key": "q2",
+        "number": 2,
+        "prompt_html": "Will online learning replace teachers in the future?",
+        "cue_card_html": "",
+        "time_limit": 60,
+        "samples": []
+       },
+       {
+        "key": "q3",
+        "number": 3,
+        "prompt_html": "Should schools focus more on practical skills than on academic subjects?",
+        "cue_card_html": "",
+        "time_limit": 60,
+        "samples": []
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "extra": {
+   "part": 3
+  }
+ }
+}

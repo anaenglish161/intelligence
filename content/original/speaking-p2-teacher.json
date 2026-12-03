@@ -1,0 +1,58 @@
+{
+ "source": "mia:speaking-p2-teacher",
+ "title": "Speaking Part 2 – A teacher who influenced you",
+ "skill": "speaking",
+ "program": "academic",
+ "kind": "practice",
+ "duration_sec": 300,
+ "task": "2",
+ "content": {
+  "schema_version": 2,
+  "sections": [
+   {
+    "key": "speaking",
+    "title": "Speaking Part 2 – A teacher who influenced you",
+    "blocks": [],
+    "groups": [
+     {
+      "key": "g1",
+      "interaction": "speech",
+      "question_type": "",
+      "questions": [
+       {
+        "key": "q1",
+        "number": 1,
+        "prompt_html": "Describe a teacher who has influenced you.",
+        "cue_card_html": "<p>You should say:</p><ul><li>who this teacher was</li><li>what subject he or she taught</li><li>what was special about this teacher</li></ul><p>and explain how this teacher influenced you.</p><p><i>You will have 1 minute to prepare and should speak for 1–2 minutes.</i></p>",
+        "time_limit": 120,
+        "samples": [
+         {
+          "idea": "Cô giáo dạy Văn cấp 3",
+          "content": "<p>I'd like to talk about Ms Lan, who taught me literature in high school. At first I wasn't keen on the subject at all, because I thought it was just about memorising long essays. But Ms Lan completely changed my mind. Instead of asking us to learn model answers by heart, she encouraged us to express our own opinions, even when they were different from hers. She often brought newspaper articles and short films into class and asked us to connect them with the books we were reading.</p><p>What made her special was her patience. When I wrote a weak essay, she didn't just give me a low mark; she sat down with me and showed me exactly how to organise my ideas. Thanks to her, I became much more confident in writing, and I think that's the main reason I enjoy writing essays in English today.</p>",
+          "vocab": [
+           {
+            "value": "wasn't keen on",
+            "meaning": "không thích lắm"
+           },
+           {
+            "value": "learn by heart",
+            "meaning": "học thuộc lòng"
+           },
+           {
+            "value": "changed my mind",
+            "meaning": "thay đổi suy nghĩ của tôi"
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "extra": {
+   "part": 2
+  }
+ }
+}

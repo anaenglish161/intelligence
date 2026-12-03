@@ -1,0 +1,30 @@
+{
+ "source": "mia:writing-t2-plastic",
+ "title": "Writing Task 2 – Plastic waste: problems and solutions",
+ "skill": "writing",
+ "program": "academic",
+ "kind": "practice",
+ "duration_sec": 2400,
+ "task": "2",
+ "content": {
+  "schema_version": 2,
+  "sections": [
+   {
+    "key": "task",
+    "title": "Plastic waste: problems and solutions",
+    "blocks": [
+     {"type": "html", "html": "<p><i>You should spend about 40 minutes on this task.</i></p><p><b>The amount of plastic waste produced by households is increasing in many countries. What problems does this cause? What measures could be taken to solve them?</b></p><p>Give reasons for your answer and include any relevant examples from your own knowledge or experience.</p><p><i>Write at least 250 words.</i></p>"}
+    ],
+    "groups": [{"key": "essay", "interaction": "essay", "question_type": "", "questions": [{"key": "essay", "number": 1, "prompt_html": "", "min_words": 250}]}]
+   }
+  ],
+  "extra": {
+   "task": 2,
+   "guide_html": "<h3>Dạng đề: Problems – Solutions</h3><ul><li>Trả lời đủ hai câu hỏi: <b>vấn đề</b> và <b>giải pháp</b>. Mỗi giải pháp nên khớp với một vấn đề.</li><li>Bố cục: Mở bài → Thân bài 1: 2 vấn đề (môi trường, sức khoẻ/kinh tế) → Thân bài 2: 2 giải pháp (chính phủ, cá nhân/doanh nghiệp) → Kết bài.</li><li>Từ vựng: <i>single-use plastics, landfill, marine life, microplastics, levy, deposit-return scheme, reusable alternatives</i>.</li></ul>",
+   "outline": [
+    {"name": "Dàn ý", "html": "<ol><li><b>Mở bài:</b> rác nhựa sinh hoạt tăng → gây hại môi trường và sức khoẻ; cần hành động từ chính phủ và người dân.</li><li><b>Vấn đề:</b> (1) bãi rác quá tải, nhựa trôi ra biển giết sinh vật biển; (2) vi nhựa đi vào chuỗi thức ăn, đốt rác gây ô nhiễm không khí.</li><li><b>Giải pháp:</b> (1) đánh thuế/cấm túi nhựa dùng một lần, chương trình đặt cọc hoàn chai; (2) doanh nghiệp dùng bao bì tái sử dụng, người dân mang túi, bình riêng.</li><li><b>Kết bài:</b> tóm tắt, nhấn mạnh phối hợp.</li></ol>"},
+    {"name": "Bài mẫu (band 7+)", "html": "<p>In many parts of the world, households are throwing away more plastic than ever before. This trend is damaging both the environment and human health, but a combination of government policy and changes in everyday behaviour could reduce the problem significantly.</p><p>The first problem is the sheer volume of waste. Most plastic is not recycled, so it either fills landfill sites, where it can take hundreds of years to break down, or escapes into rivers and the sea. Turtles, seabirds and fish frequently mistake plastic bags for food and die as a result. A second, less visible problem is the effect on human health. As plastic breaks down, it forms tiny particles known as microplastics, which have been found in drinking water, salt and seafood. In countries where rubbish is burned in the open, toxic smoke also pollutes the air that nearby residents breathe.</p><p>To tackle these issues, governments should make single-use plastics less attractive. A small charge on plastic bags, for instance, reduced their use by more than eighty per cent in the United Kingdom within a few years. Deposit-return schemes, in which customers receive money back when they return bottles, can also raise recycling rates dramatically. At the same time, businesses and individuals have a role to play. Supermarkets could sell more products without packaging or in refillable containers, and consumers can carry their own shopping bags, water bottles and coffee cups.</p><p>In conclusion, rising plastic waste harms wildlife and threatens our health. However, if sensible regulations are combined with greener habits among companies and households, the amount of plastic we throw away can be greatly reduced.</p>"}
+   ]
+  }
+ }
+}

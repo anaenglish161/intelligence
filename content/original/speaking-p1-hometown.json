@@ -1,0 +1,93 @@
+{
+ "source": "mia:speaking-p1-hometown",
+ "title": "Speaking Part 1 – Your hometown",
+ "skill": "speaking",
+ "program": "academic",
+ "kind": "practice",
+ "duration_sec": 600,
+ "task": "1",
+ "content": {
+  "schema_version": 2,
+  "sections": [
+   {
+    "key": "speaking",
+    "title": "Speaking Part 1 – Your hometown",
+    "blocks": [],
+    "groups": [
+     {
+      "key": "g1",
+      "interaction": "speech",
+      "question_type": "",
+      "questions": [
+       {
+        "key": "q1",
+        "number": 1,
+        "prompt_html": "Where is your hometown?",
+        "cue_card_html": "",
+        "time_limit": 30,
+        "samples": [
+         {
+          "idea": "Quê tôi ở Huế",
+          "content": "<p>I come from Hue, a historic city in the centre of Vietnam. It used to be the capital, so it's famous for its old citadel and royal tombs.</p>",
+          "vocab": [
+           {
+            "value": "historic",
+            "meaning": "có tính lịch sử"
+           },
+           {
+            "value": "citadel",
+            "meaning": "kinh thành, thành luỹ"
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "key": "q2",
+        "number": 2,
+        "prompt_html": "What do you like most about it?",
+        "cue_card_html": "",
+        "time_limit": 30,
+        "samples": [
+         {
+          "idea": "Nhịp sống chậm",
+          "content": "<p>What I like most is the slow pace of life. People aren't in a rush, and in the evening you can sit by the Perfume River and just relax.</p>",
+          "vocab": [
+           {
+            "value": "pace of life",
+            "meaning": "nhịp sống"
+           },
+           {
+            "value": "in a rush",
+            "meaning": "vội vã"
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "key": "q3",
+        "number": 3,
+        "prompt_html": "Has your hometown changed much in recent years?",
+        "cue_card_html": "",
+        "time_limit": 30,
+        "samples": []
+       },
+       {
+        "key": "q4",
+        "number": 4,
+        "prompt_html": "Would you like to live there in the future?",
+        "cue_card_html": "",
+        "time_limit": 30,
+        "samples": []
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "extra": {
+   "part": 1
+  }
+ }
+}

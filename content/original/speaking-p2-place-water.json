@@ -1,0 +1,58 @@
+{
+ "source": "mia:speaking-p2-place-water",
+ "title": "Speaking Part 2 – A place near water",
+ "skill": "speaking",
+ "program": "academic",
+ "kind": "practice",
+ "duration_sec": 300,
+ "task": "2",
+ "content": {
+  "schema_version": 2,
+  "sections": [
+   {
+    "key": "speaking",
+    "title": "Speaking Part 2 – A place near water",
+    "blocks": [],
+    "groups": [
+     {
+      "key": "g1",
+      "interaction": "speech",
+      "question_type": "",
+      "questions": [
+       {
+        "key": "q1",
+        "number": 1,
+        "prompt_html": "Describe a place near water (a river, lake or the sea) that you enjoyed visiting.",
+        "cue_card_html": "<p>You should say:</p><ul><li>where it is</li><li>when you went there</li><li>what you did there</li></ul><p>and explain why you enjoyed it.</p><p><i>You will have 1 minute to prepare and should speak for 1–2 minutes.</i></p>",
+        "time_limit": 120,
+        "samples": [
+         {
+          "idea": "Biển Quy Nhơn",
+          "content": "<p>The place I'd like to describe is Ky Co beach in Quy Nhon, on the south-central coast of Vietnam. I went there with my family last summer. The water was incredibly clear, almost turquoise, and the beach was surrounded by cliffs, so it felt quite secluded. We spent the morning swimming and snorkelling, and in the afternoon we climbed a small hill to watch the sunset. What I enjoyed most was that it wasn't overcrowded like some famous beaches, so we could really relax.</p>",
+          "vocab": [
+           {
+            "value": "turquoise",
+            "meaning": "xanh ngọc"
+           },
+           {
+            "value": "secluded",
+            "meaning": "yên tĩnh, tách biệt"
+           },
+           {
+            "value": "overcrowded",
+            "meaning": "quá đông đúc"
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "extra": {
+   "part": 2
+  }
+ }
+}

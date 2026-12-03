@@ -1,0 +1,30 @@
+{
+ "source": "mia:writing-t2-remote-work",
+ "title": "Writing Task 2 – Working from home",
+ "skill": "writing",
+ "program": "academic",
+ "kind": "practice",
+ "duration_sec": 2400,
+ "task": "2",
+ "content": {
+  "schema_version": 2,
+  "sections": [
+   {
+    "key": "task",
+    "title": "Working from home",
+    "blocks": [
+     {"type": "html", "html": "<p><i>You should spend about 40 minutes on this task.</i></p><p><b>More and more companies now allow employees to work from home for part or all of the week. Do the advantages of this trend outweigh the disadvantages?</b></p><p>Give reasons for your answer and include any relevant examples from your own knowledge or experience.</p><p><i>Write at least 250 words.</i></p>"}
+    ],
+    "groups": [{"key": "essay", "interaction": "essay", "question_type": "", "questions": [{"key": "essay", "number": 1, "prompt_html": "", "min_words": 250}]}]
+   }
+  ],
+  "extra": {
+   "task": 2,
+   "guide_html": "<h3>Dạng đề: Advantages – Disadvantages (outweigh)</h3><ul><li>Đề hỏi <b>lợi có lớn hơn hại không</b> → bắt buộc nêu rõ quan điểm ngay mở bài và nhắc lại ở kết bài.</li><li>Bố cục an toàn 4 đoạn: Mở bài (paraphrase + quan điểm) → Thân bài 1: bất lợi (nhượng bộ) → Thân bài 2: lợi ích (mạnh hơn, có ví dụ) → Kết bài.</li><li>Mỗi thân bài 1 ý chính + giải thích + ví dụ cụ thể; tránh liệt kê 4–5 ý mỏng.</li><li>Từ vựng gợi ý: <i>commute, flexible schedule, work-life balance, productivity, isolation, blurred boundaries, collaboration, overheads</i>.</li></ul>",
+   "outline": [
+    {"name": "Dàn ý", "html": "<ol><li><b>Mở bài:</b> làm việc tại nhà ngày càng phổ biến → quan điểm: lợi ích lớn hơn bất lợi.</li><li><b>Thân bài 1 (bất lợi):</b> cô lập, khó phối hợp nhóm, ranh giới công việc – đời sống bị xoá nhoà → nhưng có thể giảm bằng lịch làm việc kết hợp (hybrid) và công cụ trực tuyến.</li><li><b>Thân bài 2 (lợi ích):</b> bỏ thời gian đi lại, linh hoạt giờ giấc → năng suất và cân bằng cuộc sống tốt hơn; doanh nghiệp giảm chi phí văn phòng, tuyển được người ở xa.</li><li><b>Kết bài:</b> nhắc lại quan điểm, gợi ý mô hình hybrid.</li></ol>"},
+    {"name": "Bài mẫu (band 7+)", "html": "<p>In recent years, a growing number of firms have begun to let their staff work remotely for some or all of the week. Although this arrangement has certain drawbacks, I believe that its benefits are considerably greater.</p><p>Admittedly, working from home can create problems. Employees who rarely see their colleagues may feel isolated, and teamwork can suffer when questions that could be answered in a quick conversation have to wait for an email reply. In addition, when the office is also the living room, it becomes harder to switch off at the end of the day, and some people end up working longer hours than before. However, these difficulties can largely be managed. Many companies now adopt a hybrid model, bringing teams together on fixed days for meetings, while video calls and shared online documents make collaboration far easier than it was a decade ago.</p><p>On the other hand, the advantages are substantial. The most obvious is the time saved by not commuting: an employee who used to spend an hour each way in traffic gains ten hours a week, which can be used for rest, exercise or family. This flexibility often leads to higher productivity, as staff can organise their work around the times when they concentrate best. Employers benefit too, since they need smaller offices and can recruit talented people who live far from the city. For example, a software company in Ho Chi Minh City can now hire a designer based in Da Nang without asking her to relocate.</p><p>In conclusion, while remote work may weaken team spirit and blur the line between work and home, these problems can be reduced with sensible planning. The gains in time, productivity and access to talent mean that the advantages clearly outweigh the disadvantages.</p>"}
+   ]
+  }
+ }
+}

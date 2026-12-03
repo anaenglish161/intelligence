@@ -1,0 +1,30 @@
+{
+ "source": "mia:writing-t2-university-free",
+ "title": "Writing Task 2 – Should university be free?",
+ "skill": "writing",
+ "program": "academic",
+ "kind": "practice",
+ "duration_sec": 2400,
+ "task": "2",
+ "content": {
+  "schema_version": 2,
+  "sections": [
+   {
+    "key": "task",
+    "title": "Should university be free?",
+    "blocks": [
+     {"type": "html", "html": "<p><i>You should spend about 40 minutes on this task.</i></p><p><b>Some people believe that university education should be free for all students. Others think that students should pay for their own higher education.</b></p><p><b>Discuss both these views and give your own opinion.</b></p><p>Give reasons for your answer and include any relevant examples from your own knowledge or experience.</p><p><i>Write at least 250 words.</i></p>"}
+    ],
+    "groups": [{"key": "essay", "interaction": "essay", "question_type": "", "questions": [{"key": "essay", "number": 1, "prompt_html": "", "min_words": 250}]}]
+   }
+  ],
+  "extra": {
+   "task": 2,
+   "guide_html": "<h3>Dạng đề: Discuss both views + give your opinion</h3><ul><li>Phải trình bày <b>cả hai</b> quan điểm một cách công bằng, rồi nêu ý kiến riêng (thường ở mở bài và kết bài, có thể thêm vào đoạn thứ hai).</li><li>Bố cục: Mở bài → Thân bài 1: lý do miễn phí → Thân bài 2: lý do sinh viên tự trả (kèm quan điểm của bạn) → Kết bài.</li><li>Tránh chỉ viết một phía; tránh nêu quan điểm mập mờ.</li><li>Từ vựng: <i>tuition fees, equal opportunity, taxpayers, public funding, student loans, a skilled workforce, means-tested support</i>.</li></ul>",
+   "outline": [
+    {"name": "Dàn ý", "html": "<ol><li><b>Mở bài:</b> tranh luận về học phí đại học → quan điểm: nhà nước nên hỗ trợ phần lớn nhưng sinh viên khá giả nên đóng một phần.</li><li><b>Thân bài 1 (miễn phí):</b> cơ hội công bằng cho người nghèo; xã hội được lợi từ lực lượng lao động có trình độ.</li><li><b>Thân bài 2 (tự trả):</b> ngân sách có hạn, người học hưởng lợi cá nhân (thu nhập cao hơn); trả tiền giúp sinh viên nghiêm túc hơn.</li><li><b>Quan điểm:</b> mô hình kết hợp – miễn/giảm theo hoàn cảnh, vay ưu đãi trả sau khi có việc làm.</li></ol>"},
+    {"name": "Bài mẫu (band 7+)", "html": "<p>Whether higher education should be paid for by the state or by students themselves is a long-standing debate. In my opinion, governments should cover most of the cost, but students who can afford it should make some contribution.</p><p>Those who support free university education argue that it is the fairest system. When tuition fees are high, talented young people from low-income families may decide not to apply, simply because they cannot risk large debts. Free education therefore gives everyone the same opportunity to develop their abilities. Moreover, society as a whole benefits from graduates: a country needs doctors, engineers and teachers, and training them is an investment that pays back through higher productivity and taxes.</p><p>On the other hand, there are strong arguments for asking students to pay. Public budgets are limited, and money spent on universities cannot be used for hospitals or primary schools, which serve the whole population. Graduates also tend to earn more than non-graduates over their lifetime, so it seems reasonable that they bear part of the cost of the education that makes this possible. Some people also believe that students who pay are more motivated and less likely to waste their time.</p><p>I believe the best solution lies between these two positions. Fees could be waived for students from poorer households, while others pay a moderate amount through low-interest loans that are repaid only once they earn a certain salary. This way, nobody is excluded because of their background, yet the burden on taxpayers is reduced.</p><p>In conclusion, both views have merit, but a mixed system of public funding and income-based repayment would be the most effective and fair approach.</p>"}
+   ]
+  }
+ }
+}

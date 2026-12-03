@@ -1,0 +1,59 @@
+{
+ "source": "mia:reading-vertical-farming",
+ "title": "Reading – Can vertical farms feed our cities?",
+ "skill": "reading",
+ "program": "academic",
+ "kind": "practice",
+ "duration_sec": 1200,
+ "task": "",
+ "content": {
+  "schema_version": 2,
+  "sections": [
+   {
+    "key": "p1",
+    "title": "Can vertical farms feed our cities?",
+    "blocks": [
+     {"type": "html", "html": "<p><b>A</b> By 2050 the world's population is expected to reach nearly ten billion, and around two-thirds of those people will live in cities. Feeding them will require more food to be grown on land that is already under pressure. One proposed solution is vertical farming: growing crops in stacked layers inside buildings, using artificial light and carefully controlled temperature and humidity.</p><p><b>B</b> The idea has obvious attractions. Because plants are grown indoors, harvests are not affected by droughts, floods or frost, and crops can be produced all year round. Most vertical farms use hydroponics, in which roots sit in water containing nutrients rather than in soil; this can reduce water use by up to 95 per cent compared with conventional agriculture. Growing food close to where it is eaten also cuts the distance it must travel, so lettuce harvested in the morning can be on supermarket shelves the same afternoon.</p><p><b>C</b> In my view, however, the claims made for vertical farming are often exaggerated. The most serious problem is energy. Sunlight is free; LED lighting is not. A large vertical farm can consume as much electricity as several thousand homes, and unless that power comes from renewable sources, the environmental savings from lower water use may be cancelled out.</p><p><b>D</b> There is also the question of what can be grown. Leafy greens such as lettuce, spinach and herbs are well suited to indoor farms because they grow quickly and are mostly water. Staple crops such as wheat, rice and potatoes, which provide most of the calories people eat, are a different matter: they need far more light and space, and growing them indoors would be extremely expensive.</p><p><b>E</b> Several high-profile vertical farming companies have closed in recent years after failing to make a profit. Nevertheless, it would be a mistake to dismiss the technology altogether. As the cost of LED lights continues to fall and more electricity is generated from wind and solar power, vertical farms are likely to become a useful addition to traditional agriculture, particularly in cities with little farmland, such as Singapore. What they will not do is replace fields.</p>"}
+    ],
+    "groups": [
+     {
+      "key": "g1", "interaction": "select", "question_type": "ynng", "title": "Questions 27–31",
+      "instructions_html": "<p>Do the following statements agree with the claims of the writer? Choose <b>YES</b> if the statement agrees with the claims of the writer, <b>NO</b> if the statement contradicts the claims of the writer, <b>NOT GIVEN</b> if it is impossible to say what the writer thinks about this.</p>",
+      "options": [{"key": "YES", "html": "YES"}, {"key": "NO", "html": "NO"}, {"key": "NOT GIVEN", "html": "NOT GIVEN"}],
+      "questions": [
+       {"key": "q27", "number": 27, "prompt_html": "Vertical farms can produce crops whatever the weather is like.", "answer": ["YES"], "explanation": {"vi": "Đoạn B: \"harvests are not affected by droughts, floods or frost\".", "en": ""}},
+       {"key": "q28", "number": 28, "prompt_html": "The benefits of vertical farming are frequently overstated.", "answer": ["YES"], "explanation": {"vi": "Đoạn C: \"In my view, however, the claims made for vertical farming are often exaggerated\".", "en": ""}},
+       {"key": "q29", "number": 29, "prompt_html": "The energy used by vertical farms is a smaller problem than their water use.", "answer": ["NO"], "explanation": {"vi": "Đoạn C: năng lượng là \"the most serious problem\"; còn nước lại là ưu điểm (giảm 95%).", "en": ""}},
+       {"key": "q30", "number": 30, "prompt_html": "Staple crops could be grown cheaply in vertical farms.", "answer": ["NO"], "explanation": {"vi": "Đoạn D: trồng cây lương thực trong nhà \"would be extremely expensive\".", "en": ""}},
+       {"key": "q31", "number": 31, "prompt_html": "Singapore has more vertical farms than any other city.", "answer": ["NOT GIVEN"], "explanation": {"vi": "Đoạn E chỉ lấy Singapore làm ví dụ thành phố ít đất nông nghiệp, không so sánh số trang trại.", "en": ""}}
+      ]
+     },
+     {
+      "key": "g2", "interaction": "select", "question_type": "gap_fill", "title": "Questions 32–36",
+      "instructions_html": "<p>Complete the summary using the list of words, <b>A–H</b>, below.</p>",
+      "content_html": "<p>Vertical farms grow crops in <span class=\"mia-gap\" data-q=\"q32\"></span> layers inside buildings. Most of them use hydroponics, which can reduce <span class=\"mia-gap\" data-q=\"q33\"></span> use dramatically. However, the <span class=\"mia-gap\" data-q=\"q34\"></span> needed for lighting is a major cost. The crops best suited to indoor farming are leafy <span class=\"mia-gap\" data-q=\"q35\"></span>, while staple crops need much more light and <span class=\"mia-gap\" data-q=\"q36\"></span>.</p>",
+      "options": [{"key": "A", "html": "stacked"}, {"key": "B", "html": "water"}, {"key": "C", "html": "energy"}, {"key": "D", "html": "greens"}, {"key": "E", "html": "space"}, {"key": "F", "html": "soil"}, {"key": "G", "html": "profit"}, {"key": "H", "html": "fruit"}],
+      "questions": [
+       {"key": "q32", "number": 32, "prompt_html": "", "answer": ["A"], "explanation": {"vi": "Đoạn A: \"growing crops in stacked layers inside buildings\".", "en": ""}},
+       {"key": "q33", "number": 33, "prompt_html": "", "answer": ["B"], "explanation": {"vi": "Đoạn B: hydroponics \"can reduce water use by up to 95 per cent\".", "en": ""}},
+       {"key": "q34", "number": 34, "prompt_html": "", "answer": ["C"], "explanation": {"vi": "Đoạn C: vấn đề nghiêm trọng nhất là năng lượng (energy) cho đèn LED.", "en": ""}},
+       {"key": "q35", "number": 35, "prompt_html": "", "answer": ["D"], "explanation": {"vi": "Đoạn D: \"Leafy greens such as lettuce, spinach and herbs are well suited\".", "en": ""}},
+       {"key": "q36", "number": 36, "prompt_html": "", "answer": ["E"], "explanation": {"vi": "Đoạn D: cây lương thực \"need far more light and space\".", "en": ""}}
+      ]
+     },
+     {
+      "key": "g3", "interaction": "choice", "question_type": "mcq", "title": "Questions 37–39",
+      "instructions_html": "<p>Choose the correct letter, <b>A, B, C</b> or <b>D</b>.</p>",
+      "options": [],
+      "questions": [
+       {"key": "q37", "number": 37, "prompt_html": "What is the writer's main purpose in paragraph E?", "options": [{"key": "A", "html": "to argue that vertical farming has no future"}, {"key": "B", "html": "to give a balanced view of the future role of vertical farming"}, {"key": "C", "html": "to explain why vertical farming companies close"}, {"key": "D", "html": "to recommend a particular type of lighting"}], "answer": ["B"], "explanation": {"vi": "Đoạn E vừa nêu công ty phá sản, vừa nói không nên gạt bỏ công nghệ; kết luận: bổ sung chứ không thay thế đồng ruộng.", "en": ""}},
+       {"key": "q38", "number": 38, "prompt_html": "Why can lettuce from a vertical farm reach shops quickly?", "options": [{"key": "A", "html": "It is grown close to the people who eat it."}, {"key": "B", "html": "It grows faster under LED light."}, {"key": "C", "html": "It does not need to be packaged."}, {"key": "D", "html": "It is harvested at night."}], "answer": ["A"], "explanation": {"vi": "Đoạn B: \"Growing food close to where it is eaten also cuts the distance it must travel\".", "en": ""}},
+       {"key": "q39", "number": 39, "prompt_html": "Which crops provide most of the calories people eat?", "options": [{"key": "A", "html": "herbs"}, {"key": "B", "html": "leafy greens"}, {"key": "C", "html": "wheat, rice and potatoes"}, {"key": "D", "html": "lettuce and spinach"}], "answer": ["C"], "explanation": {"vi": "Đoạn D: \"Staple crops such as wheat, rice and potatoes, which provide most of the calories people eat\".", "en": ""}}
+      ]
+     }
+    ]
+   }
+  ],
+  "extra": {}
+ }
+}

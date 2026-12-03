@@ -1,0 +1,74 @@
+{
+ "source": "mia:speaking-p1-free-time",
+ "title": "Speaking Part 1 – Free time",
+ "skill": "speaking",
+ "program": "academic",
+ "kind": "practice",
+ "duration_sec": 600,
+ "task": "1",
+ "content": {
+  "schema_version": 2,
+  "sections": [
+   {
+    "key": "speaking",
+    "title": "Speaking Part 1 – Free time",
+    "blocks": [],
+    "groups": [
+     {
+      "key": "g1",
+      "interaction": "speech",
+      "question_type": "",
+      "questions": [
+       {
+        "key": "q1",
+        "number": 1,
+        "prompt_html": "What do you usually do in your free time?",
+        "cue_card_html": "",
+        "time_limit": 30,
+        "samples": [
+         {
+          "idea": "Đọc sách và chạy bộ",
+          "content": "<p>I usually read or go jogging in the park near my house. Jogging helps me clear my head after a long day at school.</p>",
+          "vocab": [
+           {
+            "value": "clear my head",
+            "meaning": "làm đầu óc thư thái"
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "key": "q2",
+        "number": 2,
+        "prompt_html": "Do you prefer spending free time alone or with friends?",
+        "cue_card_html": "",
+        "time_limit": 30,
+        "samples": []
+       },
+       {
+        "key": "q3",
+        "number": 3,
+        "prompt_html": "Did you have the same hobbies when you were a child?",
+        "cue_card_html": "",
+        "time_limit": 30,
+        "samples": []
+       },
+       {
+        "key": "q4",
+        "number": 4,
+        "prompt_html": "Is there a new hobby you would like to try?",
+        "cue_card_html": "",
+        "time_limit": 30,
+        "samples": []
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "extra": {
+   "part": 1
+  }
+ }
+}

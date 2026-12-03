@@ -1,0 +1,59 @@
+{
+ "source": "mia:reading-urban-bees",
+ "title": "Reading – Bees in the city",
+ "skill": "reading",
+ "program": "academic",
+ "kind": "practice",
+ "duration_sec": 1200,
+ "task": "",
+ "content": {
+  "schema_version": 2,
+  "sections": [
+   {
+    "key": "p1",
+    "title": "Bees in the city",
+    "blocks": [
+     {"type": "html", "html": "<p><b>A</b> Ten years ago, the idea of keeping bees on the roof of an office building would have struck most city planners as eccentric. Today, hives can be found on hotels in Paris, on the opera house in Oslo and on hundreds of apartment blocks in Tokyo. In London alone, the number of registered colonies more than doubled between 2008 and 2013, reaching an estimated 3,500. Supporters argue that cities offer surprisingly good conditions for bees: parks, gardens and tree-lined streets provide a wide variety of flowers, and urban areas are often free of the agricultural pesticides that have been linked to declining bee populations in the countryside.</p><p><b>B</b> The variety of plants is indeed one of the city's main advantages. A study carried out in the English city of Bristol found that urban honey contained pollen from over 200 plant species, compared with fewer than 50 in honey produced on nearby farmland, where a small number of crops dominate the landscape. Researchers believe this diet makes urban colonies more resilient, because bees that feed on many different plants receive a broader range of nutrients.</p><p><b>C</b> However, not everyone is convinced that the trend is good news. Some ecologists warn that honey bees, which live in colonies of up to 60,000 insects, compete with wild bees for the same limited supply of nectar and pollen. Unlike honey bees, most of Britain's 270 wild bee species live alone and travel only a few hundred metres from their nests, so they cannot easily move elsewhere when food runs short. A survey of London's parks in 2016 concluded that in some central districts there were simply too many hives for the available flowers.</p><p><b>D</b> Disease is a further concern. When hives are placed close together, infections such as the varroa mite can spread quickly from one colony to another. Experienced beekeepers inspect their hives every week during the summer, but many newcomers to the hobby lack the training to recognise early signs of illness. For this reason, several city councils now require beekeepers to complete a short course before they are allowed to keep bees on public land.</p><p><b>E</b> Rather than adding more hives, some conservation groups argue that cities should concentrate on planting. Their campaign, called 'Plant for Pollinators', encourages residents to grow flowering plants on balconies and to leave parts of their lawns uncut. According to the organisers, a single window box of lavender can feed several species of bee for most of the summer.</p><p><b>F</b> Businesses have been quick to see the commercial potential of urban honey. Restaurants advertise dishes made with honey from their own rooftops, and jars of 'city honey' sell for up to three times the price of supermarket brands. Yet for most urban beekeepers money is not the main motivation. In a 2019 survey of members of a London beekeeping association, only 8 per cent said they kept bees to make a profit; the majority said they did it to learn about nature and to feel part of a community.</p>"}
+    ],
+    "groups": [
+     {
+      "key": "g1", "interaction": "select", "question_type": "tfng", "title": "Questions 1–6",
+      "instructions_html": "<p>Do the following statements agree with the information given in the passage? Choose <b>TRUE</b> if the statement agrees with the information, <b>FALSE</b> if the statement contradicts the information, <b>NOT GIVEN</b> if there is no information on this.</p>",
+      "options": [{"key": "TRUE", "html": "TRUE"}, {"key": "FALSE", "html": "FALSE"}, {"key": "NOT GIVEN", "html": "NOT GIVEN"}],
+      "questions": [
+       {"key": "q1", "number": 1, "prompt_html": "The number of registered bee colonies in London more than doubled between 2008 and 2013.", "answer": ["TRUE"], "explanation": {"vi": "Đoạn A: \"the number of registered colonies more than doubled between 2008 and 2013\".", "en": ""}},
+       {"key": "q2", "number": 2, "prompt_html": "Bees in the countryside are exposed to fewer pesticides than bees in cities.", "answer": ["FALSE"], "explanation": {"vi": "Đoạn A nói ngược lại: thành phố thường không có thuốc trừ sâu nông nghiệp, còn ở nông thôn thuốc trừ sâu bị cho là làm giảm số ong.", "en": ""}},
+       {"key": "q3", "number": 3, "prompt_html": "Honey from Bristol sells at a higher price than honey from nearby farms.", "answer": ["NOT GIVEN"], "explanation": {"vi": "Đoạn B chỉ so sánh số loài phấn hoa, không nói gì về giá mật ong Bristol.", "en": ""}},
+       {"key": "q4", "number": 4, "prompt_html": "Most wild bee species in Britain live in large colonies.", "answer": ["FALSE"], "explanation": {"vi": "Đoạn C: \"most of Britain's 270 wild bee species live alone\" – phần lớn sống đơn độc.", "en": ""}},
+       {"key": "q5", "number": 5, "prompt_html": "Some city councils have introduced training requirements for beekeepers who use public land.", "answer": ["TRUE"], "explanation": {"vi": "Đoạn D: \"several city councils now require beekeepers to complete a short course before they are allowed to keep bees on public land\".", "en": ""}},
+       {"key": "q6", "number": 6, "prompt_html": "The 'Plant for Pollinators' campaign has received government funding.", "answer": ["NOT GIVEN"], "explanation": {"vi": "Đoạn E giới thiệu chiến dịch của các nhóm bảo tồn nhưng không nhắc đến nguồn tài trợ.", "en": ""}}
+      ]
+     },
+     {
+      "key": "g2", "interaction": "gap", "question_type": "note_completion", "title": "Questions 7–10",
+      "instructions_html": "<p>Complete the notes below. Choose <b>ONE WORD AND/OR A NUMBER</b> from the passage for each answer.</p>",
+      "content_html": "<h4>Urban beekeeping – key facts</h4><ul><li>Bristol study: city honey contained pollen from more than <span class=\"mia-gap\" data-q=\"q7\"></span> plant species</li><li>Most wild bees fly only a few hundred <span class=\"mia-gap\" data-q=\"q8\"></span> from their nests</li><li>The varroa <span class=\"mia-gap\" data-q=\"q9\"></span> can spread quickly between hives that are close together</li><li>One window box of <span class=\"mia-gap\" data-q=\"q10\"></span> can feed several bee species through the summer</li></ul>",
+      "options": [],
+      "questions": [
+       {"key": "q7", "number": 7, "prompt_html": "", "answer": ["200"], "accept": ["two hundred"], "explanation": {"vi": "Đoạn B: \"pollen from over 200 plant species\".", "en": ""}},
+       {"key": "q8", "number": 8, "prompt_html": "", "answer": ["metres"], "accept": ["meters"], "explanation": {"vi": "Đoạn C: \"travel only a few hundred metres from their nests\".", "en": ""}},
+       {"key": "q9", "number": 9, "prompt_html": "", "answer": ["mite"], "explanation": {"vi": "Đoạn D: \"infections such as the varroa mite can spread quickly\".", "en": ""}},
+       {"key": "q10", "number": 10, "prompt_html": "", "answer": ["lavender"], "explanation": {"vi": "Đoạn E: \"a single window box of lavender can feed several species of bee\".", "en": ""}}
+      ]
+     },
+     {
+      "key": "g3", "interaction": "choice", "question_type": "mcq", "title": "Questions 11–13",
+      "instructions_html": "<p>Choose the correct letter, <b>A, B, C</b> or <b>D</b>.</p>",
+      "options": [],
+      "questions": [
+       {"key": "q11", "number": 11, "prompt_html": "What does the writer say about honey bee colonies?", "options": [{"key": "A", "html": "They can contain up to 60,000 bees."}, {"key": "B", "html": "They avoid city parks."}, {"key": "C", "html": "They travel shorter distances than wild bees."}, {"key": "D", "html": "They are rarely affected by disease."}], "answer": ["A"], "explanation": {"vi": "Đoạn C: \"honey bees, which live in colonies of up to 60,000 insects\".", "en": ""}},
+       {"key": "q12", "number": 12, "prompt_html": "Why do some conservation groups prefer planting to adding more hives?", "options": [{"key": "A", "html": "Hives are too expensive to maintain."}, {"key": "B", "html": "More flowers provide food for many kinds of bee."}, {"key": "C", "html": "Residents do not like living near bees."}, {"key": "D", "html": "Councils have banned new hives."}], "answer": ["B"], "explanation": {"vi": "Đoạn E: thay vì thêm tổ ong, nên trồng hoa – một chậu hoa oải hương nuôi được nhiều loài ong (giải quyết vấn đề thiếu thức ăn ở đoạn C).", "en": ""}},
+       {"key": "q13", "number": 13, "prompt_html": "According to the 2019 survey, most London beekeepers keep bees mainly to", "options": [{"key": "A", "html": "earn money."}, {"key": "B", "html": "supply honey to restaurants."}, {"key": "C", "html": "learn about nature and be part of a community."}, {"key": "D", "html": "protect wild bees."}], "answer": ["C"], "explanation": {"vi": "Đoạn F: \"the majority said they did it to learn about nature and to feel part of a community\"; chỉ 8% vì lợi nhuận.", "en": ""}}
+      ]
+     }
+    ]
+   }
+  ],
+  "extra": {}
+ }
+}

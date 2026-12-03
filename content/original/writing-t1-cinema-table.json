@@ -1,0 +1,29 @@
+{
+ "source": "mia:writing-t1-cinema-table",
+ "title": "Writing Task 1 – Cinema attendance by age group (table)",
+ "skill": "writing",
+ "program": "academic",
+ "kind": "practice",
+ "duration_sec": 1200,
+ "task": "1",
+ "content": {
+  "schema_version": 2,
+  "sections": [
+   {
+    "key": "task",
+    "title": "Cinema attendance by age group",
+    "blocks": [
+     {"type": "html", "html": "<p><i>You should spend about 20 minutes on this task.</i></p><p><b>The table below shows the percentage of people in one country who went to the cinema at least once a month in 2000, 2010 and 2020, by age group.</b></p><p><b>Summarise the information by selecting and reporting the main features, and make comparisons where relevant.</b></p><p><i>Write at least 150 words.</i></p><table class=\"mia-data\"><thead><tr><th>Age group</th><th>2000</th><th>2010</th><th>2020</th></tr></thead><tbody><tr><td>15–24</td><td>52%</td><td>61%</td><td>38%</td></tr><tr><td>25–34</td><td>40%</td><td>45%</td><td>30%</td></tr><tr><td>35–54</td><td>24%</td><td>27%</td><td>21%</td></tr><tr><td>55 and over</td><td>9%</td><td>14%</td><td>16%</td></tr></tbody></table>"}
+    ],
+    "groups": [{"key": "essay", "interaction": "essay", "question_type": "", "questions": [{"key": "essay", "number": 1, "prompt_html": "", "min_words": 150}]}]
+   }
+  ],
+  "extra": {
+   "task": 1,
+   "guide_html": "<h3>Task 1 – Bảng số liệu thay đổi theo thời gian</h3><ul><li>Mở bài: paraphrase đề (the table illustrates / compares… the proportion of…).</li><li><b>Overview</b> (bắt buộc): 2 đặc điểm lớn nhất – nhóm trẻ luôn đi nhiều nhất; ba nhóm dưới 55 tăng rồi giảm, chỉ nhóm 55+ tăng liên tục.</li><li>Thân bài 1: nhóm 15–24 và 25–34 (cao nhất, giảm mạnh 2010→2020). Thân bài 2: nhóm 35–54 và 55+.</li><li>Không cần nêu hết mọi con số; chọn số đầu, đỉnh, cuối. Tránh đưa ra lý do (không có trong bảng).</li></ul>",
+   "outline": [
+    {"name": "Bài mẫu (band 7+)", "html": "<p>The table compares the proportion of people in four age groups who visited the cinema at least once a month in a particular country in 2000, 2010 and 2020.</p><p>Overall, younger people were the most frequent cinema-goers throughout the period. Attendance in the three groups under 55 rose between 2000 and 2010 before falling by 2020, whereas the figure for the oldest group increased steadily.</p><p>Among 15- to 24-year-olds, the percentage who went to the cinema monthly grew from 52% in 2000 to a peak of 61% in 2010, but then dropped sharply to 38% in 2020. A similar pattern can be seen for the 25–34 age group, whose figure increased slightly from 40% to 45% before declining to 30%, the lowest level for this group in the three years shown.</p><p>The changes among middle-aged people were much smaller. The proportion of 35- to 54-year-olds attending regularly rose marginally from 24% to 27% and then fell to 21%. By contrast, people aged 55 and over were the only group to show continuous growth, with their attendance almost doubling from 9% in 2000 to 16% in 2020. As a result, the gap between the oldest and the youngest age groups narrowed considerably over the twenty years.</p>"}
+   ]
+  }
+ }
+}

@@ -1,0 +1,68 @@
+{
+ "source": "mia:reading-teen-sleep",
+ "title": "Reading – Teenagers and the school clock",
+ "skill": "reading",
+ "program": "academic",
+ "kind": "practice",
+ "duration_sec": 1200,
+ "task": "",
+ "content": {
+  "schema_version": 2,
+  "sections": [
+   {
+    "key": "p1",
+    "title": "Teenagers and the school clock",
+    "blocks": [
+     {"type": "html", "html": "<p><b>A</b> For decades, parents and teachers assumed that teenagers who stayed up late and struggled to get out of bed in the morning were simply lazy or undisciplined. Research over the past thirty years has overturned this view. Scientists now know that during adolescence the body's internal clock shifts, so that the hormone melatonin, which makes us feel sleepy, is released around two hours later in the evening than it is in younger children or adults.</p><p><b>B</b> This biological change collides with the timetable of most secondary schools, which often begin before eight o'clock. A teenager who cannot fall asleep before midnight but must wake at 6.30 is likely to sleep for only six or seven hours, well below the eight to ten hours that sleep specialists recommend for this age group. Surveys in several countries suggest that more than half of all fifteen-year-olds are regularly short of sleep.</p><p><b>C</b> The consequences go beyond tiredness. Lack of sleep has been linked to poorer concentration and memory, which are essential for learning. It also affects mood: teenagers who sleep less than seven hours are more likely to report feelings of anxiety and sadness. Some studies have also found a connection between short sleep and a higher number of road accidents among young drivers.</p><p><b>D</b> In response, a number of schools have experimented with later start times. When a group of schools in the American state of Minnesota moved the start of the day from 7.15 to 8.40, students slept on average an extra hour per night. Attendance improved, fewer students fell asleep in class, and teachers reported that pupils were more alert during the first lesson.</p><p><b>E</b> Changing the timetable is not always simple. Later starts can mean that sports training and part-time jobs finish later in the evening, and parents who drive their children to school may find the new times inconvenient. Bus companies may also need to reorganise their routes. Critics argue that these practical costs outweigh the benefits, but supporters reply that the evidence about teenage health is too strong to ignore.</p>"}
+    ],
+    "groups": [
+     {
+      "key": "g1", "interaction": "select", "question_type": "matching_heading", "title": "Questions 14–18",
+      "instructions_html": "<p>The passage has five paragraphs, <b>A–E</b>. Choose the correct heading for each paragraph from the list of headings below.</p>",
+      "options": [
+       {"key": "i", "html": "Problems that later start times can create"},
+       {"key": "ii", "html": "A natural change in the timing of sleep"},
+       {"key": "iii", "html": "Why teenagers prefer studying at night"},
+       {"key": "iv", "html": "The results of a school experiment"},
+       {"key": "v", "html": "A mismatch between biology and the school day"},
+       {"key": "vi", "html": "Effects of sleep loss on learning, emotions and safety"},
+       {"key": "vii", "html": "How much sleep adults need"},
+       {"key": "viii", "html": "Government plans to change school hours"}
+      ],
+      "questions": [
+       {"key": "q14", "number": 14, "prompt_html": "Paragraph A", "answer": ["ii"], "explanation": {"vi": "Đoạn A giải thích đồng hồ sinh học dịch chuyển, melatonin tiết muộn hơn 2 giờ.", "en": ""}},
+       {"key": "q15", "number": 15, "prompt_html": "Paragraph B", "answer": ["v"], "explanation": {"vi": "Đoạn B: thay đổi sinh học \"collides with the timetable\" – lệch giữa sinh học và giờ học.", "en": ""}},
+       {"key": "q16", "number": 16, "prompt_html": "Paragraph C", "answer": ["vi"], "explanation": {"vi": "Đoạn C nêu tác hại tới tập trung/trí nhớ (học), cảm xúc (lo âu) và an toàn (tai nạn giao thông).", "en": ""}},
+       {"key": "q17", "number": 17, "prompt_html": "Paragraph D", "answer": ["iv"], "explanation": {"vi": "Đoạn D mô tả kết quả thử nghiệm ở các trường Minnesota.", "en": ""}},
+       {"key": "q18", "number": 18, "prompt_html": "Paragraph E", "answer": ["i"], "explanation": {"vi": "Đoạn E nêu khó khăn thực tế: thể thao, việc làm thêm, phụ huynh, xe buýt.", "en": ""}}
+      ]
+     },
+     {
+      "key": "g2", "interaction": "select", "question_type": "tfng", "title": "Questions 19–22",
+      "instructions_html": "<p>Do the following statements agree with the information given in the passage? Choose <b>TRUE</b>, <b>FALSE</b> or <b>NOT GIVEN</b>.</p>",
+      "options": [{"key": "TRUE", "html": "TRUE"}, {"key": "FALSE", "html": "FALSE"}, {"key": "NOT GIVEN", "html": "NOT GIVEN"}],
+      "questions": [
+       {"key": "q19", "number": 19, "prompt_html": "Melatonin is released earlier in the evening in teenagers than in adults.", "answer": ["FALSE"], "explanation": {"vi": "Đoạn A: melatonin tiết ra muộn hơn khoảng hai giờ (\"two hours later\").", "en": ""}},
+       {"key": "q20", "number": 20, "prompt_html": "Sleep specialists recommend eight to ten hours of sleep for teenagers.", "answer": ["TRUE"], "explanation": {"vi": "Đoạn B: \"the eight to ten hours that sleep specialists recommend for this age group\".", "en": ""}},
+       {"key": "q21", "number": 21, "prompt_html": "Teenagers who sleep less than seven hours are more likely to feel anxious.", "answer": ["TRUE"], "explanation": {"vi": "Đoạn C: \"more likely to report feelings of anxiety and sadness\".", "en": ""}},
+       {"key": "q22", "number": 22, "prompt_html": "The schools in Minnesota also made the school day shorter.", "answer": ["NOT GIVEN"], "explanation": {"vi": "Đoạn D chỉ nói đổi giờ bắt đầu, không nói gì về độ dài ngày học.", "en": ""}}
+      ]
+     },
+     {
+      "key": "g3", "interaction": "gap", "question_type": "gap_fill", "title": "Questions 23–26",
+      "instructions_html": "<p>Complete the sentences below. Choose <b>NO MORE THAN TWO WORDS</b> from the passage for each answer.</p>",
+      "content_html": "<p>23. In the past, adults believed that teenagers who got up late were lazy or <span class=\"mia-gap\" data-q=\"q23\"></span>.</p><p>24. Short sleep has been connected with more road <span class=\"mia-gap\" data-q=\"q24\"></span> involving young drivers.</p><p>25. After the change in Minnesota, students slept an extra <span class=\"mia-gap\" data-q=\"q25\"></span> each night.</p><p>26. Later school hours may mean that bus companies have to reorganise their <span class=\"mia-gap\" data-q=\"q26\"></span>.</p>",
+      "options": [],
+      "questions": [
+       {"key": "q23", "number": 23, "prompt_html": "", "answer": ["undisciplined"], "explanation": {"vi": "Đoạn A: \"simply lazy or undisciplined\".", "en": ""}},
+       {"key": "q24", "number": 24, "prompt_html": "", "answer": ["accidents"], "explanation": {"vi": "Đoạn C: \"a higher number of road accidents among young drivers\".", "en": ""}},
+       {"key": "q25", "number": 25, "prompt_html": "", "answer": ["hour"], "accept": ["one hour", "an hour"], "explanation": {"vi": "Đoạn D: \"students slept on average an extra hour per night\".", "en": ""}},
+       {"key": "q26", "number": 26, "prompt_html": "", "answer": ["routes"], "explanation": {"vi": "Đoạn E: \"Bus companies may also need to reorganise their routes\".", "en": ""}}
+      ]
+     }
+    ]
+   }
+  ],
+  "extra": {}
+ }
+}

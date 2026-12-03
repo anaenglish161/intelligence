@@ -1,0 +1,70 @@
+{
+ "source": "mia:speaking-p3-environment",
+ "title": "Speaking Part 3 – Environment and lifestyle",
+ "skill": "speaking",
+ "program": "academic",
+ "kind": "practice",
+ "duration_sec": 600,
+ "task": "3",
+ "content": {
+  "schema_version": 2,
+  "sections": [
+   {
+    "key": "speaking",
+    "title": "Speaking Part 3 – Environment and lifestyle",
+    "blocks": [],
+    "groups": [
+     {
+      "key": "g1",
+      "interaction": "speech",
+      "question_type": "",
+      "questions": [
+       {
+        "key": "q1",
+        "number": 1,
+        "prompt_html": "Why do many people find it hard to live in an environmentally friendly way?",
+        "cue_card_html": "",
+        "time_limit": 60,
+        "samples": []
+       },
+       {
+        "key": "q2",
+        "number": 2,
+        "prompt_html": "Who should be responsible for protecting the environment: governments or individuals?",
+        "cue_card_html": "",
+        "time_limit": 60,
+        "samples": [
+         {
+          "idea": "Cả hai, nhưng chính phủ dẫn dắt",
+          "content": "<p>I think it's a shared responsibility, but governments have to take the lead. Individuals can recycle or use less plastic, but only governments can pass laws that make big polluters change their behaviour.</p>",
+          "vocab": [
+           {
+            "value": "take the lead",
+            "meaning": "dẫn đầu"
+           },
+           {
+            "value": "polluters",
+            "meaning": "bên gây ô nhiễm"
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "key": "q3",
+        "number": 3,
+        "prompt_html": "How might people's lifestyles change in the next twenty years because of climate change?",
+        "cue_card_html": "",
+        "time_limit": 60,
+        "samples": []
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "extra": {
+   "part": 3
+  }
+ }
+}

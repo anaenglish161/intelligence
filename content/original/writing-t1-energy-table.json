@@ -1,0 +1,29 @@
+{
+ "source": "mia:writing-t1-energy-table",
+ "title": "Writing Task 1 – Electricity sources in two countries (table)",
+ "skill": "writing",
+ "program": "academic",
+ "kind": "practice",
+ "duration_sec": 1200,
+ "task": "1",
+ "content": {
+  "schema_version": 2,
+  "sections": [
+   {
+    "key": "task",
+    "title": "Electricity sources in two countries",
+    "blocks": [
+     {"type": "html", "html": "<p><i>You should spend about 20 minutes on this task.</i></p><p><b>The table below shows the sources of electricity generated in Country A and Country B in 2022 (percentage of total).</b></p><p><b>Summarise the information by selecting and reporting the main features, and make comparisons where relevant.</b></p><p><i>Write at least 150 words.</i></p><table class=\"mia-data\"><thead><tr><th>Source</th><th>Country A</th><th>Country B</th></tr></thead><tbody><tr><td>Coal</td><td>48%</td><td>12%</td></tr><tr><td>Natural gas</td><td>22%</td><td>18%</td></tr><tr><td>Hydropower</td><td>18%</td><td>9%</td></tr><tr><td>Nuclear</td><td>0%</td><td>34%</td></tr><tr><td>Wind and solar</td><td>10%</td><td>25%</td></tr><tr><td>Other</td><td>2%</td><td>2%</td></tr></tbody></table>"}
+    ],
+    "groups": [{"key": "essay", "interaction": "essay", "question_type": "", "questions": [{"key": "essay", "number": 1, "prompt_html": "", "min_words": 150}]}]
+   }
+  ],
+  "extra": {
+   "task": 1,
+   "guide_html": "<h3>Task 1 – Bảng so sánh (một thời điểm)</h3><ul><li>Không có thay đổi theo thời gian → dùng ngôn ngữ so sánh: <i>account for, make up, the largest share, twice as much as, by contrast</i>.</li><li>Overview: Country A phụ thuộc nhiên liệu hoá thạch (than là lớn nhất), Country B đa dạng hơn, dựa nhiều vào hạt nhân và năng lượng tái tạo.</li><li>Nhóm số liệu theo nước hoặc theo loại nguồn; nêu số cụ thể và phép so sánh.</li></ul>",
+   "outline": [
+    {"name": "Bài mẫu (band 7+)", "html": "<p>The table illustrates the proportion of electricity that Country A and Country B produced from six different sources in 2022.</p><p>Overall, Country A relied heavily on fossil fuels, with coal being by far its main source, whereas Country B had a more varied mix dominated by nuclear power and renewable energy.</p><p>In Country A, coal accounted for almost half of all electricity generated (48%), followed by natural gas at 22%. Together, these two fossil fuels supplied 70% of the country's power. Hydropower contributed a further 18%, while wind and solar made up only 10%. Country A did not generate any electricity from nuclear plants.</p><p>Country B presented a very different picture. Its largest source was nuclear energy, which provided just over a third of its electricity (34%), and wind and solar power produced a quarter, two and a half times the share in Country A. Coal and gas were much less important, at 12% and 18% respectively, and hydropower accounted for 9%, half the figure for Country A. In both countries, other sources represented a negligible 2%.</p>"}
+   ]
+  }
+ }
+}

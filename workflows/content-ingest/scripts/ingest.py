@@ -6,6 +6,7 @@ Envelope: {"source": "origin:id", "title", "skill", "program", "kind", "duration
 Auth (first that is set):
   MIA_WP_USER + MIA_WP_APP_PASSWORD   Application Password of a "Claude agent" user (Basic auth)
   MIA_BEARER                          OAuth access token
+  MIA_API_KEY                         Mia Data API key (admin, maintenance only)
   (none)                              a Claude cloud proxy adds the Authorization header itself
 Never print or save the credentials.
 """
@@ -22,6 +23,8 @@ def auth_headers():
         return {"Authorization": "Basic " + base64.b64encode(f"{user}:{pw}".encode()).decode()}
     if os.environ.get("MIA_BEARER"):
         return {"Authorization": "Bearer " + os.environ["MIA_BEARER"]}
+    if os.environ.get("MIA_API_KEY"):  # Mia Data API key (admin); only for maintenance runs
+        return {"X-Mia-Api-Key": os.environ["MIA_API_KEY"]}
     return {}
 
 
