@@ -25,3 +25,9 @@
 
 ## Hiện trạng server (2026-12-03)
 - 2026-12-03: chủ dự án đã cài WordPress vào `public_html`, deploy chạy thành công.
+
+## Chốt thêm (2026-12-03, nhóm 2)
+- Chấm Speaking/Writing: **AI chấm trước + giáo viên duyệt/chỉnh** trong wp-admin. Speaking cần chuyển giọng nói thành chữ trước khi AI chấm.
+- File audio (đề Listening, bài ghi âm Speaking): **lưu trên Hostinger** (thư viện media / uploads). Cần theo dõi dung lượng.
+- Đăng nhập: **email + mật khẩu** (trang riêng, không dùng wp-login) và **Google**.
+- Ngôn ngữ giao diện: **song ngữ Việt / Anh ngay từ đầu**, có nút chuyển. Đề thi bằng tiếng Anh.
