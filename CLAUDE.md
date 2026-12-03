@@ -1,0 +1,23 @@
+# CLAUDE.md — intelligence (bộ não dự án derival.online)
+
+Repo này là nguồn sự thật cho AI khi làm việc với các repo của `anaenglish161`.
+Đọc theo thứ tự trước khi làm bất kỳ việc gì:
+
+1. `memory/00-project-context.md`: vai trò các repo, quy tắc làm việc
+2. `memory/03-requirements.md`: yêu cầu đã chốt
+3. `conventions/`: quy ước code, git, đặt tên
+4. `decisions/`: các quyết định kiến trúc (ADR)
+5. `memory/02-open-questions.md`: những gì chưa chốt, đừng tự đoán
+
+## Quy tắc bắt buộc
+- Giao tiếp với chủ dự án bằng **tiếng Việt**.
+- Hỏi lần lượt từng nhóm câu hỏi để làm rõ phạm vi; **không code khi chưa được cho phép**.
+- Mỗi khi chốt một điều mới: cập nhật `memory/` (và thêm ADR nếu là quyết định kiến trúc).
+- Không đưa secrets (SSH key, mật khẩu, token) vào bất kỳ repo nào.
+
+## Bản đồ repo
+| Repo | Nội dung |
+|---|---|
+| `intelligence` | memory, quy ước, ADR |
+| `design` | system design, kiến trúc, design tokens |
+| `wordpress` | `wp-content/themes/mia-theme`, `wp-content/plugins/mia-core`, workflow deploy |
