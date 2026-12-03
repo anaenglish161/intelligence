@@ -22,3 +22,16 @@ Phạm vi và quyết định: `03-requirements.md` nhóm 6. Đặc tả + ma tr
 ## Ghi chú kỹ thuật
 - Gọi API YouPass bằng script trên máy bị chặn (classifier) → chỉ lấy qua trang đã đăng nhập.
 - Browser pane không gọi được localhost từ trang https → dùng raw sink trên derival.online.
+
+## Cập nhật checkpoint (2026-12-04, khi hết usage)
+- wordpress tới commit "tools/smoke.php" (mia-core 0.9.0 + sửa lỗi nộp Writing/Speaking đã deploy).
+- Đang chạy nền (có thể dừng giữa chừng, đều chạy tiếp được):
+  1. Bộ thu trong tab YouPass của browser pane (`window.__P`), đã xong 149 full đề, ~1.200/4.054 đề lẻ.
+     Nếu tab đóng: chạy lại đoạn collector (bỏ qua id đã có bằng `GET /wp-json/mia-core/v1/raw?path=youpass/quiz/<id>.json`).
+  2. Sao chép media: `python sync_all.py --work D:/2_MIA/youpass/work --step mirror` (~500/5.922, lưu `media-map.json`).
+- Việc tiếp theo, theo thứ tự:
+  1. Khi bộ thu xong: `sync_all.py --step fetch`, `--step build`, `--step mirror`, rồi `--step push` (xuất bản đề không lỗi; đề lỗi để Nháp, xem `work/report.json`).
+  2. Xoá option `mia_raw_token` trên site để tắt raw sink.
+  3. Chạy `php tools/smoke.php D:/2_MIA/wordpress 6` sau mỗi thay đổi PHP.
+  4. Chủ dự án: đăng nhập `mia-qa` trên derival.online trong browser pane để Claude kiểm thử production (Claude không được nhập mật khẩu production); nhập khoá OpenAI ở Mia → Settings.
+  5. Cập nhật matrix (LS-05 không có toạ độ bản đồ trong dữ liệu → giữ B), báo cáo bàn giao.
