@@ -37,6 +37,21 @@ def http(url, data=None, method=None, timeout=120):
             time.sleep(3 * (i + 1))
 
 
+def safe_post(path, body, tries=4):
+    """post() that survives proxy errors / HTML bodies (Hostinger under load) with retries."""
+    last = None
+    for i in range(tries):
+        try:
+            r = post(SITE, path, body)
+            if not (isinstance(r, dict) and r.get("error") in (429, 500, 502, 503, 504)):
+                return r
+            last = r
+        except Exception as e:  # noqa: BLE001
+            last = {"error": "exception", "body": str(e)[:200]}
+        time.sleep(5 * (i + 1))
+    return last or {"error": "unknown"}
+
+
 def jload(p, default):
     try:
         return json.loads(Path(p).read_text(encoding="utf-8"))
@@ -141,14 +156,14 @@ def media_in(e):
     return sorted({m.group(1) for m in MEDIA_RE.finditer(s)})
 
 
-def step_mirror(work, workers=6):
+def step_mirror(work, workers=4):
     envs = jload(work / "envelopes.json", [])
     cache = jload(work / "media-map.json", {})
     urls = sorted({u for e in envs for u in media_in(e)} - set(cache))
     print(f"media: {len(urls)} to copy ({len(cache)} done)")
 
     def one(u):
-        r = post(SITE, "ingest/media", {"url": u, "source_url": u})
+        r = safe_post("ingest/media", {"url": u, "source_url": u})
         return u, r
     done = 0
     with cf.ThreadPoolExecutor(workers) as ex:
@@ -188,7 +203,7 @@ def step_push(work, publish=True, workers=4):
         if pushed.get(e["source"]) == key:
             return e["source"], {"result": "skip"}, probs
         e["publish"] = publish and not probs
-        return e["source"], post(SITE, "ingest", e), probs, key
+        return e["source"], safe_post("ingest", e), probs, key
     with cf.ThreadPoolExecutor(workers) as ex:
         for i, res in enumerate(ex.map(one, envs), 1):
             src, r, probs = res[0], res[1], res[2]

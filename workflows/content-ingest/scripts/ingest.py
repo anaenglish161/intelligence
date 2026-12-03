@@ -37,7 +37,11 @@ def post(site, path, body=None, method="POST"):
         with urllib.request.urlopen(req, timeout=120) as r:
             return json.loads(r.read())
     except urllib.error.HTTPError as e:
-        return {"error": e.code, "body": json.loads(e.read() or b"{}")}
+        raw = e.read() or b"{}"
+        try:
+            return {"error": e.code, "body": json.loads(raw)}
+        except ValueError:
+            return {"error": e.code, "body": raw[:300].decode("utf-8", "replace")}
 
 
 def main():

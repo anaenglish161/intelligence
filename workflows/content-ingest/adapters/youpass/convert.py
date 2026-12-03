@@ -367,7 +367,7 @@ def problems(skill, env):
         out.append("missing audio")
     if skill == "listening" and not any(b["type"] == "audio" for s in secs for b in s["blocks"]):
         out.append("no audio block")
-    if skill == "reading" and not all(any(b["type"] in ("html", "passage") and (b.get("paras") or text(b.get("html") or b.get("head_html"))) for b in s["blocks"]) for s in secs):
+    if skill == "reading" and not all(sum(len(t) for b in s["blocks"] for t in ([text(b.get("html"))] if b["type"] == "html" else [" ".join(sum(b.get("paras") or [], []))] if b["type"] == "passage" else [])) >= 400 for s in secs):
         out.append("empty passage")
     if skill == "speaking" and not all(text(q.get("prompt_html")) or text(q.get("cue_card_html")) for q in qs):
         out.append("empty speaking question")
