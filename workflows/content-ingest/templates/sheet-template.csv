@@ -1,0 +1,5 @@
+item_key,program,skill,title,kind,duration_min,task,section,section_title,section_html,audio_url,transcript_html,image_url,group,interaction,question_type,instructions,group_options,content_html,number,prompt,options,answer,accept,explanation_vi,extra_json
+r-demo-1,academic,reading,Demo – The honey bee,practice,20,,p1,Passage 1,"<p>Honey bees live in colonies of up to 60,000 bees...</p><p>Each colony has a single queen...</p>",,,,g1,select,tfng,Do the following statements agree with the information in the passage?,TRUE|FALSE|NOT GIVEN,,1,A colony can have more than one queen.,,FALSE,,Bài viết nói mỗi đàn chỉ có một ong chúa (single queen).,
+r-demo-1,,,,,,,p1,,,,,,g1,,,,,,2,Colonies may contain 60000 bees.,,TRUE,,"Câu 'up to 60,000 bees' xác nhận.",
+r-demo-1,,,,,,,p1,,,,,,g2,gap,gap_fill,Write ONE WORD ONLY.,,"<p>Worker bees collect <span class=""mia-gap"" data-q=""q3""></span> from flowers.</p>",3,,,nectar,,Đoạn 2: workers collect nectar.,
+r-demo-1,,,,,,,p1,,,,,,g3,choice,mcq,Choose the correct letter.,,,4,What is the main topic?,A=Bee diseases|B=Life in a colony|C=Honey prices,B,,Toàn bài mô tả đời sống trong đàn.,

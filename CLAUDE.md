@@ -23,6 +23,15 @@ Repo này là nguồn sự thật cho AI khi làm việc với các repo của `
 | `design` | system design, kiến trúc, design tokens |
 | `wordpress` | `wp-content/themes/mia-theme`, `wp-content/plugins/mia-core`, workflow deploy |
 
+## Workflows (`workflows/`)
+| Thư mục | Dùng khi |
+|---|---|
+| `content-ingest/` | Nhập đề vào WordPress (tài liệu, Excel/Sheets, dữ liệu cào local) |
+| `grading/` | Claude chấm nháp Writing/Speaking qua MCP |
+| `reports/` | Viết báo cáo đánh giá học viên |
+| `mcp/` | Kết nối Claude Code / cloud / claude.ai với site |
+| `google-sync/` | Đồng bộ Google Sheets + sao lưu Drive (Apps Script) |
+
 ## Skills
 - `skills/wordpress-data/`: đọc/sửa dữ liệu trên derival.online (SQL, file, media, options) qua Mia Data API.
   Khi được giao việc với dữ liệu trên site đang chạy, đọc `SKILL.md` trước.

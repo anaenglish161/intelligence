@@ -9,3 +9,5 @@ Mỗi quyết định một file `NNNN-tieu-de.md`, gồm: Bối cảnh, Quyết
 | 0003 | Classic theme + logic trong plugin | Accepted |
 | 0005 | Ngôn ngữ giao diện xác định bằng URL | Accepted |
 | 0006 | Mia Data API: REST API toàn quyền dữ liệu, xác thực bằng API key | Accepted |
+| 0007 | Mô hình nội dung chung (mia_item, schema v2, 3 bảng) | Accepted |
+| 0008 | Máy chủ MCP + OAuth trong mia-core | Accepted |

@@ -3,12 +3,14 @@
 - [x] Nền tảng 3 repo, deploy tự động
 - [x] Bộ nhận diện Mia, tokens, sitemap, luồng người dùng, mô hình dữ liệu (`design`)
 - [x] Theme: trang chủ thương hiệu Mia, song ngữ
-- [x] Mia Data API (`mia-data/v1`) + skill `skills/wordpress-data/` (deploy f1b6a98, mặc định đang tắt)
-- [ ] Tài khoản: đăng ký / đăng nhập email + Google, trang riêng (không wp-login)
-- [ ] Soạn đề Reading trong wp-admin (form + nhập file)
-- [ ] Danh sách đề + giao diện làm bài Reading (đồng hồ, highlight, đánh dấu, tự lưu)
-- [ ] Kết quả: điểm, band, giải thích, làm lại; sổ từ vựng
-- [ ] Listening (audio)
-- [ ] Writing (AI chấm + giáo viên duyệt)
-- [ ] Speaking (ghi âm, chuyển giọng nói thành chữ, AI + giáo viên)
-- [ ] Thống kê tiến bộ
+- [x] Mia Data API (`mia-data/v1`) + skill `skills/wordpress-data/`
+- [x] Đợt 1 — nền dữ liệu: `mia_item`, schema v2, 3 bảng, chấm trên server, lịch sử làm bài, xem lại bài (mia-core 0.6–0.7)
+- [x] Đợt 2 — học viên: đăng nhập bắt buộc, tự đăng ký chờ duyệt, admin tạo lẻ/hàng loạt + phiếu, lớp, giáo viên, khoá khi sai nhiều
+- [x] Đợt 3 — báo cáo (hồ sơ, lớp, dạng câu yếu, bỏ học), xuất CSV/XLSX/JSON, endpoint export/backup + Apps Script (`workflows/google-sync`)
+- [x] Đợt 4 — MCP trong mia-core (17 công cụ), workflow chấm (`workflows/grading`), báo cáo (`workflows/reports`)
+- [x] Đợt 5 — Ingest service + `workflows/content-ingest` (document, sheet, youpass-local; validate.py, ingest.py)
+- [x] Đợt 6 — OAuth cho claude.ai custom connector
+- [ ] Chủ dự án: tạo tài khoản học viên/giáo viên thật, cài Apps Script, tạo user Claude agent
+- [ ] Kho đề thật: chờ nguồn hợp lệ (M1) hoặc soạn qua Excel/tài liệu
+- [ ] Speaking: chuyển giọng nói thành chữ để Claude chấm được (còn mở)
+- [ ] Sổ từ vựng, tra từ, đề full mock test, thống kê nâng cao
