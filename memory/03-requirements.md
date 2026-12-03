@@ -22,5 +22,4 @@
 - Secrets SSH và variable `DEPLOY_PATH` **đã được thêm** vào repo `wordpress`.
 
 ## Hiện trạng server (2026-12-03)
-- `public_html` chỉ có `.git` và `README.md` (do Git của Hostinger clone), **chưa cài WordPress** → web trả 403.
-- Việc của chủ dự án: gỡ Git trong hPanel, xoá `.git` và `README.md`, cài WordPress bằng auto-install.
+- 2026-12-03: chủ dự án đã cài WordPress vào `public_html`, deploy chạy thành công.
