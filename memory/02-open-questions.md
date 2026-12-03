@@ -5,8 +5,8 @@
 Còn mở:
 1. Có cần môi trường staging (subdomain) không? Hiện tại: chưa, deploy thẳng production.
 2. Thanh toán: tạm hoãn (MVP miễn phí).
-3. Song ngữ làm bằng plugin nào (Polylang, WPML) hay tự viết?
+3. Song ngữ: đã chọn tự viết theo URL (ADR 0005). Còn mở: có cần URL dạng `/en/` cho SEO không?
 4. Nhà cung cấp AI chấm bài và chuyển giọng nói thành chữ; ngân sách API mỗi tháng.
 8. Tra từ trong bài dùng từ điển nào?
-5. Định dạng design tokens và quy trình đưa từ `design` sang theme.
+5. Design tokens: DTCG JSON ở `design/tokens`, theme chép tay sang biến CSS `--mia-*`. Còn mở: có tự động sinh CSS không?
 6. Có cần backup tự động trước mỗi lần deploy không?

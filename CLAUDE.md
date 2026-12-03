@@ -5,9 +5,10 @@ Repo này là nguồn sự thật cho AI khi làm việc với các repo của `
 
 1. `memory/00-project-context.md`: vai trò các repo, quy tắc làm việc
 2. `memory/03-requirements.md`: yêu cầu đã chốt
-3. `conventions/`: quy ước code, git, đặt tên
-4. `decisions/`: các quyết định kiến trúc (ADR)
-5. `memory/02-open-questions.md`: những gì chưa chốt, đừng tự đoán
+3. `memory/04-roadmap.md`: lộ trình, việc tiếp theo
+4. `conventions/`: quy ước code, git, đặt tên
+5. `decisions/`: các quyết định kiến trúc (ADR)
+6. `memory/02-open-questions.md`: những gì chưa chốt, đừng tự đoán
 
 ## Quy tắc bắt buộc
 - Giao tiếp với chủ dự án bằng **tiếng Việt**.
