@@ -156,10 +156,16 @@ def media_in(e):
     return sorted({m.group(1) for m in MEDIA_RE.finditer(s)})
 
 
-def step_mirror(work, workers=4):
+def step_mirror(work, workers=8):
     envs = jload(work / "envelopes.json", [])
     cache = jload(work / "media-map.json", {})
-    urls = sorted({u for e in envs for u in media_in(e)} - set(cache))
+    # Files gone at the origin (404) are dropped from the content; other failures are retried.
+    gone = cache.setdefault("_gone", {})
+    for u, why in list(cache.get("_failed", {}).items()):
+        if "http_404" in why:
+            gone[u] = 1
+    cache["_failed"] = {}
+    urls = sorted({u for e in envs for u in media_in(e)} - set(cache) - set(gone))
     print(f"media: {len(urls)} to copy ({len(cache)} done)")
 
     def one(u):
@@ -181,8 +187,9 @@ def step_mirror(work, workers=4):
 
 
 def rewrite(e, cache):
+    gone = cache.get("_gone", {})
     s = json.dumps(e, ensure_ascii=False)
-    s = MEDIA_RE.sub(lambda m: cache.get(m.group(1), m.group(0)), s)
+    s = MEDIA_RE.sub(lambda m: "" if m.group(1) in gone else cache.get(m.group(1), m.group(0)), s)
     return json.loads(s)
 
 
@@ -199,6 +206,8 @@ def step_push(work, publish=True, workers=4):
         unmirrored = [u for u in media_in(e)]
         if unmirrored:
             probs = probs + ["media not mirrored: %d" % len(unmirrored)]
+        if e["skill"] == "listening" and not all(b.get("url") for s in e["content"]["sections"] for b in s["blocks"] if b["type"] == "audio"):
+            probs = probs + ["audio gone at the source"]
         key = e["source"] + "|" + e.get("source_rev", "") + "|" + str(len(probs))
         if pushed.get(e["source"]) == key:
             return e["source"], {"result": "skip"}, probs
