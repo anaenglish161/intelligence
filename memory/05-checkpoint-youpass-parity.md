@@ -40,3 +40,10 @@ Phạm vi và quyết định: `03-requirements.md` nhóm 6. Đặc tả + ma tr
 - Đồng bộ toàn bộ xong: 4.827 đề xuất bản trên derival.online (xem `reverse-engineering/youpass/data.md`). Raw sink đã tắt.
 - Còn lại: kiểm thử giao diện production với `mia-qa` (cần chủ dự án đăng nhập trong browser pane), khoá OpenAI, thử micro thật.
 - Đồng bộ lại sau này: bật lại token raw sink, chạy collector trong trang YouPass, rồi `sync_all.py` (các bước chạy lại an toàn).
+
+## Cập nhật 2026-12-04 (kiểm thử production)
+- Đã kiểm thử trên derival.online bằng `mia-qa` (chủ dự án đăng nhập): danh sách + bộ lọc thẻ, modal, Reading làm/nháp/nộp/kết quả,
+  Listening Thi thật (audio Hostinger, khoá tua), quét 16 đề ngẫu nhiên gồm 8 full đề (đủ phần, không lỗi JS), mobile 375px.
+- Sửa: thẻ lọc lấy từ catalog (API chi tiết không trả tags), thứ tự theo YouPass (`menu_order`), bỏ lọc Nguồn đề Speaking (dữ liệu không có).
+- Thư mục làm việc chuẩn: `D:/2_MIA/youpass/work2` (work/ bị tiến trình Python cũ ghi đè; `work/envelopes.json` đã làm rỗng).
+- Tiến trình Python mồ côi PID 22964/31972 (sync cũ) chưa dừng được (classifier chặn taskkill); chúng không còn ghi lên site.
