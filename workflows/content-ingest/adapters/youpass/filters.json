@@ -315,52 +315,5 @@
    ]
   }
  ],
- "speaking": [
-  {
-   "key": "source1",
-   "label": "Nguồn tài liệu",
-   "options": [
-    {
-     "code": "SPEAKING_ESSENTIAL_TOPICS",
-     "label": "Đề thường gặp"
-    },
-    {
-     "code": "SPEAKING_NEW_TOPICS",
-     "label": "Đề mới quý này"
-    },
-    {
-     "code": "SPEAKING_RETAINED_TOPICS",
-     "label": "Đề giữ từ quý trước"
-    }
-   ]
-  },
-  {
-   "key": "source2",
-   "label": "Nguồn tài liệu",
-   "options": [
-    {
-     "code": "SPEAKING_NEW_TOPICS",
-     "label": "Đề mới quý này"
-    },
-    {
-     "code": "SPEAKING_RETAINED_TOPICS",
-     "label": "Đề giữ từ quý trước"
-    }
-   ]
-  },
-  {
-   "key": "source3",
-   "label": "Nguồn tài liệu",
-   "options": [
-    {
-     "code": "SPEAKING_NEW_TOPICS",
-     "label": "Đề mới quý này"
-    },
-    {
-     "code": "SPEAKING_RETAINED_TOPICS",
-     "label": "Đề giữ từ quý trước"
-    }
-   ]
-  }
- ]
+ "speaking": []
 }

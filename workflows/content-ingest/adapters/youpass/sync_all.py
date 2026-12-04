@@ -83,7 +83,7 @@ def step_fetch(work):
         for i, _ in enumerate(ex.map(get, todo), 1):
             if i % 200 == 0:
                 print("  downloaded", i)
-    for meta in ("catalog/ids-all.json", "catalog/mock-groups.json"):
+    for meta in ("catalog/ids-all.json", "catalog/mock-groups.json", "catalog/reading-q3.json", "catalog/listening-q3.json", "catalog/writing-q3.json", "catalog/speaking-q3.json"):
         try:
             jsave(work / "raw" / meta, json.loads(http(f"{API}/files/content?raw=1&path={urllib.parse.quote(RAW + '/' + meta)}")))
         except Exception as e:  # noqa: BLE001
@@ -111,6 +111,12 @@ def step_build(work, local, only=None, limit=0):
             if f and f.get("id"):
                 order += 1
                 full[f["id"]] = {"group": g["title"], "source": (m or {}).get("source") or "", "order": order, "mock": mid, "title": m.get("title")}
+    # The detail endpoint returns no tags; the list endpoint does (filters need them).
+    cat_tags = {}
+    for sk in ("reading", "listening", "writing", "speaking"):
+        for it in jload(work / "raw" / "catalog" / f"{sk}-q3.json", []):
+            if it.get("tags"):
+                cat_tags[it["id"]] = it["tags"]
     envs, stats = [], {}
     for qid in list(dict.fromkeys(ids + list(full))):
         raw = work / "raw" / "quiz" / f"{qid}.json"
@@ -124,6 +130,16 @@ def step_build(work, local, only=None, limit=0):
         if not d:
             stats["missing"] = stats.get("missing", 0) + 1
             continue
+        if not d.get("tags"):
+            tags = cat_tags.get(qid)
+            if not tags:
+                for sk in ("reading", "listening", "writing", "speaking"):
+                    p = Path(local) / sk / f"{qid}.json"
+                    if p.exists():
+                        tags = (jload(p, {}) or {}).get("tags")
+                        break
+            if tags:
+                d["tags"] = tags
         skill = SKILL_TYPES.get(int(d.get("type") or 0))
         if not skill or (only and skill != only):
             continue
@@ -210,7 +226,8 @@ def step_push(work, publish=True, workers=4):
         if e["skill"] == "listening" and not all(b.get("url") for s in e["content"]["sections"] for b in s["blocks"] if b["type"] == "audio"):
             probs = probs + ["audio gone at the source"]
         # Skip only when the site already holds this revision in the wanted state (published / draft).
-        key = e["source"] + "|" + e.get("source_rev", "") + "|" + ("publish" if publish and not probs else "draft")
+        digest = __import__("hashlib").md5(json.dumps(e, sort_keys=True, ensure_ascii=False).encode()).hexdigest()[:12]
+        key = e["source"] + "|" + digest + "|" + ("publish" if publish and not probs else "draft")
         if pushed.get(e["source"]) == key:
             return e["source"], {"result": "skip"}, probs
         e["publish"] = publish and not probs
