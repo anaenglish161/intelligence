@@ -117,6 +117,10 @@ def step_build(work, local, only=None, limit=0):
         for it in jload(work / "raw" / "catalog" / f"{sk}-q3.json", []):
             if it.get("tags"):
                 cat_tags[it["id"]] = it["tags"]
+    order_of = {}
+    for sk in ("reading", "listening", "writing", "speaking"):
+        for i, it in enumerate(jload(work / "raw" / "catalog" / f"{sk}-q3.json", []), 1):
+            order_of[it["id"]] = i
     envs, stats = [], {}
     for qid in list(dict.fromkeys(ids + list(full))):
         raw = work / "raw" / "quiz" / f"{qid}.json"
@@ -155,6 +159,7 @@ def step_build(work, local, only=None, limit=0):
             e["tags"].append({"code": "full-" + (f["source"] or "other"), "label": SOURCE_LABEL.get(f["source"], f["source"] or "Other")})
         else:
             e["listed"] = True
+            e["menu_order"] = order_of.get(qid, 0)  # YouPass list order (practice_listing_priority)
         e["problems"] = problems(skill, e)
         envs.append(e)
         stats[skill] = stats.get(skill, 0) + 1

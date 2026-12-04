@@ -253,7 +253,8 @@ def groups_of(p, n, section):
         n = max([n] + [x["number"] for x in qs])
         if qtype == "tfng" and any(o["key"].upper() == "YES" for o in gopts):
             qtype = "ynng"
-        g = {"key": f"g{q.get('id')}", "interaction": interaction, "question_type": qtype, "title": "" if content else (q.get("title") or ""),
+        # Legacy single questions carry their prompt in "title": keep it on the question only, not as a group heading.
+        g = {"key": f"g{q.get('id')}", "interaction": interaction, "question_type": qtype, "title": "" if content or interaction in ("choice", "multi_choice") else (q.get("title") or ""),
              "instructions_html": q.get("description") or "", "content_html": content, "options": gopts, "questions": qs}
         if interaction == "select":
             g["display"] = display_for(qtype, gopts, content)
