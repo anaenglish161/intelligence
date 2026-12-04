@@ -209,7 +209,8 @@ def step_push(work, publish=True, workers=4):
             probs = probs + ["media not mirrored: %d" % len(unmirrored)]
         if e["skill"] == "listening" and not all(b.get("url") for s in e["content"]["sections"] for b in s["blocks"] if b["type"] == "audio"):
             probs = probs + ["audio gone at the source"]
-        key = e["source"] + "|" + e.get("source_rev", "") + "|" + str(len(probs))
+        # Skip only when the site already holds this revision in the wanted state (published / draft).
+        key = e["source"] + "|" + e.get("source_rev", "") + "|" + ("publish" if publish and not probs else "draft")
         if pushed.get(e["source"]) == key:
             return e["source"], {"result": "skip"}, probs
         e["publish"] = publish and not probs
@@ -218,7 +219,8 @@ def step_push(work, publish=True, workers=4):
         for i, res in enumerate(ex.map(one, envs), 1):
             src, r, probs = res[0], res[1], res[2]
             if r.get("result") in ("created", "updated", "unchanged"):
-                pushed[src] = res[3]
+                if res[3].endswith("|" + str(r.get("status"))):
+                    pushed[src] = res[3]
                 if probs:
                     report["draft"].append({"source": src, "item": r.get("item_id"), "problems": probs})
                 else:
