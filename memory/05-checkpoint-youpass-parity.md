@@ -35,3 +35,8 @@ Phạm vi và quyết định: `03-requirements.md` nhóm 6. Đặc tả + ma tr
   3. Chạy `php tools/smoke.php D:/2_MIA/wordpress 6` sau mỗi thay đổi PHP.
   4. Chủ dự án: đăng nhập `mia-qa` trên derival.online trong browser pane để Claude kiểm thử production (Claude không được nhập mật khẩu production); nhập khoá OpenAI ở Mia → Settings.
   5. Cập nhật matrix (LS-05 không có toạ độ bản đồ trong dữ liệu → giữ B), báo cáo bàn giao.
+
+## Cập nhật 2026-12-04 (sau đồng bộ)
+- Đồng bộ toàn bộ xong: 4.827 đề xuất bản trên derival.online (xem `reverse-engineering/youpass/data.md`). Raw sink đã tắt.
+- Còn lại: kiểm thử giao diện production với `mia-qa` (cần chủ dự án đăng nhập trong browser pane), khoá OpenAI, thử micro thật.
+- Đồng bộ lại sau này: bật lại token raw sink, chạy collector trong trang YouPass, rồi `sync_all.py` (các bước chạy lại an toàn).

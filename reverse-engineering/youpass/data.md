@@ -36,3 +36,15 @@ câu Speaking trống, media chưa chép được. Đề có lỗi → Nháp, k�
 
 ## Thống kê
 Xem mục cuối (cập nhật sau mỗi lần đồng bộ).
+
+### 2026-12-04 — đồng bộ toàn bộ lần đầu
+| Kỹ năng | Bài lẻ (xuất bản) | Full đề (xuất bản) |
+|---|---|---|
+| Reading | 556 | 76 |
+| Listening | 731 | 73 |
+| Writing | 904 | — |
+| Speaking | 2.498 | — |
+- Phong bì: 4.855; xuất bản 4.827; bị từ chối 28 (đề định dạng cũ trùng số câu ở nguồn, thiếu câu hỏi/audio/tiêu đề).
+- Media chép về Hostinger: 3.425 file (ảnh thẻ, audio Listening, ảnh Writing, ảnh trong đề). 2.497 audio giám khảo Speaking
+  trả 404 ở nguồn → bỏ khỏi đề, giao diện đọc câu hỏi bằng giọng máy. 1 file lỗi chuyển hướng 307.
+- Raw sink đã tắt (xoá option `mia_raw_token`).

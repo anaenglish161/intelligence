@@ -52,5 +52,5 @@ Bằng chứng: mục trong `spec.md` (§) và ảnh `screens/`. Code: đường
 | E-02 | Thi thật | Matching headings kéo vào ô trên đoạn văn | §7 | | practice.js | 🟡 | ✅ | B | Kéo thả ở cột câu hỏi, chưa đặt ô vào giữa đoạn văn |
 | H-01 | Lịch sử | Danh sách lượt làm, mở lại kết quả | — | attempts | history.php | ✅ | ✅ | B | |
 | VB-01 | Sổ từ vựng | Danh sách từ đã lưu, nhóm (Topic), xoá | — | mia_vocab | class-vocab.php | ✅ | 🟡 | B | Danh sách, chủ đề 1–5, xoá, flashcard |
-| D-01 | Dữ liệu | Nạp ~8.900 đề, media về Hostinger, kiểm tra chất lượng | — | | intelligence/workflows | 🟡 | 🟡 |  | Đang thu + sao chép media; xem data.md |
+| D-01 | Dữ liệu | Nạp đề, media về Hostinger, kiểm tra chất lượng | — | | intelligence/workflows | ✅ | ✅ | A | 4.827 đề xuất bản; 28 đề lỗi nguồn; audio giám khảo Speaking 404 ở nguồn → giọng máy; xem data.md |
 | ➖ | | Chatbot AI, Practice Plan, Khoá học, Dictation, Shadowing, bình luận, Sửa từng bước | | | | ➖ | ➖ | | Hoãn (nhóm 6) |
