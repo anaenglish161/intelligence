@@ -43,7 +43,8 @@ def safe_post(path, body, tries=4):
     for i in range(tries):
         try:
             r = post(SITE, path, body)
-            if not (isinstance(r, dict) and r.get("error") in (429, 500, 502, 503, 504)):
+            gone = isinstance(r, dict) and "http_404" in str(r.get("body", ""))[:200]
+            if gone or not (isinstance(r, dict) and r.get("error") in (429, 500, 502, 503, 504)):
                 return r
             last = r
         except Exception as e:  # noqa: BLE001
