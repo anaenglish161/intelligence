@@ -149,7 +149,7 @@ def step_build(work, local, only=None, limit=0):
 
 
 # ---------- mirror ----------
-MEDIA_RE = re.compile(r'(https://(?:cms\.youpass\.vn/assets/[0-9a-f-]{36}|youpass-space\.sgp1\.digitaloceanspaces\.com/[^"\'\s<>?]+))(\?[^"\'\s<>]*)?')
+MEDIA_RE = re.compile(r'(https://(?:cms\.youpass\.vn/assets/[0-9a-f-]{36}|youpass-space\.sgp1\.digitaloceanspaces\.com/[^"\'\s<>?\\]+))(\?[^"\'\s<>\\]*)?')  # no backslash: URLs sit inside escaped JSON
 
 
 def media_in(e):
