@@ -117,3 +117,20 @@ Phiếu yêu cầu "Hoàn thiện toàn bộ website Mia": tái hiện phân h�
 - **Reverse engineering:** đặc tả, Feature Coverage Matrix, screenshot ở `intelligence/reverse-engineering/youpass/`;
   công cụ REA (`morluto/rea`, MCP `rea`) cài trên máy chủ dự án. Scraper gộp vào `workflows/content-ingest/adapters/youpass/`.
 - **Kiểm thử:** Claude tạo học viên test `mia-qa` (lớp QA riêng, loại khỏi báo cáo) qua MCP.
+
+## Chốt thêm (2026-12-06, nhóm 7: chấm AI tức thì + bảo mật học viên)
+Chấm Writing/Speaking (thay luồng "Claude MCP nháp → GV duyệt" của nhóm 6)
+- Mục tiêu: **giống 100% YouPass**. **AI chấm ngay khi nộp, học viên thấy điểm ngay**; giáo viên xem và sửa sau, điểm GV sửa thay điểm AI.
+- Nhà cung cấp: **OpenAI cho cả chép lời và chấm**. Phát âm Speaking: **cũng bằng OpenAI** (model nghe audio), **không dùng Azure** (chốt 2026-12-06).
+- **Không giới hạn** số lần chấm AI.
+- Ngôn ngữ nhận xét, bố cục màn hình kết quả: **theo đúng YouPass** — xác định bằng cách chủ dự án đăng nhập YouPass PRO trong browser pane, Claude nộp thử 1 bài Writing + 1 bài Speaking và ghi lại màn hình/API.
+
+Bảo mật (chỉ áp dụng cho **học viên**; giáo viên, admin, MCP/Data API miễn)
+- Tài khoản: giáo viên mật khẩu cố định. Học viên: **admin cấp mật khẩu từng em, hiệu lực 2 tiếng từ lúc tạo**.
+  **Bỏ tự đăng ký và đăng nhập Google.** Hết 2 tiếng: **cho làm nốt bài đang mở**, không mở đề mới.
+- Khoá khi **2 phiên cùng lúc ở 2 IP khác nhau** (đổi mạng, phiên cũ tắt thì không khoá).
+- Chống cào: request dồn dập / mở nhiều đề trong thời gian ngắn → khoá; ngưỡng Claude đặt, admin chỉnh trong wp-admin.
+- Chống chụp: chặn copy/chuột phải/in/phím tắt DevTools; làm mờ khi mất tiêu điểm hoặc bấm PrintScreen; đóng dấu tên tài khoản + giờ;
+  ghi log vi phạm, **3 lần/buổi** (lần 1–2 cảnh báo) → khoá.
+- Nhiều tab: **1 tab, tab mới đá tab cũ**.
+- Bị khoá: học viên thấy thông báo nhờ admin mở; admin được báo **trong wp-admin (danh sách + nút Mở khoá) và qua email**.
