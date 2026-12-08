@@ -1,7 +1,7 @@
 # 0010 — W2 (miaenglish.online): AI chỉ dùng OpenAI, Codex mặc định
 
 **Trạng thái:** Accepted (2026-12-08) — đã code và deploy (`site@7dca23c` Codex, `site@0a10451` tạo ảnh, `site@807f626` bỏ Claude/ChatKit).
-Tương ứng D-W2-26 và D-W2-27 trong `D:\2_MIA\requirements\01_QUYET_DINH_VA_VAN_DE_MO.md`; thay D-W2-01.
+Tương ứng D-W2-26 và D-W2-27 trong `requirements/01_QUYET_DINH_VA_VAN_DE_MO.md`; thay D-W2-01.
 
 **Bối cảnh:** Ban đầu (D-W2-01) AI giáo viên của W2 dùng ChatKit (OpenAI) + giao diện Claude tự dựng, chạy bằng API key.
 Chủ dự án muốn tốn ít tiền API nhất: dùng gói ChatGPT sẵn có qua **Codex CLI**, chỉ trả tiền API khi thật sự cần.

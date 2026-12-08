@@ -1,0 +1,169 @@
+# DANH SÁCH QUYẾT ĐỊNH ĐÃ XÁC NHẬN & VẤN ĐỀ CÒN MỞ
+
+Ngày lập: 2026-12-08 · Áp dụng cho REQ-01 (Website 1 — derival.online) và REQ-02 (Website 2 — miaenglish.online).
+Nguyên tắc: quyết định ở đây **không được thay đổi** khi triển khai nếu không có xác nhận mới của người yêu cầu. Mọi vấn đề chưa xác nhận nằm ở Phần C và không được tự quyết.
+
+---
+
+## A. Quyết định có sẵn trong yêu cầu gốc (mục IX)
+
+| ID | Chủ đề | Quyết định |
+|---|---|---|
+| D-01 | Thương hiệu | MIA (không dùng "Derival") |
+| D-02 | Domain | W1: derival.online (tạm thời) · W2: miaenglish.online |
+| D-03 | Repository | W1: `anaenglish161/wordpress` · W2: `anaenglish161/site` |
+| D-04 | Độc lập | Hai website độc lập hoàn toàn: tài khoản, đăng nhập, DB, deploy riêng; không SSO; không đồng bộ. Chỉ dùng chung design token, nguyên tắc bảo mật, mẫu giải pháp |
+| D-05 | Giao bài W1 | Giao theo từng học viên |
+| D-06 | Nhiều giáo viên | Nhiều giáo viên cùng giao bài trong một lớp |
+| D-07 | Thu hồi | Ẩn với học viên, giữ toàn bộ dữ liệu |
+| D-08 | Hạn | Hạn tài khoản và hạn bài tập độc lập |
+| D-09 | Quá hạn | Vẫn làm được, đánh dấu trễ |
+| D-10 | Lịch sử học viên | Ẩn mặc định; giáo viên cấp quyền xem |
+| D-11 | Lịch sử giáo viên | Giáo viên xem đầy đủ |
+| D-12 | Realtime | Đáp án hiển thị cho giáo viên ngay khi học viên chọn |
+| D-13 | Khoá site | Chưa đăng nhập → chặn toàn bộ |
+| D-14 | CAPTCHA | Không dùng |
+| D-15 | Vi phạm | Theo ngưỡng hiện tại của Student |
+| D-16 | Khoá tài khoản | Khoá đăng nhập + đăng xuất mọi thiết bị; admin mở khoá |
+| D-17 | AI giáo viên W2 | ChatGPT + Claude, trải nghiệm như app chính chủ, token MIA, lịch sử & usage riêng từng giáo viên (cách triển khai: xem D-W2-01) |
+| D-18 | AI Speaking | Như Advanced Voice Mode; hội thoại tự do định hướng tiếng Anh; 6 tiêu chí đánh giá |
+| D-19 | Hồ sơ học viên W2 | Theo từng tài khoản |
+| D-20 | Nhập điểm | Thủ công + Excel |
+| D-21 | Báo cáo AI | Có |
+| D-22 | Phụ huynh | Không có tài khoản phụ huynh |
+| D-23 | Giới hạn Speaking | Giáo viên đặt |
+| D-24 | Quy mô | < 10 giáo viên, < 30 học viên đồng thời |
+| D-25 | Âm thanh | Lưu có thời hạn, tự xoá |
+| D-26 | Giao bài W2 | Giai đoạn sau |
+| D-27 | Hosting/deploy | Hostinger; deploy tự động từ GitHub |
+
+## B. Quyết định mới chốt qua phỏng vấn (2026-12-08)
+
+### Website 1
+
+| ID | Câu hỏi | Quyết định của người yêu cầu | Ảnh hưởng trong REQ-01 |
+|---|---|---|---|
+| D-W1-02 | "Hạn tài khoản" là gì? | **Chính là khung giờ học** (`_mia_pw_until`) | ACC-04, BL |
+| D-W1-03 | Học viên xem kết quả sau khi nộp? | **Thấy đầy đủ ngay, sau đó ẩn** | HIS-01 (vé xem 1 lần) |
+| D-W1-04 | Phạm vi giáo viên | **Tất cả học viên** (giữ `mia_view_all`) | SEC-04 |
+| D-W1-05 | Bảo mật giáo viên | **IP kép/đăng nhập 2 nơi + request dồn dập/cào dữ liệu + chụp màn hình/DevTools (3 lần)**; **không** giới hạn thời lượng đăng nhập (cookie 1 năm giữ nguyên) | SEC-05, SEC-06, SEC-07 |
+| D-W1-06 | Xử lý dấu vết YouPass | **Chỉ lọc khi hiển thị** (không sửa dữ liệu gốc, slug giữ nguyên) | BRD-01, BRD-02 |
+| D-W1-07 | Đăng ký | **Giữ tự đăng ký + duyệt** | ACC |
+| D-W1-08 | Data API / backup | **Giữ nguyên** (rủi ro được chấp nhận) | SEC-11 |
+| D-W1-09 | Quá hạn chưa bắt đầu | **Vẫn làm được, đánh dấu trễ** | BL |
+| D-W1-10 | Số lần làm mỗi bài giao | **1 lần, giáo viên giao lại nếu cần** | ASG-08 (reassign) |
+
+### Website 2
+
+| ID | Câu hỏi | Quyết định | Ảnh hưởng trong REQ-02 |
+|---|---|---|---|
+| D-W2-01 | Cách triển khai AI giáo viên (sau khi xác định nhúng subscription dùng chung vi phạm điều khoản) | **A3 — ChatKit (OpenAI) + giao diện Claude tự dựng**, chạy bằng API key tổ chức | AIW-01..07 |
+| D-W2-03 | Chấm phát âm | **Chỉ OpenAI như Website 1** | SPK-08 |
+| D-W2-04 | Thời hạn lưu âm thanh | **7 ngày** | SPK-06, BL-08 |
+| D-W2-05 | Hiện trạng W2 | **Đã cài WordPress mới, trống** | Mục 6, 22 |
+| D-W2-06 | Tài khoản học viên | **Tự đăng ký + duyệt** | PLT-02 |
+| D-W2-07 | Tái sử dụng code | **Plugin mới, chép module chọn lọc** từ W1 | Mục 6, 22 |
+| D-W2-08 | Nguồn cấu trúc điểm | **Lấy từ Google Drive** của người yêu cầu (file "Mia - Student Performance Tracking") — mô hình suy ra **chờ xác nhận** (OQ-W2-03) | SCO-01..05 |
+
+
+### Bổ sung — chốt câu hỏi mở (phỏng vấn vòng 5–10, 2026-12-08)
+
+> Các quyết định dưới đây **thay thế** đề xuất tương ứng trong mục 28 của REQ-01/REQ-02. Toàn bộ OQ-W1 và OQ-W2 đã được chốt.
+
+| ID | Thay cho | Quyết định |
+|---|---|---|
+| D-W1-11 | OQ-W1-08 | Nhãn hiển thị: "MIA Collect", "MIA Simulation", "MIA Collect – Đề thi"; tên đề "YouPass" → "MIA" |
+| D-W1-12 | OQ-W1-03, -04 | Ngưỡng giáo viên: 120 request/phút, 60 đề/10 phút; bộ đếm 3 vi phạm màn hình reset sau 24 giờ |
+| D-W1-13 | OQ-W1-01 | Phiếu xem kết quả hiệu lực **đến khi hết khung giờ học** hiện tại |
+| D-W1-14 | OQ-W1-02 | Writing/Speaking chấm xong sau khi học viên rời trang: giữ quyền xem tới khi chấm xong + 30 phút, báo qua thông báo |
+| D-W1-15 | OQ-W1-05 | Giáo viên làm thử Writing/Speaking: **tự động chấm AI** như học viên |
+| D-W1-16 | OQ-W1-06 | **Không** có "Tóm tắt bằng AI" trên dashboard |
+| D-W1-17 | OQ-W1-07 | Guard màn hình cho giáo viên chỉ ở trang đề + kho đề |
+| D-W1-18 | OQ-W1-09 | Thu hồi **không** lưu bản chụp thêm (bản nháp hiện có vẫn giữ theo D-07) |
+| D-W1-19 | OQ-W1-10 | Sự kiện realtime giữ **30 ngày** |
+| D-W1-20 | OQ-W1-11 | Chỉ admin được xoá hẳn học viên đã có lịch sử, có bước xác nhận |
+| D-W1-21 | OQ-W1-13 | `deploy.json` và `/status` **giữ công khai** (SEC-F10 thành rủi ro chấp nhận) |
+| D-W1-22 | OQ-W1-14 | Học viên vẫn dùng Sổ từ vựng/tra từ ngoài bài giao |
+| D-W1-23 | OQ-W1-12, OQ-W2-10 | Hosting cả hai site: Hostinger **Business/Cloud** |
+| D-DEP | — | Cả hai repo: **push thẳng `main`, tự deploy** (người yêu cầu chọn) |
+| D-W2-09 | OQ-W2-03 | Excel: định dạng dọc chuẩn **+** đọc định dạng ngang như Google Sheets hiện tại |
+| D-W2-10 | OQ-W2-03 | Có khiên Cambridge 1–5 cho bài loại Exam (L, R&W, S); điểm kỹ năng thang 5 = % đạt × 5 |
+| D-W2-11 | OQ-W2-01 | Giáo viên W2 xem **tất cả học viên** |
+| D-W2-12 | OQ-W2-14, -18 | **Không giới hạn AI mặc định**: chỉ theo dõi chi phí; admin/giáo viên tự đặt hạn mức khi cần |
+| D-W2-13 | OQ-W2-04 | Đăng ký: **chỉ ô đồng ý của phụ huynh**, không thu tên/SĐT người giám hộ |
+| D-W2-14 | OQ-W2-06 | Ẩn danh khi gửi AI: mã học viên + tên gọi, chèn lại tên sau |
+| D-W2-15 | OQ-W2-12 | AI Speaking **bật ngay** cho học viên; người yêu cầu tự chịu trách nhiệm phần xác minh pháp lý/chính sách |
+| D-W2-16 | OQ-W2-02 | 6 cấp độ: Pre-Starters, Starters, Pre-Movers, Movers, Pre-Flyers, Flyers (danh mục sửa được) |
+| D-W2-17 | OQ-W2-05 | Học viên xem điểm + biểu đồ của mình (không xem ghi chú giáo viên, báo cáo nháp) |
+| D-W2-18 | OQ-W2-07 | Admin chỉ xem hội thoại AI của giáo viên khi điều tra (nhập lý do, ghi log); hội thoại xoá 90 ngày sau khi khoá giáo viên |
+| D-W2-19 | OQ-W2-08 | Bảo mật W2 **đầy đủ như W1**: IP kép, rate limit, số trang mở dồn dập, guard màn hình 3 lần → khoá |
+| D-W2-20 | OQ-W2-09 | Không làm module điểm danh; "vắng/vô trễ" là trạng thái ô điểm |
+| D-W2-21 | OQ-W2-11 | Ngôn ngữ báo cáo & phản hồi Speaking: **giáo viên chọn mỗi lần** (Việt / Anh / song ngữ) |
+| D-W2-22 | OQ-W2-13 | Chép lời & đánh giá Speaking giữ tới khi học viên nghỉ + 12 tháng |
+| D-W2-23 | OQ-W2-15 | Thang 6 tiêu chí: 1–5 khiên |
+| D-W2-24 | OQ-W2-16 | Backup DB W2 lên Google Drive như W1 |
+| D-W2-25 | OQ-W2-17 | Không staging; kiểm thử local trước khi push |
+| D-W2-26 | — (2026-12-08) | **Bổ sung D-W2-01:** AI workspace có thêm model **Codex** (Codex CLI `codex exec`, đăng nhập gói ChatGPT của chủ site, không API key) cho **cả giáo viên**. Người yêu cầu biết việc dùng chung gói ChatGPT có thể trái điều khoản OpenAI và tự chịu rủi ro. Chạy `--sandbox read-only`; dữ liệu học viên gửi ẩn danh như Claude (mã + tên gọi, ghi `ai_sends`); tự ẩn khi server không chạy được Codex; tối đa 2 tiến trình cùng lúc |
+| D-W2-27 | — (2026-12-08) | **Thay D-W2-01, sửa D-W2-26:** AI của website chỉ dùng OpenAI. **Codex là mặc định** cho chat, báo cáo, bản nháp; **OpenAI API** (khóa của site) chỉ dùng khi giáo viên chọn model API hoặc khi Codex không chạy được/bận/lỗi. Model API mạnh nhất: chat `gpt-6.2-astra`, `gpt-6.2-sol`; báo cáo `gpt-6.2-astra`. Bỏ hẳn Claude (khóa Anthropic, model Claude) và ChatKit. **Xóa toàn bộ** cuộc trò chuyện Claude cũ (một lần, khi tải bản mới). Chấm Speaking đổi `gpt-5-mini` → `gpt-6.1-terra` vì gpt-5 tắt ngày 2026-12-11 |
+
+## C. Vấn đề còn mở (tổng hợp)
+
+> **Cập nhật:** mọi OQ dưới đây đã được chốt — xem bảng "Bổ sung" ở trên. Chỉ còn mở các PoC ở C3 (sẽ kiểm chứng khi triển khai).
+
+
+Mức chặn: **Cao** = chặn giai đoạn tương ứng; TB = cần trước khi nghiệm thu.
+
+### C1. Website 1 (chi tiết ở REQ-01 mục 28)
+
+| ID | Vấn đề | Đề xuất | Mức |
+|---|---|---|---|
+| OQ-W1-01 | Thời hạn phiếu xem kết quả sau khi nộp (nếu tải lại trang) | 30 phút, mất khi rời trang | TB |
+| OQ-W1-02 | Writing/Speaking: học viên rời trang trước khi AI chấm xong có được xem điểm khi chấm xong? | Có: giữ phiếu tới khi chấm xong + 30 phút, báo qua NTF | TB |
+| OQ-W1-03 | Ngưỡng rate limit giáo viên (request/phút) và số đề mở/10 phút | 120/phút; 60 đề/10 phút | Cao (SEC-05) |
+| OQ-W1-04 | Bộ đếm 3 vi phạm màn hình của giáo viên reset theo chu kỳ nào | 24 giờ | TB |
+| OQ-W1-05 | Giáo viên làm thử Writing/Speaking có tự chấm AI không | Không, có nút chấm thử | TB |
+| OQ-W1-06 | Dùng AI cho "Tóm tắt bằng AI" trên dashboard | Có, tuỳ chọn, không tự lưu | Thấp |
+| OQ-W1-07 | guard.js với giáo viên áp ở đâu | Chỉ trang đề + kho đề | TB |
+| OQ-W1-08 | Nhãn thay thế "YouPass Collect", "YouPass Simulation", "YouPass Collect đề thi" | "Collect", "Simulation", "Đề thi sưu tầm" | Cao (BRD-01) |
+| OQ-W1-09 | Thu hồi lúc đang làm có lưu bản chụp cuối từ trình duyệt | Có (chỉ giáo viên xem) | TB |
+| OQ-W1-10 | Giữ sự kiện realtime bao lâu | 180 ngày | Thấp |
+| OQ-W1-11 | Có cho xoá học viên đã có lịch sử | Không, chỉ khoá | Thấp |
+| OQ-W1-12 | Gói Hostinger hiện tại của derival.online | Kiểm tra hPanel | Cao (RT, hiệu năng) |
+| OQ-W1-13 | `deploy.json` và `/status` đang công khai — có khoá lại | Chỉ trả commit khi có header khoá riêng | TB |
+| OQ-W1-14 | Học viên vẫn dùng Sổ từ vựng/tra từ ngoài bài giao | Có (dữ liệu của chính học viên) | Thấp |
+
+### C2. Website 2 (chi tiết ở REQ-02 mục 28)
+
+| ID | Vấn đề | Đề xuất | Mức |
+|---|---|---|---|
+| OQ-W2-01 | Phạm vi giáo viên W2 | Chỉ lớp mình | Cao (P2) |
+| OQ-W2-02 | Có quản lý Pre-Starters/Pre-Movers/Pre-Flyers | Có, cấp phụ | TB |
+| OQ-W2-03 | Xác nhận mô hình điểm, khiên 1–5, công thức thang 5, nhập định dạng ngang | Dọc + chuyển đổi ngang | **Cao (P2, P3)** |
+| OQ-W2-04 | Thu thông tin người giám hộ khi đăng ký | Có | Cao (P1) |
+| OQ-W2-05 | Học viên có xem điểm của mình | Có, không xem ghi chú | TB |
+| OQ-W2-06 | Ẩn danh hoá dữ liệu gửi AI | Có | Cao (P4) |
+| OQ-W2-07 | Admin xem hội thoại AI giáo viên; giữ hội thoại khi giáo viên nghỉ | Chỉ khi điều tra; 90 ngày | TB |
+| OQ-W2-08 | Áp bảo mật kiểu W1 cho W2 | Throttle + rate limit API | TB |
+| OQ-W2-09 | Có module điểm danh | Không, chỉ trạng thái kết quả | Thấp |
+| OQ-W2-10 | Thông tin hosting miaenglish.online | Kiểm tra hPanel | Cao (P1) |
+| OQ-W2-11 | Ngôn ngữ báo cáo & phản hồi Speaking | Việt / song ngữ | TB |
+| OQ-W2-12 | Chính sách OpenAI cho trẻ vị thành niên + pháp lý dữ liệu trẻ em VN | Bắt buộc xác minh | **Cao (P6)** |
+| OQ-W2-13 | Thời hạn giữ văn bản chép lời/đánh giá | Tới khi nghỉ + 12 tháng | TB |
+| OQ-W2-14 | Hạn mức Speaking khởi tạo | 10 phút/phiên, 20 phút/ngày | TB |
+| OQ-W2-15 | Thang & rubric 6 tiêu chí | 1–5 khiên | TB |
+| OQ-W2-16 | Phương án sao lưu DB | Hostinger + Drive | TB |
+| OQ-W2-17 | Staging cho W2 | Có | TB |
+| OQ-W2-18 | Ngân sách AI hằng tháng | Người yêu cầu cung cấp | Cao (P4, P6) |
+
+### C3. Việc kiểm chứng kỹ thuật (PoC) bắt buộc trước khi chốt giải pháp
+
+| ID | PoC | Mục đích | Kết quả thất bại thì |
+|---|---|---|---|
+| PoC-1 | ChatKit hosted | Tách lịch sử/usage theo giáo viên, đính kèm, theme, tool dữ liệu | Báo cáo, người yêu cầu quyết định (không tự chuyển) |
+| PoC-2 | Streaming SSE qua PHP trên Hostinger | Chữ đầu ≤ 3 s | Đề xuất polling, chờ duyệt |
+| PoC-3 | OpenAI Realtime + chi phí/phút + chất lượng chấm phát âm | Độ trễ ≤ 1,5 s, chi phí trong ngân sách | Báo cáo phương án (mini model / giới hạn phút) |
+| PoC-4 | Poll realtime 3 s W1 trên gói Hostinger hiện tại | Không vượt entry process | Đề xuất tăng chu kỳ poll, chờ duyệt |
+
+### C4. Xung đột đã ghi nhận (không tự xử lý)
+
+Chi tiết ở báo cáo 00, mục C-01..C-08. Tóm tắt: (1) memory nội bộ cũ ghi các quyết định khác (vd hiển thị điểm AI cho học viên ngay) — yêu cầu mới thắng theo D-W1-03; (2) giáo viên được miễn kiểm tra bảo mật trong code hiện tại — thay đổi theo D-W1-05; (3) REST `mia-items` lộ đáp án — lỗi bảo mật cần sửa (SEC-02); (4) "Design Intelligence" nêu trong yêu cầu không tìm thấy trong các repo đã đọc — dùng repo `design` làm nguồn, ghi nhận thiếu motion token và mascot.

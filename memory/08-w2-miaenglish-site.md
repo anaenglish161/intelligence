@@ -1,6 +1,6 @@
 # Website 2: miaenglish.online (repo `site`) — ghi 2026-12-08
 
-Nguồn yêu cầu đầy đủ (chỉ có trên máy chủ dự án, chưa có git): `D:\2_MIA\requirements\REQUIREMENT_02_MIA_STUDENT_MANAGEMENT_AI.md`
+Nguồn yêu cầu đầy đủ: `requirements/REQUIREMENT_02_MIA_STUDENT_MANAGEMENT_AI.md` (trong repo này)
 và bảng quyết định `01_QUYET_DINH_VA_VAN_DE_MO.md` (mã **D-W2-xx**, bảng "Bổ sung" ưu tiên hơn mọi giá trị khác).
 Tóm tắt dưới đây để AI làm việc với repo `site` không cần đọc lại toàn bộ.
 

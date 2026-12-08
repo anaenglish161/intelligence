@@ -9,6 +9,7 @@ Repo này là nguồn sự thật cho AI khi làm việc với các repo của `
 4. `conventions/`: quy ước code, git, đặt tên
 5. `decisions/`: các quyết định kiến trúc (ADR)
 6. `memory/02-open-questions.md`: những gì chưa chốt, đừng tự đoán
+7. `requirements/`: phiếu yêu cầu đầy đủ W1 (`REQUIREMENT_01`) và W2 (`REQUIREMENT_02`), bảng quyết định D-xx / D-W2-xx (`01_QUYET_DINH_VA_VAN_DE_MO.md`, ưu tiên hơn phiếu), truy vết (`03_RTM`). Chốt quyết định mới cho W1/W2 thì ghi vào bảng này.
 
 ## Quy tắc bắt buộc
 - Giao tiếp với chủ dự án bằng **tiếng Việt**.
