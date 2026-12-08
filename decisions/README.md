@@ -13,3 +13,4 @@ Mỗi quyết định một file `NNNN-tieu-de.md`, gồm: Bối cảnh, Quyết
 | 0008 | Máy chủ MCP + OAuth trong mia-core | Accepted |
 | 0009 | Vận hành bằng một yêu cầu trên claude.ai | Accepted |
 | 0010 | W2 (miaenglish.online): AI chỉ dùng OpenAI, Codex mặc định | Accepted |
+| 0011 | Design system v1: token DTCG ba tầng, build không phụ thuộc, dùng chung hai site | Accepted |

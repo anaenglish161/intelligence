@@ -16,6 +16,7 @@ Repo này là nguồn sự thật cho AI khi làm việc với các repo của `
 - Hỏi lần lượt từng nhóm câu hỏi để làm rõ phạm vi; **không code khi chưa được cho phép**.
 - Mỗi khi chốt một điều mới: cập nhật `memory/` (và thêm ADR nếu là quyết định kiến trúc).
 - Không đưa secrets (SSH key, mật khẩu, token) vào bất kỳ repo nào.
+- Giao diện (cả hai site): chỉ dùng design token `--mia-*` từ repo `design` (ADR 0011). Sửa token ở `design/tokens/`, chạy `node tools/build.mjs --sync` và `node tools/lint-consumers.mjs`; không viết màu/khoảng cách cứng.
 
 ## Bản đồ repo
 | Repo | Nội dung |

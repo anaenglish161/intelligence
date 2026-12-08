@@ -1,4 +1,4 @@
-# Lộ trình (cập nhật 2026-12-03)
+# Lộ trình (cập nhật 2026-12-08)
 
 - [x] Nền tảng 3 repo, deploy tự động
 - [x] Bộ nhận diện Mia, tokens, sitemap, luồng người dùng, mô hình dữ liệu (`design`)
@@ -13,6 +13,8 @@
 - [ ] Chủ dự án: tạo tài khoản học viên/giáo viên thật, cài Apps Script, tạo user Claude agent
 - [x] Đợt 7 — vận hành bằng một yêu cầu trên claude.ai: `sync.py` YouPass, `/ingest/sources`, `publish`, skill `content-sync` (ADR 0009, mia-core 0.8.0)
 - [ ] Chủ dự án: tạo môi trường cloud `mia-ops` với `MIA_API_KEY` (`workflows/cloud-ops/README.md`), rồi thử nạp 5 đề mỗi kỹ năng
+- [x] Đợt 8 — design system v1 (ADR 0011): token DTCG ba tầng + build/lint, redesign mia-theme, mia-core (practice, exam, console), mia-site; audit Playwright + axe (`memory/09-design-system-v1.md`)
+- [ ] Design: kiểm tra bằng hình console giáo viên và trang danh sách đề trên site thật sau deploy; chạy `lint-consumers.mjs` trong CI
 - [ ] Kho đề thật: nạp YouPass (đã có giấy phép) qua `content-sync`
 - [ ] Speaking: chuyển giọng nói thành chữ để Claude chấm được (còn mở)
 - [ ] **Hạn 2027-01-14:** mia-core chấm AI mặc định `gpt-4.1`, model này bị OpenAI tắt ngày 2027-01-14 → đổi sang model gpt-6.x (W2 đã đổi, xem `08-w2-miaenglish-site.md`)
