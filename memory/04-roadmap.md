@@ -15,4 +15,5 @@
 - [ ] Chủ dự án: tạo môi trường cloud `mia-ops` với `MIA_API_KEY` (`workflows/cloud-ops/README.md`), rồi thử nạp 5 đề mỗi kỹ năng
 - [ ] Kho đề thật: nạp YouPass (đã có giấy phép) qua `content-sync`
 - [ ] Speaking: chuyển giọng nói thành chữ để Claude chấm được (còn mở)
+- [ ] **Hạn 2027-01-14:** mia-core chấm AI mặc định `gpt-4.1`, model này bị OpenAI tắt ngày 2027-01-14 → đổi sang model gpt-6.x (W2 đã đổi, xem `08-w2-miaenglish-site.md`)
 - [ ] Sổ từ vựng, tra từ, đề full mock test, thống kê nâng cao

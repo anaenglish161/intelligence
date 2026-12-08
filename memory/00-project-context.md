@@ -6,6 +6,7 @@
 | `design` | System design, design tokens, tài liệu kiến trúc. Hiện chưa có design. |
 | `intelligence` | "Bộ não": memory, quy ước, quyết định, ngữ cảnh để AI hiểu và viết code. |
 | `wordpress` | Source code WordPress, auto deploy lên `public_html/` của **derival.online** (Hostinger). Phạm vi code: plugin quản lý + theme. |
+| `site` | Website 2 **miaenglish.online** (Hostinger), plugin `mia-site` + theme `mia-site-theme`, push `main` = deploy. Không SSO, không đồng bộ với derival.online. Chi tiết: `08-w2-miaenglish-site.md`. |
 
 ## Quy tắc làm việc (do chủ dự án đặt)
 - Hỏi rõ mọi vấn đề để nắm phạm vi trước khi làm.

@@ -11,3 +11,5 @@ Mỗi quyết định một file `NNNN-tieu-de.md`, gồm: Bối cảnh, Quyết
 | 0006 | Mia Data API: REST API toàn quyền dữ liệu, xác thực bằng API key | Accepted |
 | 0007 | Mô hình nội dung chung (mia_item, schema v2, 3 bảng) | Accepted |
 | 0008 | Máy chủ MCP + OAuth trong mia-core | Accepted |
+| 0009 | Vận hành bằng một yêu cầu trên claude.ai | Accepted |
+| 0010 | W2 (miaenglish.online): AI chỉ dùng OpenAI, Codex mặc định | Accepted |

@@ -22,6 +22,7 @@ Repo này là nguồn sự thật cho AI khi làm việc với các repo của `
 | `intelligence` | memory, quy ước, ADR, skills |
 | `design` | system design, kiến trúc, design tokens |
 | `wordpress` | `wp-content/themes/mia-theme`, `wp-content/plugins/mia-core`, workflow deploy |
+| `site` | Website 2 **miaenglish.online** (quản lý học viên + AI giáo viên + Luyện nói): `mia-site-theme`, plugin `mia-site`. Độc lập với derival.online. Xem `memory/08-w2-miaenglish-site.md` |
 
 ## Workflows (`workflows/`)
 | Thư mục | Dùng khi |
