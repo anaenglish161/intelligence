@@ -38,6 +38,7 @@ Tóm tắt dưới đây để AI làm việc với repo `site` không cần đ�
 - Codex trên server: Codex CLI 0.174 cài dưới user PHP của Hostinger, `CODEX_HOME` ngoài `public_html` (700),
   cấu hình bằng hằng `MIAS_CODEX_BIN/HOME/PATH/TIMEOUT` trong `wp-config.php` (không commit). Cài đặt → AI → **Kiểm tra Codex** phải đủ 6 ✅.
   Hướng dẫn cài: `site/README.md` (chi tiết SSH chỉ trên máy chủ dự án, không đưa vào repo).
+- Phiên đăng nhập Codex được site tự làm mới (`codex login status` theo cron mỗi giờ, trước câu trả lời và khi lỗi rồi thử lại một lần, D-43). Nếu vẫn lỗi: xem PHP error log dòng `mia-site Codex`.
 - Model Codex phải là loại gói ChatGPT dùng được (`gpt-6-astra`, `gpt-6.2-astra` **không** chạy trên gói ChatGPT).
 - Gói ChatGPT không dùng được cho: Luyện nói realtime, tạo ảnh qua `codex exec`. Hai việc này luôn tốn API.
 
