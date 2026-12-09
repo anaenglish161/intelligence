@@ -37,6 +37,7 @@ Nguyên tắc: quyết định ở đây **không được thay đổi** khi tri
 | D-26 | Giao bài W2 | Giai đoạn sau |
 | D-27 | Hosting/deploy | Hostinger; deploy tự động từ GitHub |
 | D-28 | Giao diện (§16) | **Thay bo góc 12 px và bóng ≤ 2 mức** bằng claymorphism v2 (2026-12-09, chủ dự án duyệt): thẻ 28, modal 36, nút 18, ô nhập 16, bóng clay nhiều lớp; bỏ Lora; ô nhập kiểu gối trắng nổi. ADR 0012 |
+| D-29 | Đăng ký (W1) | **Bỏ mục "Dữ liệu cá nhân"** (2 ô đồng ý học viên ≥16 / phụ huynh) ở trang đăng ký derival.online, kể cả bước bắt buộc phía máy chủ (2026-12-09, chủ dự án yêu cầu qua góp ý artifact). Hệ quả: tài khoản mới không ghi `_mia_consent_at`; trang không còn câu thông báo giáo viên và Claude xử lý dữ liệu. Có thể thêm lại dạng một dòng thông báo không cần tích nếu cần. Chưa deploy. |
 
 ## B. Quyết định mới chốt qua phỏng vấn (2026-12-08)
 
