@@ -1,4 +1,4 @@
-# Lộ trình (cập nhật 2026-12-08)
+# Lộ trình (cập nhật 2026-12-09)
 
 - [x] Nền tảng 3 repo, deploy tự động
 - [x] Bộ nhận diện Mia, tokens, sitemap, luồng người dùng, mô hình dữ liệu (`design`)
@@ -15,6 +15,7 @@
 - [ ] Chủ dự án: tạo môi trường cloud `mia-ops` với `MIA_API_KEY` (`workflows/cloud-ops/README.md`), rồi thử nạp 5 đề mỗi kỹ năng
 - [x] Đợt 8 — design system v1 (ADR 0011): token DTCG ba tầng + build/lint, redesign mia-theme, mia-core (practice, exam, console), mia-site; audit Playwright + axe (`memory/09-design-system-v1.md`)
 - [x] Đợt 9 — claymorphism v2 (ADR 0012): chất liệu clay theo ảnh mẫu, màu Mia; design 2.0.0, mia-theme 0.4.0, mia-core 0.13.0, mia-site 0.2.0 (`memory/10-claymorphism-v2.md`)
+- [x] Đợt 10 — clay v3.3–3.4 qua vòng duyệt artifact (D-30 đến D-37): header/footer mới, logo mũ + M, mục chọn lún kem, kho đề tab dọc, dock câu hỏi, bỏ tự đăng ký W2; design 3.4.0; deploy 2026-12-09 (`memory/11-clay-v3-artifact-review.md`)
 - [ ] Design: kiểm tra bằng hình console giáo viên và trang danh sách đề trên site thật sau deploy; chạy `lint-consumers.mjs` trong CI
 - [ ] Kho đề thật: nạp YouPass (đã có giấy phép) qua `content-sync`
 - [ ] Speaking: chuyển giọng nói thành chữ để Claude chấm được (còn mở)
