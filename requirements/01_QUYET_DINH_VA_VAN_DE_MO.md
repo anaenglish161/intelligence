@@ -39,6 +39,7 @@ Nguyên tắc: quyết định ở đây **không được thay đổi** khi tri
 | D-28 | Giao diện (§16) | **Thay bo góc 12 px và bóng ≤ 2 mức** bằng claymorphism v2 (2026-12-09, chủ dự án duyệt): thẻ 28, modal 36, nút 18, ô nhập 16, bóng clay nhiều lớp; bỏ Lora; ô nhập kiểu gối trắng nổi. ADR 0012 |
 | D-29 | Đăng ký (W1) | **Bỏ mục "Dữ liệu cá nhân"** (2 ô đồng ý học viên ≥16 / phụ huynh) ở trang đăng ký derival.online, kể cả bước bắt buộc phía máy chủ (2026-12-09, chủ dự án yêu cầu qua góp ý artifact). Hệ quả: tài khoản mới không ghi `_mia_consent_at`; trang không còn câu thông báo giáo viên và Claude xử lý dữ liệu. Có thể thêm lại dạng một dòng thông báo không cần tích nếu cần. Chưa deploy. |
 | D-30 | Giao diện (§16), cả hai site | **Clay v3.3** (2026-12-09, theo góp ý của chủ dự án, chưa deploy). (1) Đầu trang derival chỉ còn các mục chung: Luyện đề, Bài được giao, Kết quả, Từ vựng, kèm một nút tài khoản mở menu. Kỹ năng chỉ nằm ở thanh kỹ năng của trang luyện đề; cột trái chỉ còn Bộ lọc. Không lặp thông tin điều hướng. (2) Logo rút gọn là icon mũ (`mia-hat.png`, tách từ logo) ở cột điều hướng, header học sinh, trang đăng nhập miaenglish và chân trang derival. (3) Header học sinh miaenglish và chân trang derival thành thanh clay nổi. (4) Trên máy tính, `<select>` mở danh sách clay; trên điện thoại giữ bộ chọn gốc. (5) Nút xoá trong hộp xác nhận phải nhấn giữ 1,2 s. (6) Thanh cuộn 4→6 px, chỉ hiện khi rê chuột hoặc đang cuộn, chừa góc bo. (7) Token chuyển động lấy từ webberui, react-bits, smoothui (`easing.out`, `press-scale` 0.97, `hide-delay` 900 ms), token v3.3.0. Mã dùng chung: `clay.js`. |
+| D-31 | Tài khoản học viên (W2) | **Bỏ tự đăng ký trên miaenglish.online** (2026-12-09, chủ dự án yêu cầu qua góp ý artifact; thay D-W2-06). Bỏ trang `/register/` và form đăng ký; trang đăng nhập ghi "Chưa có tài khoản? Hãy hỏi giáo viên của bạn." Tài khoản học sinh do giáo viên tạo trong console (Học sinh → Học sinh mới) hoặc nhập Excel. Giữ trang chờ duyệt cho tài khoản còn trạng thái chờ. Chưa deploy. |
 
 ## B. Quyết định mới chốt qua phỏng vấn (2026-12-08)
 
@@ -64,7 +65,7 @@ Nguyên tắc: quyết định ở đây **không được thay đổi** khi tri
 | D-W2-03 | Chấm phát âm | **Chỉ OpenAI như Website 1** | SPK-08 |
 | D-W2-04 | Thời hạn lưu âm thanh | **7 ngày** | SPK-06, BL-08 |
 | D-W2-05 | Hiện trạng W2 | **Đã cài WordPress mới, trống** | Mục 6, 22 |
-| D-W2-06 | Tài khoản học viên | **Tự đăng ký + duyệt** | PLT-02 |
+| D-W2-06 | Tài khoản học viên | ~~Tự đăng ký + duyệt~~ → **giáo viên tạo tài khoản** (thay bởi D-31) | PLT-02 |
 | D-W2-07 | Tái sử dụng code | **Plugin mới, chép module chọn lọc** từ W1 | Mục 6, 22 |
 | D-W2-08 | Nguồn cấu trúc điểm | **Lấy từ Google Drive** của người yêu cầu (file "Mia - Student Performance Tracking") — mô hình suy ra **chờ xác nhận** (OQ-W2-03) | SCO-01..05 |
 

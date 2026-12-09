@@ -16,7 +16,7 @@ Tóm tắt dưới đây để AI làm việc với repo `site` không cần đ�
 ## Quyết định chính (D-W2)
 | Mã | Chốt |
 |---|---|
-| 06, 13 | Học viên tự đăng ký + giáo viên duyệt; chỉ ô đồng ý của phụ huynh |
+| 06, 13 | ~~Học viên tự đăng ký + giáo viên duyệt~~ → giáo viên tạo tài khoản (D-31, 2026-12-09) |
 | 11, 17 | Giáo viên xem tất cả học viên; học viên chỉ xem điểm + biểu đồ của mình |
 | 12 | Không giới hạn AI mặc định, chỉ theo dõi chi phí; hạn mức tháng đặt được |
 | 14 | Gửi AI chỉ **mã học viên + tên gọi** (ghi bảng `ai_sends`), chèn lại tên sau; AI không được bịa điểm |
