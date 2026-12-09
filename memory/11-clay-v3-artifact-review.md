@@ -52,3 +52,14 @@
 ## Còn mở sau deploy
 - Xem trên site thật: Speaking (micro), thanh cuộn, cache LiteSpeed của derival.online (workflow W1 chưa purge cache như W2).
 - Chạy `lint-consumers.mjs` trong CI.
+
+## Vòng góp ý trên production (D-38, D-39)
+- **Footer nằm giữa trang khi nội dung ngắn.**
+  - Artifact không lộ lỗi này vì trang mẫu có nhiều dữ liệu giả.
+  - Từ nay kiểm tra mỗi trang thêm ở trạng thái trống: ẩn danh sách, rồi đo `footer.bottom == innerHeight`.
+- **Sửa thiết kế ở một site thì phải soát cả site kia.** Hai site dùng chung token nhưng CSS consumer và markup riêng:
+  - header miaenglish được dựng bằng JS (`student.js`);
+  - console derival là `mia-core/assets/admin`;
+  - console miaenglish là `mia-site/assets/console`.
+- **Trang console nào thiếu trong artifact thì lỗi lọt lên production.** Ví dụ trang Báo cáo, ngăn chi tiết học viên, Cài đặt. Mọi trang và ngăn kéo của console đều phải có trong artifact, kèm dữ liệu giả.
+- **Trong console SPA, `[data-pane]` và `[data-body]` là div trơn**, nên các khối bên trong dính nhau. Đặt gap ở CSS dùng chung, không đặt margin từng trang.
