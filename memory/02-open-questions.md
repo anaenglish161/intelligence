@@ -13,5 +13,6 @@ Còn mở:
 
 ## Design system v1 (2026-12-08) — cần chủ dự án xác nhận
 - **Focus ring sky** (REQUIREMENT_01 §16) không đạt tương phản 3:1 → đang dùng navy. Đồng ý giữ navy?
-- **Radius 12 px, shadow ≤ 2 mức** (REQUIREMENT_01) khác với `MIA_MASTER_PROMPT.md` (claymorphism: nút 14, thẻ 18–24, gờ đáy nút). Đang theo prompt mới; nếu muốn theo REQUIREMENT_01 chỉ cần sửa token ở `design/tokens/semantic.tokens.json` rồi build `--sync`.
+- ~~Radius 12 px, shadow ≤ 2 mức~~ → đã chốt 2026-12-09: claymorphism v2 thay thế (D-28, ADR 0012).
+- **Minh hoạ 3D đất sét** (nhân vật như ảnh mẫu claymorphism): đặt vẽ hay tự dựng? Hiện dùng khối cầu CSS.
 - **Duyệt sau**: giao diện đã deploy theo yêu cầu trực tiếp (không qua mockup). Xem ảnh audit / site thật rồi góp ý.

@@ -14,6 +14,7 @@
 - [x] Đợt 7 — vận hành bằng một yêu cầu trên claude.ai: `sync.py` YouPass, `/ingest/sources`, `publish`, skill `content-sync` (ADR 0009, mia-core 0.8.0)
 - [ ] Chủ dự án: tạo môi trường cloud `mia-ops` với `MIA_API_KEY` (`workflows/cloud-ops/README.md`), rồi thử nạp 5 đề mỗi kỹ năng
 - [x] Đợt 8 — design system v1 (ADR 0011): token DTCG ba tầng + build/lint, redesign mia-theme, mia-core (practice, exam, console), mia-site; audit Playwright + axe (`memory/09-design-system-v1.md`)
+- [x] Đợt 9 — claymorphism v2 (ADR 0012): chất liệu clay theo ảnh mẫu, màu Mia; design 2.0.0, mia-theme 0.4.0, mia-core 0.13.0, mia-site 0.2.0 (`memory/10-claymorphism-v2.md`)
 - [ ] Design: kiểm tra bằng hình console giáo viên và trang danh sách đề trên site thật sau deploy; chạy `lint-consumers.mjs` trong CI
 - [ ] Kho đề thật: nạp YouPass (đã có giấy phép) qua `content-sync`
 - [ ] Speaking: chuyển giọng nói thành chữ để Claude chấm được (còn mở)
