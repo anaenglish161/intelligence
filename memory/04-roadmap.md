@@ -19,6 +19,7 @@
 - [x] Đợt 11 — góp ý giáo viên 2026-12-15 (D-44 đến D-50, ADR 0013, mia-core 0.14.0): kéo thả cho dùng lại đáp án, thanh số câu một hàng cuộn ngang + thanh audio luôn hiện, bài giao chọn Luyện tập/Thi thật, **Dictation + Shadowing** (lộ trình, kế hoạch học, chấm Shadowing OpenAI, giao bài, console, báo cáo) (`memory/12-feedback-2026-12-15-drills.md`)
 - [x] Đợt 12 — nút **Báo lỗi trang web** trên mọi trang của cả hai site (D-51): ảnh chụp, dán ảnh, quay màn hình, tải video; console quản trị xem và xuất ZIP (CSV + JSON + file)
 - [x] Đợt 13 — góp ý giáo viên 2026-12-14 về giao diện Thi thật/Luyện tập (D-52, mia-core 0.15.0): bôi đen + tô sáng/ghi chú cho học viên, công cụ ở Thi thật, nút ◀ ▶, audio dừng khi nộp, đồng hồ đếm ngược, trang kết quả, hướng dẫn kéo thả, tra từ OpenAI (`memory/13-feedback-2026-12-14-exam-ui.md`)
+- [x] Đợt 14 — gộp Đề thi + Giao bài trong console, Nhật ký giao bài, link kết quả cho phụ huynh (khoá IP, 30 phút, đặt lại/thu hồi, QR) (D-53, mia-core 0.16.0, `memory/14-assignments-parent-links.md`)
 - [ ] Nạp toàn bộ YouPass Dictation (160 bài) + Shadowing (47 câu hỏi) lên production qua `adapters/youpass-drills` rồi chủ dự án quyết định xuất bản
 - [ ] Design: kiểm tra bằng hình console giáo viên và trang danh sách đề trên site thật sau deploy; chạy `lint-consumers.mjs` trong CI
 - [ ] Kho đề thật: nạp YouPass (đã có giấy phép) qua `content-sync`
