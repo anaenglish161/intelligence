@@ -1,4 +1,4 @@
-# Lộ trình (cập nhật 2026-12-09)
+# Lộ trình (cập nhật 2026-12-15)
 
 - [x] Nền tảng 3 repo, deploy tự động
 - [x] Bộ nhận diện Mia, tokens, sitemap, luồng người dùng, mô hình dữ liệu (`design`)
@@ -16,8 +16,10 @@
 - [x] Đợt 8 — design system v1 (ADR 0011): token DTCG ba tầng + build/lint, redesign mia-theme, mia-core (practice, exam, console), mia-site; audit Playwright + axe (`memory/09-design-system-v1.md`)
 - [x] Đợt 9 — claymorphism v2 (ADR 0012): chất liệu clay theo ảnh mẫu, màu Mia; design 2.0.0, mia-theme 0.4.0, mia-core 0.13.0, mia-site 0.2.0 (`memory/10-claymorphism-v2.md`)
 - [x] Đợt 10 — clay v3.3–3.4 qua vòng duyệt artifact (D-30 đến D-37): header/footer mới, logo mũ + M, mục chọn lún kem, kho đề tab dọc, dock câu hỏi, bỏ tự đăng ký W2; design 3.4.0; deploy 2026-12-09 (`memory/11-clay-v3-artifact-review.md`)
+- [x] Đợt 11 — góp ý giáo viên 2026-12-15 (D-44 đến D-50, ADR 0013, mia-core 0.14.0): kéo thả cho dùng lại đáp án, thanh số câu một hàng cuộn ngang + thanh audio luôn hiện, bài giao chọn Luyện tập/Thi thật, **Dictation + Shadowing** (lộ trình, kế hoạch học, chấm Shadowing OpenAI, giao bài, console, báo cáo) (`memory/12-feedback-2026-12-15-drills.md`)
+- [ ] Nạp toàn bộ YouPass Dictation (160 bài) + Shadowing (47 câu hỏi) lên production qua `adapters/youpass-drills` rồi chủ dự án quyết định xuất bản
 - [ ] Design: kiểm tra bằng hình console giáo viên và trang danh sách đề trên site thật sau deploy; chạy `lint-consumers.mjs` trong CI
 - [ ] Kho đề thật: nạp YouPass (đã có giấy phép) qua `content-sync`
 - [ ] Speaking: chuyển giọng nói thành chữ để Claude chấm được (còn mở)
 - [ ] **Hạn 2027-01-14:** mia-core chấm AI mặc định `gpt-4.1`, model này bị OpenAI tắt ngày 2027-01-14 → đổi sang model gpt-6.x (W2 đã đổi, xem `08-w2-miaenglish-site.md`)
-- [ ] Sổ từ vựng, tra từ, đề full mock test, thống kê nâng cao
+- [ ] Sổ từ vựng, tra từ, đề full mock test, thống kê nâng cao (Dictation/Shadowing: xong ở đợt 11)

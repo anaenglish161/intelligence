@@ -5,10 +5,10 @@
 import json, re, sys
 from pathlib import Path
 
-INTERACTIONS = {"choice", "multi_choice", "select", "gap", "essay", "speech"}
+INTERACTIONS = {"choice", "multi_choice", "select", "gap", "essay", "speech", "dictation", "shadow"}
 AUTO = {"choice", "multi_choice", "select", "gap"}
-SKILLS = {"reading", "listening", "writing", "speaking"}
-BLOCKS = {"html", "audio", "image", "video"}
+SKILLS = {"reading", "listening", "writing", "speaking", "dictation", "shadowing"}
+BLOCKS = {"html", "passage", "audio", "image", "video"}
 
 
 def validate_content(d):
@@ -26,7 +26,7 @@ def validate_content(d):
             err.append(f"sections[{si}].key is required")
         for bi, b in enumerate(s.get("blocks") or []):
             if b.get("type") not in BLOCKS:
-                err.append(f"sections[{si}].blocks[{bi}].type must be html|audio|image|video")
+                err.append(f"sections[{si}].blocks[{bi}].type must be html|passage|audio|image|video")
             if b.get("type") in ("audio", "image", "video") and not (b.get("url") or b.get("media")):
                 err.append(f"sections[{si}].blocks[{bi}] needs url or media")
         for gi, g in enumerate(s.get("groups") or []):
@@ -48,6 +48,8 @@ def validate_content(d):
                     numbers.extend(range(int(q.get("number") or 0), int(q.get("number") or 0) + span))
                     if not q.get("answer"):
                         err.append(f"{where}.questions[{qi}] ({k}) has no answer")
+                if it in ("dictation", "shadow") and not str(q.get("text") or "").strip():
+                    err.append(f"{where}.questions[{qi}] ({k}) needs text")
                 if it in ("choice", "multi_choice") and not (q.get("options") or g.get("options")):
                     err.append(f"{where}.questions[{qi}] ({k}) needs options")
             content = g.get("content_html") or ""
@@ -66,7 +68,7 @@ def validate_envelope(e):
     if not str(e.get("title", "")).strip():
         err.append("title is required")
     if e.get("skill") not in SKILLS:
-        err.append("skill must be reading|listening|writing|speaking")
+        err.append("skill must be reading|listening|writing|speaking|dictation|shadowing")
     return err + validate_content(e.get("content"))
 
 

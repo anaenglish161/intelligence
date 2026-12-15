@@ -1,0 +1,36 @@
+# 12 — Góp ý giáo viên 2026-12-15: kéo thả, thanh số câu, giao bài, Dictation + Shadowing
+
+Quyết định: D-44 đến D-50 (`requirements/01_QUYET_DINH_VA_VAN_DE_MO.md`), ADR 0013. mia-core 0.14.0, mia-theme 0.4.1.
+
+## Góp ý gốc (học viên mới dùng Listening/Reading)
+1. Kéo thả: hai câu cùng một đáp án thì kéo hết đáp án sẽ thiếu (đề 18–23 "You may use any person more than once").
+   Thanh tiến độ bài nghe bị ẩn cuối bài; lướt chưa mượt; 4 thanh số câu nên thành một thanh cuộn ngang.
+2. Bài được giao luôn là giao diện Luyện tập → muốn có cả Thi thật.
+3. Thiếu Dictation + Shadowing.
+
+## Nguyên nhân đã tìm ra
+- `objective.js` tự ép `matching_features/endings/heading` thành "mỗi đáp án dùng một lần", bỏ qua dữ liệu đề.
+- Thanh số câu `flex-wrap: wrap` thành 4 hàng, còn thanh audio `sticky` ở `bottom: var(--mx-bottom-h)` cố định một hàng → bị che.
+- Listening có hai vùng cuộn lồng nhau; chip kéo thả dùng HTML5 draggable.
+- Link bài giao (`assigned.js`) không kèm `mode`.
+
+## Cách kiểm thử đã dùng (làm lại được)
+- **WordPress local trên máy chủ dự án** (2026-12-15): `C:\Users\admin\Desktop\MIA\_local` (ngoài mọi repo): PHP 8.3 portable,
+  WordPress + plugin SQLite Database Integration, `mia-core` và `mia-theme` nối bằng junction. Chạy bằng `.claude/launch.json`
+  cấu hình `w1local` (http://localhost:8091). `_local/run.php "<code>"` chạy PHP trong WordPress; mu-plugin `local-login.php`
+  (`/?local_login=<user>`) và `local-fake-openai.php` (giả OpenAI qua bộ lọc `mia_ai_http_multi`) chỉ có ở local.
+- Nạp đề thật vào local: `sync.py --ids … --site http://localhost:8091` với khoá Data API local (`_local/.apikey`).
+- Smoke test `tools/*.php` trên local: có sẵn nhiều FAIL do môi trường (smoke 38, ai-smoke 24, admin-smoke 19, security-smoke 3
+  trên code gốc). So sánh bằng cách chạy trước/sau thay đổi và diff các dòng FAIL: không có lỗi mới.
+
+## Bài học
+- **Trình duyệt tích hợp của Claude chặn trang ngoài gọi `localhost`/`127.0.0.1`** (ERR_BLOCKED_BY_CLIENT) và chặn cửa sổ bật lên:
+  không gom dữ liệu YouPass về máy bằng cổng nhận local được. Dùng raw sink của site + vé nạp ngắn hạn (ADR 0013).
+- Không chạy JS tải về từ nguồn ngoài trên máy (bị chặn, đúng quy tắc): đọc nội dung ngay trong tab của nguồn.
+- `lint-consumers.mjs` báo 318 "raw color" trong các `tokens.css` sinh ra (có từ trước, có lẽ do đường dẫn Windows): file consumer mới không có lỗi.
+- `validate.py` chưa biết khối `passage` dù server đã nhận → đã sửa.
+
+## Còn mở
+- Nạp toàn bộ YouPass Dictation/Shadowing lên production (cần trình duyệt đã đăng nhập YouPass + MCP sau khi deploy 0.14.0) và quyết định xuất bản.
+- Dung lượng Hostinger cho audio Dictation (vài trăm MB).
+- Kiểm tra micro + chấm OpenAI thật trên production (local dùng OpenAI giả).

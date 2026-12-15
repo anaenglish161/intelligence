@@ -101,7 +101,7 @@ Hạ tầng
 Phiếu yêu cầu "Hoàn thiện toàn bộ website Mia": tái hiện phân hệ luyện 4 kỹ năng của youpass.vn (khảo sát bằng tài khoản PRO).
 - **Phạm vi:** Reading, Listening, Writing, Speaking — bài lẻ + full đề, **cả 2 giao diện làm bài** (Luyện tập / Thi thật),
   công cụ trong bài (highlight, ghi chú, tra từ, **Sổ từ vựng**, cỡ chữ, chế độ bảo vệ mắt, đánh dấu câu), kết quả, giải thích, lịch sử.
-  **Hoãn:** Dictation, Shadowing, Practice Plan, Khóa học, chatbot AI "Anh giáo Đậu", YouPass Collect.
+  **Hoãn:** ~~Dictation, Shadowing~~ (làm ở nhóm 8, 2026-12-15), Practice Plan, Khóa học, chatbot AI "Anh giáo Đậu", YouPass Collect.
 - **Nền code:** chỉ `mia-core`. Gỡ plugin local `youpass-practice` sau khi dữ liệu đã nạp qua luồng ingest.
 - **Giao diện:** bố cục, component, trạng thái, tương tác giống YouPass; **màu, logo, font lấy từ tokens Mia**
   (không dùng logo, màu cam, mascot của YouPass). Đổi thương hiệu sau chỉ sửa tokens/theme.
@@ -134,3 +134,14 @@ Bảo mật (chỉ áp dụng cho **học viên**; giáo viên, admin, MCP/Data 
   ghi log vi phạm, **3 lần/buổi** (lần 1–2 cảnh báo) → khoá.
 - Nhiều tab: **1 tab, tab mới đá tab cũ**.
 - Bị khoá: học viên thấy thông báo nhờ admin mở; admin được báo **trong wp-admin (danh sách + nút Mở khoá) và qua email**.
+
+## Chốt thêm (2026-12-15, nhóm 8: góp ý giáo viên + Dictation/Shadowing)
+Chi tiết: D-44 đến D-50, ADR 0013, `memory/12-feedback-2026-12-15-drills.md`.
+- Kéo thả: **đáp án luôn dùng lại được** (mọi dạng). Thanh số câu **một hàng cuộn ngang** (‹ ›), thanh audio luôn hiện; cuộn mượt trên máy tính bảng.
+  Thiết bị dùng: máy tính bảng, laptop và điện thoại.
+- Bài được giao: **học viên tự chọn** Luyện tập / Thi thật khi bắt đầu.
+- **Dictation + Shadowing**: nạp nội dung YouPass (giấy phép bao gồm, kể cả audio Cambridge), lõi nghe – chép, chọn 10/20/cả bài, lộ trình + kế hoạch học như YouPass;
+  Shadowing chấm OpenAI mức sâu (Whisper + model nghe audio), đạt ≥ 80% qua câu, ghi âm giữ 7 ngày.
+- Tự luyện tự do + giáo viên giao bài; bài giao tính nộp khi **xong toàn bộ**. Chỉ có Báo lỗi, không bình luận.
+- Giáo viên xem ở: ngăn chi tiết học viên, trang Giao bài, Báo cáo, Kho đề console.
+- Nạp bằng **script chạy lại được** (adapter `youpass-drills`). Làm hết rồi deploy một lần.

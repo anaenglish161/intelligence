@@ -53,6 +53,7 @@ có N phần tử, chiếm N số câu), `select` (chọn từ `group.options`: 
 | Tài liệu (PDF/Word/ảnh) | Đề tự soạn, sách đã mua bản quyền | `adapters/document.md` |
 | Excel / Google Sheets mẫu | Giáo viên soạn hàng loạt | `adapters/sheet.md`, `templates/sheet-template.csv`, `scripts/sheet_to_items.py` |
 | YouPass (API, có giấy phép) | Vận hành: `adapters/youpass/sync.py`, skill `content-sync` | `adapters/youpass.md` |
+| YouPass Dictation + Shadowing (có giấy phép) | Bài nghe – chép, nói đuổi (skill `dictation`/`shadowing`); tab YouPass đã đăng nhập + MCP `mia_raw_ticket` / `mia_import_drills` | `adapters/youpass-drills.md` |
 
 ## 4. Không làm
 - Không xuất bản thay admin. Không xoá đề (xoá trong wp-admin).

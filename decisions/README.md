@@ -15,3 +15,4 @@ Mỗi quyết định một file `NNNN-tieu-de.md`, gồm: Bối cảnh, Quyết
 | 0010 | W2 (miaenglish.online): AI chỉ dùng OpenAI, Codex mặc định | Accepted |
 | 0011 | Design system v1: token DTCG ba tầng, build không phụ thuộc, dùng chung hai site | Accepted |
 | 0012 | Design system v2: chất liệu claymorphism theo ảnh mẫu, giữ màu Mia | Accepted |
+| 0013 | Dictation + Shadowing là drill trong mô hình chung, nạp YouPass qua raw sink + vé ngắn hạn | Accepted |
