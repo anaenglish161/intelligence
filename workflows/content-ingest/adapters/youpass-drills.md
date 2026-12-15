@@ -11,7 +11,9 @@
 
 ## Chạy (một yêu cầu trên Claude có connector Mia + trình duyệt đã đăng nhập YouPass)
 1. MCP `mia_raw_ticket` → vé (2 giờ, chỉ ghi được vào `youpass-drills/`). Không dán vé vào repo hay chat công khai.
-2. Mở `dictation.youpass.vn` trong trình duyệt đã đăng nhập, chạy nội dung `youpass-drills/collect.js`, rồi:
+2. **Giới hạn YouPass: 30 bài Dictation mỗi giờ cho mỗi tài khoản** (HTTP 429 `quota`, `retryAfterSec` 3600). Không vượt: gom từng đợt ≤ 30 bài,
+   cách nhau 1 giờ (160 bài ≈ 6 đợt); `collect.js` tự dừng khi gặp 429 và trả danh sách `left`. Trong giờ đó tài khoản YouPass cũng không mở được bài Dictation mới.
+   Mở `dictation.youpass.vn` trong trình duyệt đã đăng nhập, chạy nội dung `youpass-drills/collect.js`, rồi:
    `MiaCollect.setup('https://derival.online', '<vé>')` → `await MiaCollect.dictation()` (≈2 bài/giây; hoặc truyền danh sách id).
 3. Mở `shadowing.youpass.vn`, chạy lại `collect.js`, `setup(...)`, rồi `await MiaCollect.shadowing()`.
 4. Ngay sau đó (link audio Dictation hết hạn): MCP `mia_import_drills` với `limit` 10–20, gọi lại tới khi `remaining` = 0.

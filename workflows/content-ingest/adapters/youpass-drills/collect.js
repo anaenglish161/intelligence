@@ -6,7 +6,8 @@
  * No YouPass credentials and no Mia API key ever enter the page. Then run MCP mia_import_drills (or drills.py).
  *
  *   MiaCollect.setup('https://derival.online', '<ticket>')
- *   dictation.youpass.vn  → await MiaCollect.dictation()             every lesson (≈160), ~2 per second
+ *   dictation.youpass.vn  → await MiaCollect.dictation()             every lesson (≈160), ~2 per second; YouPass allows
+ *                           30 lessons per hour per account (HTTP 429 quota): the run stops and returns `left`.
  *                           await MiaCollect.dictation(['c17t1-p2b']) only these
  *   shadowing.youpass.vn  → await MiaCollect.shadowing()             content pack + audio manifest
  */
@@ -42,6 +43,10 @@
 			for ( const id of ids ) {
 				try {
 					const r = await fetch( '/api/lesson?id=' + encodeURIComponent( id ), { credentials: 'include' } );
+					if ( 429 === r.status ) { // YouPass quota: 30 lessons per hour per account. Stop, do not push on.
+						const q = await r.json().catch( () => ( {} ) );
+						return { total: ids.length, ok, failed, stopped: 'quota', retry_after_sec: q.retryAfterSec || 3600, left: ids.slice( ids.indexOf( id ) ) };
+					}
 					if ( ! r.ok ) throw new Error( 'http ' + r.status );
 					const j = await r.json();
 					j.collected_at = Date.now();

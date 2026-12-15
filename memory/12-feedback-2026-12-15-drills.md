@@ -30,7 +30,12 @@ Quyết định: D-44 đến D-50 (`requirements/01_QUYET_DINH_VA_VAN_DE_MO.md`)
 - `lint-consumers.mjs` báo 318 "raw color" trong các `tokens.css` sinh ra (có từ trước, có lẽ do đường dẫn Windows): file consumer mới không có lỗi.
 - `validate.py` chưa biết khối `passage` dù server đã nhận → đã sửa.
 
+## Nạp production (2026-12-15, chủ dự án: "Nạp và xuất bản")
+- Shadowing: 47/47 câu hỏi (17 chủ đề, 156 câu) đã nạp + xuất bản.
+- Dictation: 30/160 bài đã nạp + xuất bản (Cambridge 17 Test 1–3). **YouPass giới hạn 30 bài/giờ/tài khoản** (429 quota): 130 bài còn lại cần ~5 đợt, mỗi giờ một đợt.
+- Connector Mia của phiên đang mở không thấy công cụ MCP mới sau deploy (danh sách công cụ lấy lúc mở phiên): dùng `POST /ingest/raw-ticket` và `/ingest/drills` từ tab console đã đăng nhập (nonce `MIA_ADMIN.nonce`).
+
 ## Còn mở
-- Nạp toàn bộ YouPass Dictation/Shadowing lên production (cần trình duyệt đã đăng nhập YouPass + MCP sau khi deploy 0.14.0) và quyết định xuất bản.
+- Nạp 130 bài Dictation còn lại theo từng giờ.
 - Dung lượng Hostinger cho audio Dictation (vài trăm MB).
 - Kiểm tra micro + chấm OpenAI thật trên production (local dùng OpenAI giả).
