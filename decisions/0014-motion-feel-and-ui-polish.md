@@ -1,6 +1,6 @@
 # ADR 0014 — Motion & feel layer, UI polish loop (D-54)
 
-- Trạng thái: Đề xuất — code ở nhánh `ui-polish` (wordpress, design, site), chờ chủ dự án duyệt để deploy
+- Trạng thái: Chấp nhận — deploy 2026-12-16 (mia-core 0.17.0, mia-theme 0.5.0, tokens 3.6.0)
 - Ngày: 2026-12-16
 - Liên quan: ADR 0011 (design tokens), ADR 0012 (claymorphism v2), D-53, `design/docs/motion-and-feel.md`
 
