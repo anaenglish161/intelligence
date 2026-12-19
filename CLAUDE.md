@@ -15,7 +15,7 @@ Repo này là nguồn sự thật cho AI khi làm việc với các repo của `
 - Giao tiếp với chủ dự án bằng **tiếng Việt**.
 - Hỏi lần lượt từng nhóm câu hỏi để làm rõ phạm vi; **không code khi chưa được cho phép**.
 - Mỗi khi chốt một điều mới: cập nhật `memory/` (và thêm ADR nếu là quyết định kiến trúc).
-- Không đưa secrets (SSH key, mật khẩu, token) vào bất kỳ repo nào.
+- Không đưa secrets (SSH key, mật khẩu, token) vào repo, **trừ** khoá Mia Data API ở `secrets/mia.env` (chủ dự án chốt 2026-12-19: khoá mặc định cho mọi việc đọc dữ liệu derival.online).
 - Giao diện (cả hai site): chỉ dùng design token `--mia-*` từ repo `design` (ADR 0011, chất liệu claymorphism v2: ADR 0012). Sửa token ở `design/tokens/`, chạy `node tools/build.mjs --sync` và `node tools/lint-consumers.mjs`; không viết màu/khoảng cách cứng.
 
 ## Bản đồ repo
@@ -35,6 +35,7 @@ Repo này là nguồn sự thật cho AI khi làm việc với các repo của `
 | `mcp/` | Kết nối Claude Code / cloud / claude.ai với site |
 | `cloud-ops/` | Vận hành bằng một yêu cầu trên claude.ai (môi trường cloud, YouPass, xuất bản) |
 | `google-sync/` | Đồng bộ Google Sheets + sao lưu Drive (Apps Script) |
+| `grading-calibration/` | Đối chiếu điểm chấm Mia với YouPass, ghi đè, bảng bù lệch (**chỉ Claude desktop, khi được yêu cầu**) |
 
 ## Skills
 - `.claude/skills/content-sync/`: **một yêu cầu → đề lên site** (YouPass, tài liệu, Sheets). Đọc khi được bảo nạp/đồng bộ/xuất bản đề.

@@ -1,9 +1,7 @@
 #!/usr/bin/env bash
 # mia.sh - thin curl wrapper for the Mia Data API (derival.online).
 #
-# Key: taken from $MIA_API_KEY if set. In a Claude cloud session, leave it unset and save the key with
-# request_credential (host derival.online, header X-Mia-Api-Key): the proxy then adds it to every request.
-# Never write the key into a file or a commit.
+# Key: $MIA_API_KEY if set, else the repo's secrets/mia.env (owner decision 2026-12-19: the key lives in the repo).
 #
 # Env: MIA_URL (default https://derival.online/wp-json/mia-data/v1)
 # Needs: curl, jq, base64.
@@ -40,6 +38,10 @@ Usage: mia.sh <command> [args]
 EOF
 }
 
+if [[ -z "${MIA_API_KEY:-}" ]]; then
+	_env="$(cd "$(dirname "${BASH_SOURCE[0]}")/../../.." && pwd)/secrets/mia.env"
+	[[ -f "$_env" ]] && MIA_API_KEY="$(sed -n 's/^MIA_API_KEY=//p' "$_env" | tr -d '\r')"
+fi
 auth=()
 if [[ -n "${MIA_API_KEY:-}" ]]; then auth=(-H "X-Mia-Api-Key: ${MIA_API_KEY}"); fi
 

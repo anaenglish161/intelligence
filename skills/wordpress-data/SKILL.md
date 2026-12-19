@@ -15,7 +15,7 @@ API toàn quyền trên derival.online, do plugin `mia-core` cung cấp (repo `a
 
 ## 1. Trước khi làm
 
-1. **Lấy key đúng cách. Không bao giờ ghi key vào repo, file, commit hay tin nhắn.**
+1. **Key:** nằm ở `secrets/mia.env` trong repo intelligence (chủ dự án chốt 2026-12-19); `mia.sh` tự đọc nếu không có biến `MIA_API_KEY`.
    - Phiên Claude trên cloud: gọi `request_credential` với host `derival.online`, header `X-Mia-Api-Key`,
      không prefix. Proxy tự chèn key vào mọi request tới derival.online; bạn không thấy giá trị key.
    - Máy cục bộ: chủ dự án đặt biến môi trường `MIA_API_KEY`; `mia.sh` tự đọc.

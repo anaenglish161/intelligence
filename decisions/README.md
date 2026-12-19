@@ -16,3 +16,5 @@ Mỗi quyết định một file `NNNN-tieu-de.md`, gồm: Bối cảnh, Quyết
 | 0011 | Design system v1: token DTCG ba tầng, build không phụ thuộc, dùng chung hai site | Accepted |
 | 0012 | Design system v2: chất liệu claymorphism theo ảnh mẫu, giữ màu Mia | Accepted |
 | 0013 | Dictation + Shadowing là drill trong mô hình chung, nạp YouPass qua raw sink + vé ngắn hạn | Accepted |
+| 0014 | Lớp motion/feel và vòng lặp nâng cấp giao diện | Accepted |
+| 0015 | Chấm AI Writing/Speaking theo cách mới + đối chiếu định kỳ với YouPass | Accepted |
