@@ -38,8 +38,16 @@ Cùng bài làm học viên nộp lại lên YouPass PRO (15 Writing: đề 1185
 - Lỗi model nhỏ hay gặp: lẫn tiếng Anh/chữ Trung trong nhận xét (đã ép "ENTIRELY IN VIETNAMESE" + lọc CJK), đôi khi
   "sửa" sai một số liệu đúng.
 
+## Production sau deploy (2026-12-19, commit wordpress `04462ab`)
+
+- Đã chấm lại 19 bài `ai_graded` (15 Writing, 4 Speaking); bài giáo viên duyệt giữ nguyên. #24, #25 (1 câu) thành
+  "quá ngắn" → `pending_review`. Writing so YouPass: TR 0,33 · CC 0,33 · LR 0,20 · GR 0,47 · Overall 0,37 (lệch tuyệt đối).
+- `gpt-audio` chạy được; có lần trả 200 nhưng không phải JSON (#26) → bài vẫn chấm, không có phần phát âm.
+- File tạm trên production: `uploads/mia-private/yp_compare/yp_writing.json` (bài YouPass để thử), chờ chủ dự án cho xoá.
+
 ## Nhật ký đối chiếu (một dòng mỗi lần chạy workflow)
 
 | Ngày | Cặp W / S | Overall lệch TB (W / S) | Ghi đè | Bảng bù |
 |---|---|---|---|---|
 | 2026-12-19 | 15 / 5 | −0,37 / — (production 0.17.0) | không | chưa |
+| 2026-12-19 | 15 / 2 | +0,37 (lệch tuyệt đối 0,37; 13/15 bài ≤ 0,5) / — sau khi chấm lại bằng 0.18.0 trên production | không | chưa (đề xuất ở trên) |
