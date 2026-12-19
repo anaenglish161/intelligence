@@ -36,6 +36,7 @@ Repo này là nguồn sự thật cho AI khi làm việc với các repo của `
 | `cloud-ops/` | Vận hành bằng một yêu cầu trên claude.ai (môi trường cloud, YouPass, xuất bản) |
 | `google-sync/` | Đồng bộ Google Sheets + sao lưu Drive (Apps Script) |
 | `grading-calibration/` | Đối chiếu điểm chấm Mia với YouPass, ghi đè, bảng bù lệch (**chỉ Claude desktop, khi được yêu cầu**) |
+| `bug-fix/` | Xử lý bug report của tab "Báo lỗi": lấy danh sách, hỏi rõ, sửa, deploy rồi **đánh dấu done kèm phiên bản** (`bugs.py`) |
 
 ## Skills
 - `.claude/skills/content-sync/`: **một yêu cầu → đề lên site** (YouPass, tài liệu, Sheets). Đọc khi được bảo nạp/đồng bộ/xuất bản đề.
