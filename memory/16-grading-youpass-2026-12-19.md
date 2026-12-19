@@ -72,3 +72,4 @@ LR/GR tối đa 8 (YouPass `rubric` hạ 9 → 8).
 | 2026-12-19 | 15 / 5 | −0,37 / — (production 0.17.0) | không | chưa |
 | 2026-12-19 | 15 / 2 | +0,37 (lệch tuyệt đối 0,37; 13/15 bài ≤ 0,5) / — sau khi chấm lại bằng 0.18.0 trên production | không | chưa (đề xuất ở trên) |
 | 2026-12-19 | 20 / 0 | luna: 15 bài học viên 0,20 + 5 bài thử 0,00 (lệch tuyệt đối) | không | chưa |
+| 2026-12-19 | 15 / 2 | production 0.18.1 (luna) sau khi chấm lại 19 bài: Writing lệch tuyệt đối 0,13 (11/15 trùng, 15/15 ≤ 0,5); Speaking #22 6,0 = YouPass, #26 6,0 vs 5,5 | không | chưa |
