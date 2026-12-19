@@ -14,11 +14,12 @@ YouPass có bước "head examiner" chỉnh điểm theo luật (`cap`, `rubric`
 
 ## Quyết định (chủ dự án chốt 2026-12-19)
 
-1. **Model chấm `gpt-4.1-mini`** (rẻ hơn gpt-4.1 ~5 lần); đổi được trong Settings. Model phát âm `gpt-audio`
-   (tên cũ `gpt-4o-audio-preview` tự đổi). Migration 5 đặt hai giá trị này trên production.
+1. **Model chấm `gpt-5.6-luna`** (0.18.1; thay `gpt-4.1-mini` sắp ngừng 2027-01-14; lệch YouPass 0,20 so với 0,47), phát âm
+   `gpt-audio-mini`, chép lời `gpt-4o-mini-transcribe`, tra từ `gpt-5.6-luna`; đổi được trong Settings. Migration 6 thay
+   các giá trị mặc định cũ (giữ model admin tự nhập).
 2. **Writing:** `w_errors` (lỗi trước, cụm ngắn ≤ 10 từ, không gạch cả câu) → `w_score` (hội đồng 3 lượt cho TR+CC và
    3 lượt cho LR+GR, **gọi riêng**; đưa đặc điểm band viết lại ngắn gọn; LR/GR nhận danh sách và mật độ lỗi) → `w_final`
-   (trọng tài khi lệch; **lớp luật**: Task 1 overview thiếu hoặc sai xu hướng TR ≤ 5, ≥ 2 số liệu sai TR ≤ 6, rồi thiếu chữ TR −1, dưới nửa độ dài TR ≤ 3;
+   (trọng tài khi lệch; **lớp luật**: Task 1 overview thiếu hoặc sai xu hướng TR ≤ 5, ≥ 2 số liệu sai TR ≤ 6, rồi thiếu chữ TR −1, Task 2 dưới 175 từ trừ thêm 1 (tối thiểu 2), dưới nửa độ dài TR ≤ 3, LR/GR tối đa 8;
    nhận xét 3 phần ghép từ 3 trường riêng nên luôn đúng định dạng; lọc ký tự CJK).
 3. **Nâng cấp Writing "sửa đúng ý":** giữ câu và ý của học viên, chỉ sửa chỗ sai/yếu; mỗi chỗ sửa có tiêu chí, nhãn,
    giải thích (giống `diff_segments` YouPass); server ghép bản nâng cấp từ các chỗ sửa.

@@ -45,9 +45,30 @@ Cùng bài làm học viên nộp lại lên YouPass PRO (15 Writing: đề 1185
 - `gpt-audio` chạy được; có lần trả 200 nhưng không phải JSON (#26) → bài vẫn chấm, không có phần phát âm.
 - File tạm trên production: `uploads/mia-private/yp_compare/yp_writing.json` (bài YouPass để thử), chờ chủ dự án cho xoá.
 
+## Đổi sang gpt-5.6-luna (0.18.1, 2026-12-19)
+
+`gpt-4.1-mini` bị OpenAI ngừng 2027-01-14 → chủ dự án chọn model rẻ: chấm **gpt-5.6-luna** ($0,20 / $1,20 mỗi 1M token),
+phát âm **gpt-audio-mini**, chép lời **gpt-4o-mini-transcribe**, tra từ **gpt-5.6-luna** (GPT-5 không nhận `max_tokens`
+/ `temperature` → dùng `max_completion_tokens`). Thêm 2 luật YouPass: Task 2 < 175 từ TR trừ thêm 1 (tối thiểu 2);
+LR/GR tối đa 8 (YouPass `rubric` hạ 9 → 8).
+
+| Writing, so YouPass | 4.1-mini | gpt-5.6-luna |
+|---|---|---|
+| 15 bài học viên: Overall lệch tuyệt đối | 0,47 | **0,20** (15/15 ≤ 0,5; 9 trùng) |
+| 5 bài viết thử đề 10868 (band 5–8): Overall | 0,30 | **0,00** (5/5 trùng) |
+| Tiêu chí lệch tuyệt đối (15 bài) TR/CC/LR/GR | 0,53/0,27/0,20/0,73 | 0,67/0,27/0,27/0,40 |
+
+- Còn lệch nhiều nhất ở **TR (±1)**: YouPass chấm TR theo khung lập luận riêng ("hướng 40–60", "One-sided" ở Task 2)
+  và đối chiếu biểu đồ kỹ; cờ `overview_accurate` của model đôi khi sai (#129: luna TR 5, YouPass 7).
+  Hướng sửa: đưa khung 40–60 / One-sided vào prompt TR Task 2; trích số liệu biểu đồ thành dữ liệu một lần cho mỗi đề
+  Task 1 để kiểm tra overview theo số liệu thay vì đọc ảnh mỗi lần; hội đồng TR 5 lượt.
+- Giải thích của luna: tiếng Việt hoàn toàn, trích đúng câu, lỗi đúng và cụ thể (gpt-4.1-mini từng chấm GR 9 cho bài nhiều lỗi).
+- Speaking với luna + gpt-audio-mini: **chưa đo lại** với YouPass.
+
 ## Nhật ký đối chiếu (một dòng mỗi lần chạy workflow)
 
 | Ngày | Cặp W / S | Overall lệch TB (W / S) | Ghi đè | Bảng bù |
 |---|---|---|---|---|
 | 2026-12-19 | 15 / 5 | −0,37 / — (production 0.17.0) | không | chưa |
 | 2026-12-19 | 15 / 2 | +0,37 (lệch tuyệt đối 0,37; 13/15 bài ≤ 0,5) / — sau khi chấm lại bằng 0.18.0 trên production | không | chưa (đề xuất ở trên) |
+| 2026-12-19 | 20 / 0 | luna: 15 bài học viên 0,20 + 5 bài thử 0,00 (lệch tuyệt đối) | không | chưa |
