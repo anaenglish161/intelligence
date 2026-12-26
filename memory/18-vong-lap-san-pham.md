@@ -73,3 +73,26 @@ Kéo thanh giữa (#23); làm trọn một đề tới lúc nộp; ghi âm và c
 - **54 đề (410 câu) không có ô trả lời**: mã chỗ trống khác mã câu hỏi (`q6–q10` / `q26–q30`). Quét đủ 1.436 đề Reading/Listening. 6 lượt làm đề 3984 (#55, 58, 59, 92, 94, 99) mất 5 câu. Đã sửa ở nhánh `wordpress` (objective.js), chưa deploy; điểm 6 lượt chưa chấm lại.
 - Phát âm: 50 lỗi AI báo, đối chiếu từ điển CMU còn 7. Cần lọc ở `class-ai-grader.php`.
 - Bài học: quét Data API song song 5 luồng bị tường lửa Hostinger chặn (403) 2 lượt → chạy tuần tự, nghỉ 3 giây.
+
+## Vòng 3 và 4 (2026-12-26)
+Artifact (riêng tư): vòng 3 `PshKYwFCm4BknBdXvJDPTY`, vòng 4 `SWAgm1CgFEnJPtFnebcYYs`. Từ vòng 3 artifact chạy **code thật** của site (dashboard giữ nguyên, D-63).
+
+**Điểm vòng 3** (thấp nhất trong 4 người chấm mới): Bài của tôi 6,5 · Làm bài 7,0 · Writing 7,0 · Speaking 7,5 · Từ vựng 6,8 · Tổng quan 5,5 · Chấm bài 6,0 · Giao bài 7,0 · Báo cáo 6,5 · Quản trị 6,5 · Hành trình 6,5. Vòng 4: đang chấm.
+
+**Vòng 4: chỉ giao diện** (chủ dự án chọn): đất sét có chọn lọc, chuyển động ít mà có ý, Nunito tiết chế, thanh bên navy tinh chỉnh, cảnh báo gom theo học viên, thanh bôi chữ nhỏ và sáng (D-65). Câu "làm kèm" không được trả lời → viết câu từ vựng, gợi ý phát triển ý, gom Speaking theo chủ đề để vòng 5.
+
+| Bug | Gốc | Lọt ở bước | Trạng thái |
+|---|---|---|---|
+| Writing/Speaking trống ở báo cáo và hồ sơ | `Reports::SCORED` chỉ nhận bài "đã duyệt", trong khi D-56 bỏ duyệt | 4 (không grep chỗ cùng gốc khi bỏ duyệt) | sửa trên nhánh |
+| #31 xoá bài giao nhầm | thiếu chức năng | – | sửa trên nhánh, bài đã nộp không xoá được |
+| #32 "Làm lại" báo không được giao | trang làm lại vẫn gửi sự kiện trực tiếp như bài giao | 5 (không thử nút Làm lại quá vài giây) | sửa trên nhánh |
+| #33 thanh đen khi bôi chữ | thiết kế | 6 | sửa trên nhánh |
+| #34 không tô đoạn trong lời thoại | đề nghe không có mốc giây, đáp án chỉ là chữ cái; trang vẫn hứa "đoạn được tô" | 5 | nói thật trên nhánh; chưa tô được, cần dữ liệu mốc |
+| "Đã lưu" rồi mất đáp án | nhãn lấy từ sự kiện trực tiếp, không phải bản nháp | 3 | sửa trên nhánh |
+| P1 múi giờ, P2 lọc ngày, P3 đếm từ (memory/19) | cấu hình UTC | 5 | sửa trên nhánh; đổi múi giờ + lùi hạn chạy một lần lúc deploy |
+
+**Từng tin mà sai:** (1) "so bằng số phần tử thì dashboard không mất gì" là đủ: bốn người chấm vẫn thấy số liệu sai có từ trước; so phần tử không thay cho đối chiếu số giữa các trang. (2) Hạn lệch 7 giờ giữa thẻ và thông báo ở vòng 3: một phần do trình duyệt của người chấm chạy giờ UTC; đề chấm nay đặt giờ Việt Nam.
+
+**Kiểm vòng 4:** 19/19 hành vi (chạy trên bản cũ thì hỏng, tức là phép kiểm bắt được lỗi); so 25 màn mỗi vai với bản cũ, không mất chức năng; ai-smoke 48/48, review-smoke 16/16; security và admin smoke hỏng đúng các mục đã hỏng từ trước do môi trường; lint token sạch; không tràn ngang ở 1440/820/390 trên các màn đã chụp. **Chưa kiểm:** điện thoại thật, Safari, trình đọc màn hình, ghi âm thật, đổi múi giờ trên dữ liệu production.
+
+**Tồn đọng thêm:** nhật ký hoạt động còn mã kỹ thuật; ảnh biểu đồ của một số đề còn chữ chìm của nguồn; phiếu tạo học viên báo thành công khi tên quá dài; Cài đặt còn câu "giáo viên có thể sửa điểm"; tiêu đề CSV tiếng Anh.
