@@ -105,3 +105,12 @@ Artifact (riêng tư): vòng 3 `PshKYwFCm4BknBdXvJDPTY`, vòng 4 `SWAgm1CgFEnJPt
 - Kiểm: 38/38 hành vi, ai-smoke 48/48, review-smoke 16/16, 25 màn mỗi vai không mất chức năng, lint token sạch.
 - **Chờ chủ dự án quyết:** (1) band cho bài Reading/Listening ngắn dưới 26 câu: học viên thấy "—", giáo viên lại thấy band và số này vào trung bình lớp; (2) quyền "Xuất dữ liệu" đang tắt với giáo viên nhưng nút Tải CSV ở Báo cáo vẫn chạy.
 - Một đề Writing ghi tối thiểu 151 từ (252 chỗ khác ghi 150): sửa dữ liệu lúc deploy, cần xin phép.
+
+## Vòng 5 (2026-12-26)
+Artifact `4Ck3oZDmgSZ6JuqiJtx6ZU`. Điểm: đang chấm.
+- **Góp ý chủ dự án về vòng 4: "mất chất claymorphism rất nhiều".** Đúng: 53 chỗ bị đổi sang bóng phẳng, cùng viền sáng, góc bo 30 và ô biểu tượng nổi. Đã trả lại hết (D-65 sửa). **Tin mà sai:** "đất sét có chọn lọc" nghĩa là làm phẳng phần còn lại; thật ra là phân bậc độ sâu. Bài học: đổi chất liệu nền thì đặt ảnh trước/sau cạnh nhau cho chủ dự án xem sớm; người chấm cho 8,0+ về "chất liệu" ở vòng 4 mà vẫn không bắt được việc này, vì họ không biết bản cũ.
+- Từ vựng (D-64): `class-vocab-practice.php`, bảng `mia_vocab` thêm cột `practice` (DB_VERSION 5). Từ lấy từ `new_vocabs` trong bài sửa của chính học viên. AI: một lượt gọi tạo câu cho cả nhóm từ còn thiếu câu, và chỉ gọi khi câu khác mẫu; tối đa 60 lượt mỗi giờ mỗi em. **Chưa chạy với AI thật.**
+- #27 gom Speaking theo `extra.topic` (dữ liệu có sẵn). #30 gợi ý phát triển ý: thêm trường `ideas` vào lượt gọi nâng cấp Writing, không thêm lượt gọi.
+- Chấm bài nhúng trang bài sửa (`?embed=1`).
+- Kiểm: 38 hành vi cũ, 13 từ vựng, 10 chấm bài và chủ đề đều đạt; ai-smoke 48/48; review-smoke 16/16.
+- Vẫn chờ chủ dự án: band bài dưới 26 câu (nay ghi ≈), nút Tải CSV khi quyền xuất dữ liệu tắt.

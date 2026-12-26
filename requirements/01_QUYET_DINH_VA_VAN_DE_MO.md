@@ -73,7 +73,7 @@ Nguyên tắc: quyết định ở đây **không được thay đổi** khi tri
 | D-62 | Học viên xem lại bài đã nộp | (2026-12-26, **thay D-W1-03**, sửa D-W1-13) Học viên xem lại **mọi bài mình đã nộp** bất cứ khi nào có giờ học; giáo viên đóng được từng bài hoặc chỉ mở điểm. Code trên nhánh `wordpress`, chưa deploy. | Chốt |
 | D-63 | Dashboard quản trị | (2026-12-26) **Giữ dashboard hiện có** cho admin và giáo viên; chỉ thêm và nâng cấp, không làm mới, không bỏ chức năng nào. | Chốt |
 | D-64 | Từ vựng và động lực | (2026-12-26) Từ vựng: viết câu IELTS theo cụm 10 từ thay flashcard, so câu mẫu trước, AI khi cần. Động lực: tiến bộ theo lỗi và chúc mừng; **không** chuỗi ngày, **không** xếp hạng. | Chốt |
-| D-65 | Chất liệu v2.1: đất sét có chọn lọc | (2026-12-26, chỉnh D-28 / ADR 0012) Chỉ nút chính, **một** thẻ quan trọng nhất mỗi trang và mục đang chọn nổi khối; còn lại phẳng, viền mảnh (`shadow.quiet`). Chuyển động ít, mỗi cái phải nói một điều. Tiêu đề Nunito bớt đậm. Thanh bên giữ navy. Cảnh báo gom theo học viên. Thanh bôi chữ nhỏ, sáng. Code trên nhánh, chưa deploy. | Chốt |
+| D-65 | Chất liệu đất sét | (2026-12-26, sửa lại cùng ngày theo góp ý chủ dự án về vòng 4) **Giữ đủ chất claymorphism** (D-28, ADR 0012): thẻ, nút, hàng, ô biểu tượng đều có khối, viền sáng, góc bo lớn. Thứ bậc thể hiện bằng **độ sâu** (gối nhỏ → thẻ → việc nên làm tiếp; ô nhập lõm xuống), không bằng cách làm phẳng. Vẫn giữ: bố cục gọn, chuyển động ít mà có ý, tiêu đề Nunito bớt đậm, thanh bên navy, cảnh báo gom theo học viên, thanh bôi chữ nhỏ và sáng. Code trên nhánh, chưa deploy. | Chốt |
 
 ## B. Quyết định mới chốt qua phỏng vấn (2026-12-08)
 
