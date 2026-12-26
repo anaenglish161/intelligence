@@ -129,4 +129,11 @@ Bài của tôi 8,3; Làm bài 7,6; Writing 8,3; Speaking 7,8; Từ vựng 7,9; 
 - Lỗi gốc đáng nhớ: PHP trả `{}` thành `[]`; JS gắn khoá tên lên mảng thì `JSON.stringify` làm rơi, nên tô sáng mất khi tải lại. Gặp `x || {}` với dữ liệu từ PHP thì kiểm `Array.isArray`.
 - Công cụ: `base/all.sh` (chuỗi, lint, commit, gộp, mọi bài kiểm song song), `snap/make.sh` (chụp, đóng gói, kiểm artifact), bài kiểm `base/r11.js`.
 - Kế hoạch: 1.2 phía giáo viên (lời nhắn, câu hỏi của học viên, trình chiếu, Theo dõi, Vào học trên điện thoại, cỡ chữ); 1.3 Listening và bài sửa; 1.4 quản trị, xuất Excel (giờ lệch 7 tiếng, mã HTML trong tên đề, cột band trống); 1.5 gọt.
+- Artifact 1.1: `JSodPt2fKPKRkjnytKixKf`. Điểm thấp nhất: Bài của tôi 8,1; Làm bài 7,8; Writing 8,1; Speaking 8,0; Từ vựng 7,4; Tổng quan 7,6; Chấm bài 8,0; Giao bài 7,8; Báo cáo 7,8; Quản trị 7,5; hành trình 7,9. **Không tăng so với mốc 1.0.**
+- **Tin mà sai:** trang "Hôm nay" chọn bài gần hạn nhất mỗi lần mở, nên xong một bài thì bài khác lên thay và số việc không bao giờ giảm. Bài kiểm của tôi chỉ đếm số khối khớp số việc, không thử "làm xong một việc rồi quay lại". Mục tiêu trong ngày phải cố định, chỉ được ngắn đi.
+
+## Vòng 1.2 (2026-12-27)
+Artifact `BzfVq3fCDsuGEu5j8CjGrp`. Lời nhắn hai chiều (`teacher_note`, thông báo + thẻ đầu trang), trình chiếu tự vừa màn, cỡ chữ toàn site (`mia-text`, chữ gốc theo rem), một hàng tab bài sửa trên điện thoại, giải thích Listening có chữ và câu trong bài nghe, xuất Excel theo giờ Việt Nam + band của Mia AI, nút chọn nhiều theo trạng thái, Back đóng ngăn kéo, ngày sinh sai bị từ chối.
+- Công cụ: `base/all2.sh` chạy 9 bộ kiểm trên 4 máy riêng (8115–8117, 8095) từ bản đang sửa, không đụng máy người chấm.
+- Đề chấm từ 1.2 (`DE7.md`) thêm vào mục "đã biết": giờ đề lẻ, band ước lượng, số từ tối thiểu, vì chủ dự án đã chốt giữ (D-67). Khi so điểm nhớ điều này.
 
