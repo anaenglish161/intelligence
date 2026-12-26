@@ -1,4 +1,7 @@
-# Workflow: Claude chấm nháp Writing / Speaking
+# Workflow: Claude chấm nháp Writing / Speaking — NGỪNG DÙNG
+
+> **Ngừng dùng từ 2026-12-26 (D-59).** AI trong mia-core chấm ngay khi nộp và không còn giáo viên duyệt điểm (D-55, D-56). Đừng gọi
+> `mia_save_review_draft` theo hướng dẫn dưới đây. `rubric.md` giữ để tham khảo; đối chiếu điểm thì dùng `../grading-calibration/`.
 
 Quy trình đã chốt: **Claude chấm nháp qua MCP → giáo viên duyệt trong wp-admin → học viên thấy điểm.**
 Claude không bao giờ tự duyệt.

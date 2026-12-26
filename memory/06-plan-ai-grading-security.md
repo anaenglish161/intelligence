@@ -43,7 +43,7 @@ wp-admin → Mia → Chấm bài: hàng chờ gồm cả bài AI đã chấm (đ
 - Lưu ý khi bật: học viên cũ **chưa có mật khẩu buổi học** → không đăng nhập được cho tới khi admin "Cấp mật khẩu buổi học".
   Tắt tạm được ở Settings → "Bảo mật tài khoản học viên".
 - Vi phạm tính khoá: PrintScreen, phím chụp (Win/Cmd+Shift+S/3/4/5), Ctrl+P, Ctrl+S, F12/Ctrl+Shift+I/J/C, Ctrl+U. Mất tiêu điểm chỉ làm mờ + ghi log.
-- Model chấm mặc định `gpt-4.1` (đổi được trong Settings).
+- _(Đã thay bởi D-55: `gpt-5.6-luna`)_ Model chấm mặc định `gpt-4.1` (đổi được trong Settings).
 
 ## Thứ tự làm
 1. Backend chấm AI + settings. 2. Giao diện kết quả. 3. Bảo mật. 4. Admin (khoá, cấp mật khẩu, sửa điểm). 5. Dịch vi, smoke test local, `php -l`.

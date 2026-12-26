@@ -41,7 +41,7 @@ API toàn quyền trên derival.online, do plugin `mia-core` cung cấp (repo `a
   - đổi `siteurl`, `home`, `active_plugins`, `template`/`stylesheet`;
   - đổi người dùng hoặc mật khẩu.
 - **Không sửa code bằng API.** File trong `wp-content/themes/mia-theme` và `wp-content/plugins/mia-core`
-  bị lần deploy kế tiếp ghi đè. Sửa code thì sửa trong repo `wordpress` rồi push lên `main`.
+  bị lần deploy kế tiếp ghi đè. Sửa code thì sửa trong repo `wordpress`, **hỏi chủ dự án** rồi mới push lên `main` (D-58).
   API dành cho **dữ liệu**: database, `uploads/`, cấu hình.
 - **Không xóa user 1** (admin) hay người sở hữu key. Mất người này thì key ngừng hoạt động.
 - Sau khi xong: tóm tắt cho chủ dự án (bằng tiếng Việt) đã đổi gì, kèm id các bản sao lưu.

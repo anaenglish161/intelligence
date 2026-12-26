@@ -20,14 +20,14 @@
 ## Deploy
 - Chỉ dùng **GitHub Actions qua SSH + rsync**, không dùng tính năng Git của Hostinger.
 - Push vào **`main`** = tự deploy production. Vẫn giữ nút chạy tay (có dry run).
-- AI được phép **push thẳng vào `main`** ở cả 3 repo.
+- ~~AI được phép push thẳng vào `main`~~ → thay bởi D-58: hỏi trước mỗi lần deploy.
 - Secrets SSH và variable `DEPLOY_PATH` **đã được thêm** vào repo `wordpress`.
 
 ## Hiện trạng server (2026-12-03)
 - 2026-12-03: chủ dự án đã cài WordPress vào `public_html`, deploy chạy thành công.
 
 ## Chốt thêm (2026-12-03, nhóm 2)
-- Chấm Speaking/Writing: **AI chấm trước + giáo viên duyệt/chỉnh** trong wp-admin. Speaking cần chuyển giọng nói thành chữ trước khi AI chấm.
+- _(Đã thay: D-56)_ Chấm Speaking/Writing: **AI chấm trước + giáo viên duyệt/chỉnh** trong wp-admin. Speaking cần chuyển giọng nói thành chữ trước khi AI chấm.
 - File audio (đề Listening, bài ghi âm Speaking): **lưu trên Hostinger** (thư viện media / uploads). Cần theo dõi dung lượng.
 - Đăng nhập: **email + mật khẩu** (trang riêng, không dùng wp-login) và **Google**.
 - Ngôn ngữ giao diện: **song ngữ Việt / Anh ngay từ đầu**, có nút chuyển. Đề thi bằng tiếng Anh.
@@ -69,21 +69,21 @@ Nguồn và phạm vi
 
 Học viên và tổ chức
 - Tài khoản: **admin cấp** (lẻ + hàng loạt) **và tự đăng ký**; tự đăng ký **không cần email**, **chờ admin duyệt**. Quên mật khẩu (không email) → admin đặt lại.
-- Vai trò: admin, **giáo viên**, học viên; có **Lớp học**, giáo viên chỉ xem/chấm học viên lớp mình. Không phụ huynh, không thời hạn tài khoản.
+- _(Lớp học: đã bỏ, D-56)_ Vai trò: admin, **giáo viên**, học viên; có **Lớp học**, giáo viên chỉ xem/chấm học viên lớp mình. Không phụ huynh, không thời hạn tài khoản.
 - Hồ sơ học viên: họ tên, ngày sinh, giới tính (+ tên đăng nhập, lớp).
 - Quy mô: **dưới 200 học viên** trong 12 tháng → Hostinger đủ.
 
 Bài làm và báo cáo
 - Lưu **mọi lượt làm**. ~~Không làm tiếp bài dở~~ → thay bằng lưu nháp trên server (nhóm 6, 2026-12-04).
 - Không cần đo "thời gian học" riêng (chỉ thời gian của từng lượt làm).
-- Writing/Speaking: **Claude chấm qua MCP → giáo viên duyệt** → học viên mới thấy điểm.
+- _(Đã thay: nhóm 7, D-56, D-59)_ Writing/Speaking: **Claude chấm qua MCP → giáo viên duyệt** → học viên mới thấy điểm.
 - Báo cáo wp-admin: hồ sơ từng học viên, tổng quan lớp, điểm yếu theo dạng câu, cảnh báo bỏ học.
 - Xuất dữ liệu: Excel, CSV, JSON, đồng bộ Google Sheets tự động.
 
 MCP / Claude
 - Dùng từ Claude Code/desktop, claude.ai (custom connector, cần OAuth) và phiên Claude trên cloud.
 - Claude **thấy đầy đủ** hồ sơ học viên (họ tên, ngày sinh, giới tính).
-- Claude được **ghi**: điểm chấm nháp + nhận xét, báo cáo đánh giá, nhập đề mới (dạng Nháp), **quản lý tài khoản**. Mọi lần ghi phải có nhật ký.
+- _(Chấm nháp: ngừng dùng, D-59)_ Claude được **ghi**: điểm chấm nháp + nhận xét, báo cáo đánh giá, nhập đề mới (dạng Nháp), **quản lý tài khoản**. Mọi lần ghi phải có nhật ký.
 - Mia Data API: **luôn bật** (quyết định của chủ dự án).
 
 Nhập nội dung
@@ -94,7 +94,7 @@ Nhập nội dung
 
 Hạ tầng
 - Media lưu trên **Hostinger** (thiết kế sẵn để chuyển sang kho riêng sau).
-- Không staging: thử local hoặc **artifact xem trước → duyệt → push `main`**.
+- Không staging: thử local hoặc **artifact xem trước → duyệt → push `main`** (hỏi trước mỗi lần deploy, D-58).
 - Sao lưu database **hằng ngày sang Google Drive**, giữ 30 ngày.
 
 ## Chốt thêm (2026-12-04, nhóm 6: hoàn thiện 4 kỹ năng theo YouPass)
@@ -111,16 +111,16 @@ Phiếu yêu cầu "Hoàn thiện toàn bộ website Mia": tái hiện phân h�
   (lệnh "xuất bản" cho đợt nạp này theo ADR 0009).
 - **Bài dở:** **lưu nháp trên server** (lượt làm `in_progress`, câu trả lời + thời gian), làm tiếp được, kể cả đổi máy.
   Thay thế quyết định cũ "không làm tiếp bài dở".
-- **Chấm Writing/Speaking:** **giữ luồng MCP** (Claude chấm nháp → giáo viên duyệt → học viên thấy điểm).
+- _(Đã thay: nhóm 7, D-56, D-59)_ **Chấm Writing/Speaking:** **giữ luồng MCP** (Claude chấm nháp → giáo viên duyệt → học viên thấy điểm).
 - **Speaking:** chuyển giọng nói thành chữ bằng **OpenAI (Whisper / gpt-4o-transcribe)**; khoá API do chủ dự án nhập trong wp-admin.
-- **Deploy:** **push `main` liên tục** (deploy thẳng production).
+- ~~**Deploy:** push `main` liên tục~~ → thay bởi D-58.
 - **Reverse engineering:** đặc tả, Feature Coverage Matrix, screenshot ở `intelligence/reverse-engineering/youpass/`;
   công cụ REA (`morluto/rea`, MCP `rea`) cài trên máy chủ dự án. Scraper gộp vào `workflows/content-ingest/adapters/youpass/`.
 - **Kiểm thử:** Claude tạo học viên test `mia-qa` (lớp QA riêng, loại khỏi báo cáo) qua MCP.
 
 ## Chốt thêm (2026-12-06, nhóm 7: chấm AI tức thì + bảo mật học viên)
 Chấm Writing/Speaking (thay luồng "Claude MCP nháp → GV duyệt" của nhóm 6)
-- Mục tiêu: **giống 100% YouPass**. **AI chấm ngay khi nộp, học viên thấy điểm ngay**; giáo viên xem và sửa sau, điểm GV sửa thay điểm AI.
+- _(Phần giáo viên sửa điểm: đã bỏ, D-56)_ Mục tiêu: **giống 100% YouPass**. **AI chấm ngay khi nộp, học viên thấy điểm ngay**; giáo viên xem và sửa sau, điểm GV sửa thay điểm AI.
 - Nhà cung cấp: **OpenAI cho cả chép lời và chấm**. Phát âm Speaking: **cũng bằng OpenAI** (model nghe audio), **không dùng Azure** (chốt 2026-12-06).
 - **Không giới hạn** số lần chấm AI.
 - Ngôn ngữ nhận xét, bố cục màn hình kết quả: **theo đúng YouPass** — xác định bằng cách chủ dự án đăng nhập YouPass PRO trong browser pane, Claude nộp thử 1 bài Writing + 1 bài Speaking và ghi lại màn hình/API.

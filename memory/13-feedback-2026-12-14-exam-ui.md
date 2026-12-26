@@ -28,4 +28,4 @@ kéo thả còn dùng HTML5 draggable. mia-core 0.15.0.
 - Ngôn ngữ giao diện Thi thật: theo VI/EN học viên chọn (chủ dự án chọn, không ép tiếng Anh).
 - Listening chỉ tra từ khi xem lại (giữ).
 - Doanh: "thanh số câu Thi thật không đẹp bằng Luyện tập": kiểu phẳng giống máy thi, đã gọn thành một hàng ở D-44; chưa đổi thêm.
-- Model tra từ mặc định `gpt-4.1-mini`: OpenAI tắt dòng gpt-4.1 ngày 2027-01-14 → đổi cùng lúc với model chấm (Cài đặt → AI → "Model tra từ").
+- _(Đã xong ở 0.18.1, D-55: `gpt-5.6-luna`)_ Model tra từ mặc định `gpt-4.1-mini`: OpenAI tắt dòng gpt-4.1 ngày 2027-01-14 → đổi cùng lúc với model chấm (Cài đặt → AI → "Model tra từ").

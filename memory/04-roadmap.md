@@ -1,4 +1,4 @@
-# Lộ trình (cập nhật 2026-12-15)
+# Lộ trình (cập nhật 2026-12-26)
 
 - [x] Nền tảng 3 repo, deploy tự động
 - [x] Bộ nhận diện Mia, tokens, sitemap, luồng người dùng, mô hình dữ liệu (`design`)
@@ -23,7 +23,9 @@
 - [x] Đợt 15 — nâng cấp giao diện + lớp motion/feel, 5 vòng chấm mù (D-54, ADR 0014, token 3.6.0): 7,97/10, deploy 2026-12-16 (`memory/15-ui-polish-loop-lessons.md`); còn lại chủ yếu ở console
 - [ ] Nạp toàn bộ YouPass Dictation (160 bài) + Shadowing (47 câu hỏi) lên production qua `adapters/youpass-drills` rồi chủ dự án quyết định xuất bản
 - [ ] Design: kiểm tra bằng hình console giáo viên và trang danh sách đề trên site thật sau deploy; chạy `lint-consumers.mjs` trong CI
-- [ ] Kho đề thật: nạp YouPass (đã có giấy phép) qua `content-sync`
-- [ ] Speaking: chuyển giọng nói thành chữ để Claude chấm được (còn mở)
-- [ ] **Hạn 2027-01-14:** mia-core chấm AI mặc định `gpt-4.1`, model này bị OpenAI tắt ngày 2027-01-14 → đổi sang model gpt-6.x (W2 đã đổi, xem `08-w2-miaenglish-site.md`)
+- [x] Kho đề thật: 4.915 đề đã xuất bản (đếm 2026-12-26); nạp thêm qua `content-sync`
+- [x] Speaking: chuyển giọng nói thành chữ bằng OpenAI, AI chấm ngay (nhóm 7, D-55)
+- [x] Thay `gpt-4.1` trước hạn 2027-01-14: xong ở mia-core 0.18.1 (`gpt-5.6-luna`, D-55)
 - [ ] Sổ từ vựng, tra từ, đề full mock test, thống kê nâng cao (Dictation/Shadowing: xong ở đợt 11)
+- [ ] Lỗi site tìm thấy 2026-12-26 (múi giờ UTC làm lệch hạn nộp, lọc ngày, đếm từ Speaking, script BRD-01): phiếu `memory/19-phieu-loi-site-2026-12-26.md`, giao phiên nâng sản phẩm
+- [ ] `work-loop`: xét lại sau 3 đợt bug report (ADR 0016)
