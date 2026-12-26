@@ -1,0 +1,66 @@
+# 18 — Vòng lặp nâng sản phẩm: sổ theo dõi (mở 2026-12-26)
+
+Trạng thái: **xong mục B, chờ chủ dự án trả lời 4 câu** (cuối file). Chưa sửa code.
+Nguồn: mia-core 0.19.0 chạy thử trên WordPress local (8 đề, 27 bài làm thật đã bỏ tên) và số liệu production chỉ đọc.
+
+## Bài toán (giả thuyết)
+Học viên làm bài được giao, rồi cần **hiểu mình sai gì để lần sau hơn**; giáo viên cần xem và tin bài sửa đó nhanh.
+Phần nộp bài đang chạy (109/149 bài giao đã nộp). Chỗ vướng là **sau khi nộp**.
+
+## 1. Đã chốt (chưa có lời duyệt mới trong vòng lặp này)
+- Còn hiệu lực: bảng D-xx / D-W1-xx, ADR 0011–0014. Đáng chú ý: D-W1-03 (kết quả thấy ngay rồi ẩn), D-W1-13 (vé xem tới hết khung giờ).
+
+## 2. Bộ luật
+- Số lỗi ghi trên nút lọc = số chỗ tô trong bài = số thẻ sửa.
+- Bài viết và phần sửa nhìn thấy cùng lúc trên laptop và máy tính bảng ngang.
+- Màu, khoảng cách chỉ lấy từ token `--mia-*`. Không để lộ dấu vết YouPass.
+
+## 3. Giả định
+| Điều đang tin | Kiểm chưa | Sai thì hỏng gì |
+|---|---|---|
+| Sản phẩm cần nâng là derival.online, không phải miaenglish.online | Chưa, đầu vào để trống | Cả hướng đi |
+| Trang bài sửa là chỗ đáng làm nhất | Suy luận: 9/14 báo lỗi đang mở nằm ở đó | Thứ tự ưu tiên |
+| Học viên muốn xem lại bài sửa sau buổi học | Suy luận (góp ý #1 ngày 19/12 xin nút "Xem kết quả") | Việc số 1 |
+| Vẻ ngoài là điểm yếu chính | **Bác bỏ**: báo lỗi nói về bài sửa và thao tác, không về vẻ ngoài | — |
+
+## 4. Quyết định
+| Chọn | Bỏ | Vì sao | Xét lại khi |
+|---|---|---|---|
+| Đo trên bản local | Thử trên production | Không đụng dữ liệu học viên | Cần thử micro / AI thật |
+| Chấm mốc tạm bởi 1 người | 4 người chấm ngay | Chưa chắc đúng sản phẩm | Chủ dự án xác nhận → chấm lại đủ 4 vai |
+
+## 5. Tồn đọng
+| Mức | Việc | Bằng chứng |
+|---|---|---|
+| Nặng | Học viên không xem lại được bài đã nộp sau khi vé hết hạn (theo D-W1-03) | 108/109 bài giao đã nộp hiện không xem được; không bài nào đang được giáo viên mở quyền |
+| Nặng | Ô giải thích lỗi Speaking nền trong suốt, chữ đè chữ (#29) | `--mx-surface` rỗng vì ô gắn vào `body`, ngoài khung bài thi |
+| Vừa | Lỗi được đếm nhưng không tô trong bài (#19, #22, #25) | Writing 21/389 lỗi, dính 14/27 bài; Speaking 25/87, 5/9 bài. Do hai lỗi trùng đoạn thì `placeMarks` bỏ cái sau |
+| Vừa | Phần sửa Writing nằm dưới bài viết (#17, #23) | Một cột ở 1440, 1180, 820, 390; chỉ hai cột ở 1920 (`@container 680px`) |
+| Vừa | Speaking xếp dọc, chưa song song (#17, #18, #28) | Ảnh báo lỗi + bản local |
+| Vừa | Link kết quả hết hạn ra 404 trang trắng, không giải thích | Bản local |
+| Vừa | Chấm bài chỉ có Writing/Speaking, thiếu Listening/Reading (#24) | Bản local |
+| Vừa | Kho đề console: chưa có hình, chưa có danh sách ai đã làm (#20, #21) | Báo lỗi, chưa tái hiện |
+| Vừa | Speaking Part 1 chưa gom theo chủ đề (#27) | Báo lỗi, chưa tái hiện |
+| Ý tưởng | Từ vựng: viết câu IELTS theo cụm 10 từ thay flashcard (#26); nâng cấp có gợi ý phát triển ý (#30) | Báo lỗi |
+| Nhẹ | Ảnh đề Writing Task 1 còn chữ chìm YouPass | Ảnh đề 4446 |
+| Hỏi lại | "tự động nộp bài" (#8) | Đang needinfo |
+
+## Điểm mốc TẠM (một người chấm, đã biết lỗi: kém độc lập)
+| Khu vực | Điểm | Lý do chính |
+|---|---|---|
+| Đăng nhập | 8,0 | Rõ, gọn |
+| Bài của tôi | 7,5 | Rõ việc cần làm; bài đã xong không có đường xem lại |
+| Làm bài | 7,5 | Mới xem màn hình đầu, chưa làm trọn đề |
+| Bài sửa Writing | 6,0 | Mất tô lỗi, không song song |
+| Bài sửa Speaking | 5,0 | Ô giải thích không đọc được |
+| Chấm bài (giáo viên) | 6,5 | Thiếu hai kỹ năng |
+| **Cả hành trình** | **6,0** | Đứt ở đoạn học từ lỗi sai |
+
+## Chưa kiểm
+Kéo thanh giữa (#23); làm trọn một đề tới lúc nộp; ghi âm và chấm AI thật; bàn phím và trình đọc màn hình; xoay máy giữa chừng; link phụ huynh; miaenglish.online sau đăng nhập.
+
+## Chờ chủ dự án quyết
+1. Sản phẩm và trọng tâm. Đề xuất: derival.online, vòng 1 chỉ làm trang bài sửa và xem lại kết quả.
+2. Có đổi D-W1-03 không. Đề xuất: học viên xem lại bài của mình trong khung giờ học, giáo viên tắt được từng bài.
+3. "Giống YouPass" đến đâu. Đề xuất: theo cách sắp xếp của YouPass, giữ giao diện Mia.
+4. Khi nào đưa lên site. Đề xuất: làm trên nhánh, gửi artifact, chủ dự án duyệt rồi mới lên `main`.
