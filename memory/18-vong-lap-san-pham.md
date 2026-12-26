@@ -145,3 +145,12 @@ Artifact `BzfVq3fCDsuGEu5j8CjGrp`. Lời nhắn hai chiều (`teacher_note`, th�
 - Xuất tệp: Excel và CSV đổi sang tiêu đề tiếng Việt (`Export::for_people`); JSON và đồng bộ Google Sheets giữ tên cột cũ.
 - Bài kiểm mới `base/r15.js` (18 mục), đã thử làm hỏng một chỗ và nó bắt được.
 
+- Điểm 1.3 (thấp nhất của 4 người): Bài của tôi 8,3; Làm bài 7,9; Writing 8,2; Speaking 7,8; Từ vựng 7,8; Tổng quan 7,8; Chấm bài 7,9; Giao bài 7,3; Báo cáo 8,2; Quản trị 7,7; hành trình 8,1. Không lỗi nặng.
+
+## Vòng 1.4 (2026-12-27)
+- **Nói quá ở 1.3:** đã ghi "mỗi từ một phiên âm" nhưng mới đúng cho từ đơn; cụm từ ("quite an introverted person") vẫn lệch. Kiểm một ví dụ dễ không đủ để nói "mọi từ". Đã sửa, có phép thử trên đúng bài đó.
+- **Hai sửa chữa của 1.3 tự gây lỗi:** thông báo trên điện thoại bị đẩy ra ngoài mép trái (đổi `left` mà quên `transform`); chỉ hiện một thông báo một lúc làm mất danh sách dòng thêm học viên bị lỗi. Danh sách lỗi phải nằm trong hộp thoại, không nằm trong thông báo tự tắt.
+- Thao tác nguy hiểm luôn nêu tên người và tên đề. Nhật ký phải đọc tên **trước** khi xoá.
+- Thanh chọn nhiều nổi cố định, không chèn vào bảng: chèn vào làm cú bấm thứ hai trượt.
+- Mục tiêu trong ngày lưu ở `mia-goal` (localStorage), chỉ tính một lần mỗi ngày.
+- Bài kiểm mới: `base/r16.js` (18), `base/r17.js` (14). Các bộ dùng chung một học viên phải chạy trên máy thử riêng.
