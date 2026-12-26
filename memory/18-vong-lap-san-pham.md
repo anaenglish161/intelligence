@@ -1,6 +1,6 @@
 # 18 — Vòng lặp nâng sản phẩm: sổ theo dõi (mở 2026-12-26)
 
-Trạng thái: **xong mục B, chờ chủ dự án trả lời 4 câu** (cuối file). Chưa sửa code.
+Trạng thái: vòng 1 đã có artifact và điểm (cả hành trình 6,5); vòng 2 đang chấm. **Từ vòng 3: nâng cấp trên code hiện tại, giữ console** (chủ dự án, 2026-12-26).
 Nguồn: mia-core 0.19.0 chạy thử trên WordPress local (8 đề, 27 bài làm thật đã bỏ tên) và số liệu production chỉ đọc.
 
 ## Bài toán (giả thuyết)
@@ -10,7 +10,11 @@ Phần nộp bài đang chạy (109/149 bài giao đã nộp). Chỗ vướng l�
 ## 1. Đã chốt (chưa có lời duyệt mới trong vòng lặp này)
 - Còn hiệu lực: bảng D-xx / D-W1-xx, ADR 0011–0014. Đáng chú ý: D-W1-03 (kết quả thấy ngay rồi ẩn), D-W1-13 (vé xem tới hết khung giờ).
 
+- 2026-12-26, chủ dự án: phạm vi gồm trang bài sửa, cả hành trình học viên và phía giáo viên; học viên **xem lại bài trong giờ học**, giáo viên tắt được từng bài (thay D-W1-03); giữ nguyên phong cách đất sét, bố cục tự do; gu: thoáng, tập trung + vui, nhiều động lực; hiện đáp án ngay, có chế độ Tự sửa; từ vựng so mẫu trước, AI khi cần; động lực = tiến bộ theo lỗi + chúc mừng, **không** chuỗi ngày, **không** xếp hạng; artifact dùng bài thật đã bỏ tên; code trên nhánh, chưa deploy; tối đa 5 vòng.
+- 2026-12-26, chủ dự án (nguyên văn): "Tôi muốn giữ dashboard quản trị và nâng cấp của phiên bản hiện tại, thay vì làm mới hoàn toàn".
+
 ## 2. Bộ luật
+- Không thay console `/teacher/`: chỉ thêm vào trang sẵn có, không bỏ chức năng nào.
 - Số lỗi ghi trên nút lọc = số chỗ tô trong bài = số thẻ sửa.
 - Bài viết và phần sửa nhìn thấy cùng lúc trên laptop và máy tính bảng ngang.
 - Màu, khoảng cách chỉ lấy từ token `--mia-*`. Không để lộ dấu vết YouPass.
@@ -64,3 +68,8 @@ Kéo thanh giữa (#23); làm trọn một đề tới lúc nộp; ghi âm và c
 2. Có đổi D-W1-03 không. Đề xuất: học viên xem lại bài của mình trong khung giờ học, giáo viên tắt được từng bài.
 3. "Giống YouPass" đến đâu. Đề xuất: theo cách sắp xếp của YouPass, giữ giao diện Mia.
 4. Khi nào đưa lên site. Đề xuất: làm trên nhánh, gửi artifact, chủ dự án duyệt rồi mới lên `main`.
+
+## Phát hiện trên site thật (2026-12-26)
+- **54 đề (410 câu) không có ô trả lời**: mã chỗ trống khác mã câu hỏi (`q6–q10` / `q26–q30`). Quét đủ 1.436 đề Reading/Listening. 6 lượt làm đề 3984 (#55, 58, 59, 92, 94, 99) mất 5 câu. Đã sửa ở nhánh `wordpress` (objective.js), chưa deploy; điểm 6 lượt chưa chấm lại.
+- Phát âm: 50 lỗi AI báo, đối chiếu từ điển CMU còn 7. Cần lọc ở `class-ai-grader.php`.
+- Bài học: quét Data API song song 5 luồng bị tường lửa Hostinger chặn (403) 2 lượt → chạy tuần tự, nghỉ 3 giây.
