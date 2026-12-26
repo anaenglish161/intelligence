@@ -154,3 +154,12 @@ Artifact `BzfVq3fCDsuGEu5j8CjGrp`. Lời nhắn hai chiều (`teacher_note`, th�
 - Thanh chọn nhiều nổi cố định, không chèn vào bảng: chèn vào làm cú bấm thứ hai trượt.
 - Mục tiêu trong ngày lưu ở `mia-goal` (localStorage), chỉ tính một lần mỗi ngày.
 - Bài kiểm mới: `base/r16.js` (18), `base/r17.js` (14). Các bộ dùng chung một học viên phải chạy trên máy thử riêng.
+- Điểm 1.4 (thấp nhất của 4 người): Bài của tôi 7,9; Làm bài 7,8; Writing 8,2; Speaking 8,0; Từ vựng 8,4; Tổng quan 7,9; Chấm bài 7,7; Giao bài 7,9; Báo cáo 8,1; Quản trị 7,9; hành trình 8,1. Không lỗi nặng.
+
+## Vòng 1.5 (2026-12-27)
+- **Phép tính sai của 1.4:** mục tiêu ngày cố định nhưng chỉ nhích khi nộp đúng bài được chọn; nộp bài khác thì đứng yên. Giờ bài nào được giao cũng tính. Phép thử cũ không bắt được vì chỉ nhìn trạng thái đầu, chưa nộp bài thật.
+- Vào đề có hộp "Bạn sẵn sàng chưa?"; mọi bài kiểm mở đề phải bấm `.mia-x-modal .mia-x-btn--cta`.
+- `table_selection` là bảng chọn A–G, không phải "Hoàn thành bảng"; đổi nhãn thành "Chọn đáp án trong bảng".
+- Thẻ "Dạng câu còn yếu" trống trên máy thử là do bài nạp mẫu thiếu `attempt_answers`; production có 151/153 bài đủ (đã truy vấn).
+- Giữ xưng "em" trong nhận xét của AI theo `06-plan-ai-grading-security.md`, dù người chấm nêu lệch với "bạn" trên giao diện.
+- Bài kiểm mới: `base/r18.js` (14), `base/r19.js` (10).
