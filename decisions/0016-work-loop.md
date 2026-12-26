@@ -41,6 +41,12 @@ Một agent mới đi thử ba việc theo bản nháp:
 - **Nhìn lại:** chưa đếm được lỗi lặp giữa hai đợt vì bảng bug thiếu cột Gốc và Lọt ở bước; đã thêm vào quy trình.
 Agent nêu 2 điểm nặng (trả `needinfo` quá sớm; phạm vi "chạm dữ liệu" quá rộng), đã sửa. Bản sửa cuối chưa có agent mới xem lại.
 
+## Tự nhắc (chủ dự án yêu cầu 2026-12-26: "không muốn nhắc, phải tự biết")
+- `CLAUDE.md` nạp sẵn ở mọi phiên có repo này, nhưng dễ mờ dần trong phiên dài. Vì vậy thêm hook `UserPromptSubmit`: mỗi yêu cầu kèm vài dòng nhắc.
+- Phiên cloud gắn nhiều repo **không chạy hook đặt trong repo**. Nên setup script của môi trường "MIA WEBSITE" gọi `.claude/hooks/install.sh` để cài vào
+  cấu hình người dùng. Đừng thêm `.claude/settings.json` có hook vào repo: không chạy ở phiên nhiều repo, và bị nhắc hai lần ở phiên một repo.
+- Sửa nội dung nhắc ở `.claude/hooks/work-loop-reminder.sh`. Môi trường khác hoặc máy cá nhân: chạy `install.sh` một lần (cần `sh`, `jq`).
+
 ## Hệ quả
 - Mỗi việc sửa code đọc thêm một file ngắn. `workflows/bug-fix` nối vào luồng này.
 - Văn bản không cưỡng chế được. Thử đối chứng bản nháp trước (mỗi bên một lần): agent không có skill cũng xử lý đúng gần hết 6 tình huống.

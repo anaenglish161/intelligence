@@ -22,7 +22,7 @@ Repo này là nguồn sự thật cho AI khi làm việc với các repo của `
 - Phân biệt điều **đã kiểm** với điều **suy luận**; báo "xong" thì nói đã kiểm gì và chưa kiểm được gì.
 - Memory mô tả hiện trạng lệch code thì tin code, sửa memory. Code trái quyết định (D-xx, ADR) thì là bug hoặc câu hỏi, không sửa quyết định cho khớp code.
 - Quyết định mới thay cái cũ: grep và sửa cả chỗ cũ trong repo này.
-- Vá lỗi, phát triển, nâng cấp đều theo skill `work-loop`: hiểu → nghi → chọn → làm → kiểm → soát → học. Việc nhỏ thì mỗi bước một câu.
+- Vá lỗi, phát triển, nâng cấp đều theo skill `work-loop`: hiểu → nghi → chọn → làm → kiểm → soát → học. Việc nhỏ thì mỗi bước một câu. **Tự áp dụng, không đợi chủ dự án nhắc** (D-61).
 
 ## Bản đồ repo
 | Repo | Nội dung |

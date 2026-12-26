@@ -69,7 +69,7 @@ Nguyên tắc: quyết định ở đây **không được thay đổi** khi tri
 | D-58 | Phép deploy | (2026-12-26, thay D-DEP và quy ước 2026-12-03 "AI được push thẳng `main`") **Luôn hỏi chủ dự án trước mỗi lần deploy.** Được bảo "sửa"/"làm" thì code và thử trên nhánh, rồi xin phép đẩy `main` của `wordpress`/`site`. Không cần sao lưu toàn bộ database trước mỗi lần deploy. | Chốt |
 | D-59 | Workflow Claude chấm nháp | (2026-12-26, hệ quả D-56) `workflows/grading` **ngừng dùng**; giữ rubric để tham khảo. | Chốt |
 | D-60 | Màu focus | (2026-12-26, thay REQUIREMENT_01 §16) Viền focus **giữ navy**; xanh da trời không đạt tương phản 3:1. | Chốt |
-| D-61 | Quy trình làm việc của Claude | (2026-12-26) Áp dụng skill **`work-loop`** cho vá lỗi, phát triển, nâng cấp (ADR 0016). | Chốt |
+| D-61 | Quy trình làm việc của Claude | (2026-12-26) Áp dụng skill **`work-loop`** cho vá lỗi, phát triển, nâng cấp (ADR 0016). **Tự áp dụng, chủ dự án không phải nhắc**: môi trường cloud "MIA WEBSITE" cài lời nhắc vào mỗi yêu cầu (`.claude/hooks/`). | Chốt |
 
 ## B. Quyết định mới chốt qua phỏng vấn (2026-12-08)
 
