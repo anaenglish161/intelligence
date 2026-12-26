@@ -18,3 +18,4 @@ Mỗi quyết định một file `NNNN-tieu-de.md`, gồm: Bối cảnh, Quyết
 | 0013 | Dictation + Shadowing là drill trong mô hình chung, nạp YouPass qua raw sink + vé ngắn hạn | Accepted |
 | 0014 | Lớp motion/feel và vòng lặp nâng cấp giao diện | Accepted |
 | 0015 | Chấm AI Writing/Speaking theo cách mới + đối chiếu định kỳ với YouPass | Accepted |
+| 0016 | Vòng tư duy cho việc lớn: skill `deep-loop` | Proposed |
