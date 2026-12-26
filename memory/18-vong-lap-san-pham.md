@@ -77,7 +77,9 @@ Kéo thanh giữa (#23); làm trọn một đề tới lúc nộp; ghi âm và c
 ## Vòng 3 và 4 (2026-12-26)
 Artifact (riêng tư): vòng 3 `PshKYwFCm4BknBdXvJDPTY`, vòng 4 `SWAgm1CgFEnJPtFnebcYYs`. Từ vòng 3 artifact chạy **code thật** của site (dashboard giữ nguyên, D-63).
 
-**Điểm vòng 3** (thấp nhất trong 4 người chấm mới): Bài của tôi 6,5 · Làm bài 7,0 · Writing 7,0 · Speaking 7,5 · Từ vựng 6,8 · Tổng quan 5,5 · Chấm bài 6,0 · Giao bài 7,0 · Báo cáo 6,5 · Quản trị 6,5 · Hành trình 6,5. Vòng 4: đang chấm.
+**Điểm vòng 3** (thấp nhất trong 4 người chấm mới): Bài của tôi 6,5 · Làm bài 7,0 · Writing 7,0 · Speaking 7,5 · Từ vựng 6,8 · Tổng quan 5,5 · Chấm bài 6,0 · Giao bài 7,0 · Báo cáo 6,5 · Quản trị 6,5 · Hành trình 6,5. 
+
+**Điểm vòng 4** (cùng cách, chấm TRƯỚC đợt sửa thêm): Bài của tôi 8,0 · Làm bài 7,2 · Writing 7,4 · Speaking 7,7 · Từ vựng 6,8 · Tổng quan 7,4 · Chấm bài 7,4 · Giao bài 7,4 · Báo cáo 7,6 · Quản trị 6,9 · Hành trình 7,5. Máy chấm lúc đầu thiếu tệp `.mo` (không nằm trong git, deploy tự biên dịch) nên một phiếu ghi lỗi chữ tiếng Anh: lỗi của máy thử, không phải của sản phẩm.
 
 **Vòng 4: chỉ giao diện** (chủ dự án chọn): đất sét có chọn lọc, chuyển động ít mà có ý, Nunito tiết chế, thanh bên navy tinh chỉnh, cảnh báo gom theo học viên, thanh bôi chữ nhỏ và sáng (D-65). Câu "làm kèm" không được trả lời → viết câu từ vựng, gợi ý phát triển ý, gom Speaking theo chủ đề để vòng 5.
 
@@ -96,3 +98,10 @@ Artifact (riêng tư): vòng 3 `PshKYwFCm4BknBdXvJDPTY`, vòng 4 `SWAgm1CgFEnJPt
 **Kiểm vòng 4:** 19/19 hành vi (chạy trên bản cũ thì hỏng, tức là phép kiểm bắt được lỗi); so 25 màn mỗi vai với bản cũ, không mất chức năng; ai-smoke 48/48, review-smoke 16/16; security và admin smoke hỏng đúng các mục đã hỏng từ trước do môi trường; lint token sạch; không tràn ngang ở 1440/820/390 trên các màn đã chụp. **Chưa kiểm:** điện thoại thật, Safari, trình đọc màn hình, ghi âm thật, đổi múi giờ trên dữ liệu production.
 
 **Tồn đọng thêm:** nhật ký hoạt động còn mã kỹ thuật; ảnh biểu đồ của một số đề còn chữ chìm của nguồn; phiếu tạo học viên báo thành công khi tên quá dài; Cài đặt còn câu "giáo viên có thể sửa điểm"; tiêu đề CSV tiếng Anh.
+
+### Vòng 4, đợt sửa thêm sau khi chấm
+- Sửa trên nhánh: nút Bài đọc/Câu hỏi khuất sau thanh đầu; sang phần mới giữ vị trí cuộn cũ; bài sửa vỡ cột ở 200% và khi xoay ngang; cỡ chữ L cắt chữ; tìm kiếm phải gõ đúng dấu; Ctrl K lộ tên nguồn đề (BRD-01); thứ tự tên; cảnh báo AL-06 không vơi; bộ lọc Chờ chấm gồm cả bài đã chấm; tab Trực tiếp giữ bài đã nộp; nhật ký bằng mã.
+- **Từng tin mà sai:** hai phép kiểm "không bị cắt" và "nút có chữ" đạt giả vì đo khung ngoài và `isVisible` (chữ bị cắt còn 1px vẫn tính là thấy). Nay đo mép chữ và bề rộng thật; luôn mở ảnh ra xem sau khi số đo báo đạt.
+- Kiểm: 38/38 hành vi, ai-smoke 48/48, review-smoke 16/16, 25 màn mỗi vai không mất chức năng, lint token sạch.
+- **Chờ chủ dự án quyết:** (1) band cho bài Reading/Listening ngắn dưới 26 câu: học viên thấy "—", giáo viên lại thấy band và số này vào trung bình lớp; (2) quyền "Xuất dữ liệu" đang tắt với giáo viên nhưng nút Tải CSV ở Báo cáo vẫn chạy.
+- Một đề Writing ghi tối thiểu 151 từ (252 chỗ khác ghi 150): sửa dữ liệu lúc deploy, cần xin phép.
