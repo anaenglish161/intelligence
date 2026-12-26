@@ -119,3 +119,14 @@ Bài của tôi 8,3; Làm bài 7,6; Writing 8,3; Speaking 7,8; Từ vựng 7,9; 
 - Kiểm: r4act 19, r4b 19, voc 14, r5 10, r5f 13 đều đạt; ai-smoke, review-smoke đạt; so 25 màn dashboard với bản cũ cho cả admin và giáo viên.
 - **Tin mà sai:** cảnh báo "làm qua loa" bắt oan vì đề lẻ mang giờ của cả đề (3600 giây cho 711 đề Listening một section, 7200 giây cho 194 đề Reading một passage trên production).
 - Còn lại: giờ làm của đề lẻ trên production; tên dạng câu lấy theo nguồn YouPass có thể sai (điền tóm tắt ghi là điền ghi chú); chữ kỹ thuật trong Cài đặt; chưa thử điện thoại thật, Safari, AI thật cho từ vựng.
+
+# Loạt 1.x (2026-12-26 trở đi)
+**Mốc 1.0** (bản cuối vòng 5, 4 người chấm mới): Bài của tôi 8,3; Làm bài 8,0; Writing 8,5; Speaking 8,2; Từ vựng 7,5; Tổng quan 8,0; Chấm bài 7,6; Giao bài 7,9; Báo cáo 7,9; Quản trị 7,8; hành trình 8,0. Không lỗi nặng.
+
+## Vòng 1.1
+- Chủ dự án chọn: đất sét mức C, thanh đáy, học viên đổi mạnh / dashboard vừa, "biết hôm nay làm gì", gu Apple + Duolingo, lên site khi xong cả loạt (D-65, D-66, D-67).
+- Cách hỏi có ích: dựng ba mức chất liệu trên trang thật rồi gửi ảnh cạnh nhau. Vòng 4 hỏi bằng chữ và bị hiểu lệch.
+- Lỗi gốc đáng nhớ: PHP trả `{}` thành `[]`; JS gắn khoá tên lên mảng thì `JSON.stringify` làm rơi, nên tô sáng mất khi tải lại. Gặp `x || {}` với dữ liệu từ PHP thì kiểm `Array.isArray`.
+- Công cụ: `base/all.sh` (chuỗi, lint, commit, gộp, mọi bài kiểm song song), `snap/make.sh` (chụp, đóng gói, kiểm artifact), bài kiểm `base/r11.js`.
+- Kế hoạch: 1.2 phía giáo viên (lời nhắn, câu hỏi của học viên, trình chiếu, Theo dõi, Vào học trên điện thoại, cỡ chữ); 1.3 Listening và bài sửa; 1.4 quản trị, xuất Excel (giờ lệch 7 tiếng, mã HTML trong tên đề, cột band trống); 1.5 gọt.
+
