@@ -27,3 +27,7 @@
 - [ ] Speaking: chuyển giọng nói thành chữ để Claude chấm được (còn mở)
 - [ ] **Hạn 2027-01-14:** mia-core chấm AI mặc định `gpt-4.1`, model này bị OpenAI tắt ngày 2027-01-14 → đổi sang model gpt-6.x (W2 đã đổi, xem `08-w2-miaenglish-site.md`)
 - [ ] Sổ từ vựng, tra từ, đề full mock test, thống kê nâng cao (Dictation/Shadowing: xong ở đợt 11)
+- [ ] Lỗi tìm thấy khi thử `work-loop` (2026-12-26, mia-core `dbb8d07`, **chưa sửa, chờ phép**):
+  - Speaking còn đếm từ bằng `str_word_count` (`class-ai-grader.php:994,1020,1133,1245`), bỏ sót số viết bằng chữ số → câu 11 từ đếm thành 9, bị coi là quá ngắn. Cùng gốc bug #15.
+  - `class-reports.php:156-161` so ngày lọc với giờ UTC → bài 00:00–06:59 giờ VN sang hôm trước trong export và MCP.
+- [ ] Script quét chữ "YouPass" trên trang và API giao diện (nghiệm thu BRD-01, 4 bug cùng gốc đợt 2026-12-19)

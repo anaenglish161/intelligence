@@ -18,7 +18,8 @@ Khi chủ dự án yêu cầu trong một phiên Claude ("xử lý bug report", 
    Xem ảnh: `python workflows/bug-fix/bugs.py files <id>` (lưu vào `bugfiles/<id>/` — không commit thư mục này).
 2. **Hỏi chủ dự án mọi điểm chưa rõ trước khi sửa** (quy tắc dự án: không giả định, không bịa; chỉ làm khi rõ phạm vi).
    Bug mô tả mơ hồ → đề xuất `needinfo`; yêu cầu đụng tới chính sách (quyền học viên, chấm điểm...) → hỏi.
-3. Sửa code ở repo liên quan, kiểm tra local (`_local`, launch `w1local`), `php -l`.
+3. Theo bước 1–6 luồng **Vá lỗi** của `.claude/skills/work-loop/SKILL.md`: gom các report cùng gốc, sửa ở gốc, grep mọi chỗ cùng gốc.
+   Sửa code ở repo liên quan, kiểm tra local (`_local`, launch `w1local`), `php -l`.
 4. Deploy (push `main` của `wordpress` = production) và kiểm tra `/wp-json/mia-core/v1/status` có đúng version/sha.
 5. **Đánh dấu** — chỉ sau khi bước 4 xong:
    ```
@@ -27,7 +28,7 @@ Khi chủ dự án yêu cầu trong một phiên Claude ("xử lý bug report", 
    python workflows/bug-fix/bugs.py mark wontfix 12 --note "Lý do…"
    ```
    `--version` bắt buộc với `done` (phiên bản mia-core + 7 ký tự commit).
-6. Báo lại chủ dự án: bảng bug → trạng thái → cách sửa.
+6. Báo lại chủ dự án: bảng bug → trạng thái → cách sửa → **gốc** → **lọt ở bước nào** (work-loop bước 7, mục 3).
 
 ## API (mia-core, quyền `manage_options`; khóa Data API xác thực được)
 - `GET  /wp-json/mia-core/v1/admin/bugs?status=open&page=1` → `rows[]` (có `status`, `resolved_in`, `resolution`), `count{}`

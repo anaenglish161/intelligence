@@ -22,7 +22,7 @@ Repo này là nguồn sự thật cho AI khi làm việc với các repo của `
 - Phân biệt điều **đã kiểm** với điều **suy luận**; báo "xong" thì nói đã kiểm gì và chưa kiểm được gì.
 - Memory mô tả hiện trạng lệch code thì tin code, sửa memory. Code trái quyết định (D-xx, ADR) thì là bug hoặc câu hỏi, không sửa quyết định cho khớp code.
 - Quyết định mới thay cái cũ: grep và sửa cả chỗ cũ trong repo này.
-- Việc lớn hoặc chưa rõ hướng: dùng skill `deep-loop`. Việc nhỏ đã được phép thì làm thẳng, không mở vòng lặp.
+- Vá lỗi, phát triển, nâng cấp đều theo skill `work-loop`: hiểu → nghi → chọn → làm → kiểm → soát → học. Việc nhỏ thì mỗi bước một câu.
 
 ## Bản đồ repo
 | Repo | Nội dung |
@@ -45,7 +45,7 @@ Repo này là nguồn sự thật cho AI khi làm việc với các repo của `
 | `bug-fix/` | Xử lý bug report của tab "Báo lỗi": lấy danh sách, hỏi rõ, sửa, deploy rồi **đánh dấu done kèm phiên bản** (`bugs.py`) |
 
 ## Skills
-- `.claude/skills/deep-loop/`: vòng nghiên cứu → phản biện → làm → kiểm → chấm cho việc lớn, khó hoàn tác (ADR 0016).
+- `.claude/skills/work-loop/`: luồng tư duy và các bước cho **vá lỗi, phát triển, nâng cấp**, kèm bảng kiểm sống và cách học qua từng đợt (ADR 0016).
 - `.claude/skills/content-sync/`: **một yêu cầu → đề lên site** (YouPass, tài liệu, Sheets). Đọc khi được bảo nạp/đồng bộ/xuất bản đề.
 - `skills/wordpress-data/`: đọc/sửa dữ liệu trên derival.online (SQL, file, media, options) qua Mia Data API.
   Khi được giao việc với dữ liệu trên site đang chạy, đọc `SKILL.md` trước.
