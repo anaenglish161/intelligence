@@ -136,4 +136,12 @@ Bài của tôi 8,3; Làm bài 7,6; Writing 8,3; Speaking 7,8; Từ vựng 7,9; 
 Artifact `BzfVq3fCDsuGEu5j8CjGrp`. Lời nhắn hai chiều (`teacher_note`, thông báo + thẻ đầu trang), trình chiếu tự vừa màn, cỡ chữ toàn site (`mia-text`, chữ gốc theo rem), một hàng tab bài sửa trên điện thoại, giải thích Listening có chữ và câu trong bài nghe, xuất Excel theo giờ Việt Nam + band của Mia AI, nút chọn nhiều theo trạng thái, Back đóng ngăn kéo, ngày sinh sai bị từ chối.
 - Công cụ: `base/all2.sh` chạy 9 bộ kiểm trên 4 máy riêng (8115–8117, 8095) từ bản đang sửa, không đụng máy người chấm.
 - Đề chấm từ 1.2 (`DE7.md`) thêm vào mục "đã biết": giờ đề lẻ, band ước lượng, số từ tối thiểu, vì chủ dự án đã chốt giữ (D-67). Khi so điểm nhớ điều này.
+- Điểm 1.2 (thấp nhất của 4 người): Bài của tôi 8,4; Làm bài 7,7; Writing 8,2; Speaking 8,0; Từ vựng 7,9; Tổng quan 7,9; Chấm bài 8,0; Giao bài 7,9; Báo cáo 8,2; Quản trị 7,7; hành trình 8,0.
+
+## Vòng 1.3 (2026-12-27)
+- **Phép thử lừa người:** `locator.click()` / `tap()` của Playwright tự cuộn trang trước khi bấm nút dính (sticky), nên trông như trang trôi 390px mỗi lần đổi tab. Người chấm báo là lỗi; chạm theo toạ độ thì vị trí giữ nguyên. Đo chuyện cuộn phải dùng `touchscreen.tap(x, y)`. Ghi vào đề chấm `DE8.md`.
+- **Lỗi do mình gây ra:** lớp `has-tabbar` gắn bằng PHP lên mọi trang làm trang bài sửa thừa 92px trắng ở đáy. Khoảng chừa cho một thành phần phải gắn với chính thành phần đó (`body:has(> .tabbar)`).
+- Phiên âm từ mới trong bản nâng cấp lấy từ `data/cmudict.txt`, cùng nguồn với phần bắt lỗi phát âm.
+- Xuất tệp: Excel và CSV đổi sang tiêu đề tiếng Việt (`Export::for_people`); JSON và đồng bộ Google Sheets giữ tên cột cũ.
+- Bài kiểm mới `base/r15.js` (18 mục), đã thử làm hỏng một chỗ và nó bắt được.
 
