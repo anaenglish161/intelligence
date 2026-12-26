@@ -19,18 +19,18 @@ Mỗi nơi một user riêng → thu hồi từng nơi bằng cách xoá Applica
 1. claude.ai → Settings → Connectors → **Add custom connector** → URL ở trên.
 2. Claude mở trang đăng nhập của derival.online → đăng nhập bằng tài khoản **admin hoặc giáo viên** → **Allow**.
 3. Token tự gia hạn (refresh 30 ngày). Ngắt toàn bộ: wp-admin → Mia → Cài đặt → "Disconnect all claude.ai connectors".
-Quyền của Claude = quyền của người bấm Allow (giáo viên chỉ thấy lớp mình).
+Quyền của Claude = quyền của người bấm Allow (giáo viên thấy mọi học viên, D-56).
 
 ## 3. Công cụ
 | Đọc | Ghi |
 |---|---|
-| `mia_list_classes`, `mia_list_students`, `mia_get_student`, `mia_list_attempts`, `mia_get_attempt`, `mia_class_overview`, `mia_weak_types`, `mia_inactive_students`, `mia_grading_queue`, `mia_list_items`, `mia_get_item` | `mia_save_review_draft`, `mia_save_report`, `mia_ingest_item`, `mia_publish_items`, `mia_upload_media`, `mia_create_student`, `mia_update_student` |
+| `mia_list_students`, `mia_get_student`, `mia_list_attempts`, `mia_get_attempt`, `mia_class_overview`, `mia_weak_types`, `mia_inactive_students`, `mia_grading_queue`, `mia_list_items`, `mia_get_item` | `mia_save_review_draft` (ngừng dùng, D-59), `mia_save_report`, `mia_ingest_item`, `mia_publish_items`, `mia_upload_media`, `mia_create_student`, `mia_update_student` |
 
 - Không có công cụ xoá. Mọi lệnh ghi có nhật ký (bảng `wp_mia_data_log`, cột method = `MCP`).
 - Mật khẩu trả về từ `mia_create_student` / `reset_password` chỉ đưa cho admin, không lưu đi đâu khác.
 - Hồ sơ học viên là dữ liệu cá nhân (họ tên, ngày sinh, giới tính): chỉ dùng cho việc dạy học.
 
 ## 4. Workflow liên quan
-- Chấm bài: `../grading/README.md`
+- Chấm bài: `../grading/README.md` (ngừng dùng, D-59)
 - Báo cáo học viên: `../reports/README.md`
 - Nhập đề: `../content-ingest/README.md`

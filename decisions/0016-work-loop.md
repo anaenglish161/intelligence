@@ -1,6 +1,6 @@
 # ADR 0016 — Luồng tư duy cho vá lỗi, phát triển, nâng cấp: skill `work-loop`
 
-- Trạng thái: **Đề xuất**, chờ chủ dự án duyệt (2026-12-26)
+- Trạng thái: Chấp nhận, chủ dự án cho gộp 2026-12-26 (D-61)
 - Liên quan: ADR 0014 (vòng chấm mù), ADR 0015, `memory/15`, `memory/17`, `workflows/bug-fix/`
 
 ## Bối cảnh
@@ -12,7 +12,7 @@ Bằng chứng từ dự án:
   6 là yêu cầu mới hoặc đổi chính sách, 1 không đủ thông tin.
 - **Có tiêu chí nhưng không có phép kiểm:** BRD-01 đòi quét 50 trang ra 0 chữ "YouPass"; `wordpress/tools/` chỉ kiểm hàm `Brand::clean`, không quét trang.
 - **Sửa một chỗ, sót chỗ cùng gốc:** bug #15 (`str_word_count` bỏ sót số) đã sửa cho Writing, nhưng phần Speaking của `class-ai-grader.php`
-  (dòng 994, 1020, 1133, 1245, bản `dbb8d07`) vẫn dùng hàm cũ. "I was born in 2008, so I am 18 years old." đếm 9 thay vì 11, dưới ngưỡng 10 từ nên không được chấm.
+  (dòng 994, 1020, 1133, 1245, bản `dbb8d07`) vẫn dùng hàm cũ. "I was born in 2008, so I am 18 years old." đếm 9 thay vì 11, dưới ngưỡng 10 từ nên không được chấm. Đã đếm lại bài thật: chưa học viên nào bị.
 - **Vòng chấm điểm lãi giảm nhanh:** D-54 đi 6,59 → 7,59 → 7,69 → 7,92 → 7,97, dao động giữa agent ±0,25.
 - **Tài liệu cũ không được sửa khi quyết định đổi:** `workflows/reports/README.md` còn gọi `mia_list_classes` đã bị gỡ (D-56).
 
@@ -36,6 +36,8 @@ Một agent mới đi thử ba việc theo bản nháp:
 - **Vá lỗi (giả định):** bước "grep mọi chỗ cùng gốc" lộ ra `class-reports.php` so ngày lọc thẳng với giờ UTC, nên báo cáo và export có thể xếp
   bài 00:00–06:59 giờ VN sang hôm trước. [XÁC MINH trong code, chưa thử trên production]
 - **Tính năng (tải PDF bài Writing):** bước "nghi" lộ ra xung đột với D-52 (học viên bị chặn in) trước khi viết dòng code nào.
+- **Đi tiếp bước "nghi" trên lỗi đó** lộ ra gốc lớn hơn: site chạy UTC, nên sửa riêng bộ lọc là vô ích và mọi hạn nộp lệch 7 tiếng (D-57). Bài học:
+  xem cấu hình và dữ liệu thật trước khi chốt cách sửa.
 - **Nhìn lại:** chưa đếm được lỗi lặp giữa hai đợt vì bảng bug thiếu cột Gốc và Lọt ở bước; đã thêm vào quy trình.
 Agent nêu 2 điểm nặng (trả `needinfo` quá sớm; phạm vi "chạm dữ liệu" quá rộng), đã sửa. Bản sửa cuối chưa có agent mới xem lại.
 

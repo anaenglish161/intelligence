@@ -10,7 +10,7 @@ Tóm tắt dưới đây để AI làm việc với repo `site` không cần đ�
 - **Độc lập hoàn toàn** với derival.online: không SSO, không đồng bộ, database riêng.
 - Repo `anaenglish161/site` chỉ chứa `wp-content/themes/mia-site-theme` + `wp-content/plugins/mia-site`.
   Push `main` = GitHub Actions deploy (SSH + rsync). Kiểm tra bản đang chạy: `/wp-content/plugins/mia-site/deploy.json`.
-- Không staging: `php -l` + kiểm thử local (`D:\2_MIA\w2local`, http://localhost:8082) rồi push thẳng `main` (D-W2-25).
+- Không staging: `php -l` + kiểm thử local (`D:\2_MIA\w2local`, http://localhost:8082) rồi **hỏi chủ dự án** trước khi push `main` (D-W2-25, D-58).
 - Giao diện tiếng Việt; chuỗi viết tiếng Anh + bản dịch `tools/vi.json`, chạy `python tools/i18n.py`.
 
 ## Quyết định chính (D-W2)

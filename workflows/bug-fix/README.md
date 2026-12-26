@@ -17,10 +17,10 @@ Khi chủ dự án yêu cầu trong một phiên Claude ("xử lý bug report", 
 1. **Lấy danh sách**: `python workflows/bug-fix/bugs.py list` (mặc định các bug `open`).
    Xem ảnh: `python workflows/bug-fix/bugs.py files <id>` (lưu vào `bugfiles/<id>/` — không commit thư mục này).
 2. **Hỏi chủ dự án mọi điểm chưa rõ trước khi sửa** (quy tắc dự án: không giả định, không bịa; chỉ làm khi rõ phạm vi).
-   Bug mô tả mơ hồ → đề xuất `needinfo`; yêu cầu đụng tới chính sách (quyền học viên, chấm điểm...) → hỏi.
+   Bug mô tả mơ hồ → tra code và dữ liệu thật trước (chỉ đọc); còn thiếu điều chỉ người báo biết thì đề xuất `needinfo`; yêu cầu đụng tới chính sách (quyền học viên, chấm điểm...) → hỏi.
 3. Theo bước 1–6 luồng **Vá lỗi** của `.claude/skills/work-loop/SKILL.md`: gom các report cùng gốc, sửa ở gốc, grep mọi chỗ cùng gốc.
    Sửa code ở repo liên quan, kiểm tra local (`_local`, launch `w1local`), `php -l`.
-4. Deploy (push `main` của `wordpress` = production) và kiểm tra `/wp-json/mia-core/v1/status` có đúng version/sha.
+4. **Hỏi chủ dự án** (D-58), được đồng ý thì deploy (push `main` của `wordpress` = production) và kiểm tra `/wp-json/mia-core/v1/status` có đúng version/sha.
 5. **Đánh dấu** — chỉ sau khi bước 4 xong:
    ```
    python workflows/bug-fix/bugs.py mark done 3,6,7 --version "0.19.0 abc1234" --note "Console hiển thị MIA Collect"
