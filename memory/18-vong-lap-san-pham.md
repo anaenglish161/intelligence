@@ -107,10 +107,15 @@ Artifact (riêng tư): vòng 3 `PshKYwFCm4BknBdXvJDPTY`, vòng 4 `SWAgm1CgFEnJPt
 - Một đề Writing ghi tối thiểu 151 từ (252 chỗ khác ghi 150): sửa dữ liệu lúc deploy, cần xin phép.
 
 ## Vòng 5 (2026-12-26)
-Artifact `4Ck3oZDmgSZ6JuqiJtx6ZU`. Điểm: đang chấm.
+Artifact `4Ck3oZDmgSZ6JuqiJtx6ZU`. Điểm (thấp nhất của 4 người, chấm TRƯỚC đợt sửa cuối):
+Bài của tôi 8,3; Làm bài 7,6; Writing 8,3; Speaking 7,8; Từ vựng 7,9; Tổng quan 7,9; Chấm bài 8,0; Giao bài 7,3; Báo cáo 7,8; Quản trị 7,2; hành trình 8,0. Không phiếu nào có lỗi nặng. **Chưa đạt mốc 9.**
 - **Góp ý chủ dự án về vòng 4: "mất chất claymorphism rất nhiều".** Đúng: 53 chỗ bị đổi sang bóng phẳng, cùng viền sáng, góc bo 30 và ô biểu tượng nổi. Đã trả lại hết (D-65 sửa). **Tin mà sai:** "đất sét có chọn lọc" nghĩa là làm phẳng phần còn lại; thật ra là phân bậc độ sâu. Bài học: đổi chất liệu nền thì đặt ảnh trước/sau cạnh nhau cho chủ dự án xem sớm; người chấm cho 8,0+ về "chất liệu" ở vòng 4 mà vẫn không bắt được việc này, vì họ không biết bản cũ.
 - Từ vựng (D-64): `class-vocab-practice.php`, bảng `mia_vocab` thêm cột `practice` (DB_VERSION 5). Từ lấy từ `new_vocabs` trong bài sửa của chính học viên. AI: một lượt gọi tạo câu cho cả nhóm từ còn thiếu câu, và chỉ gọi khi câu khác mẫu; tối đa 60 lượt mỗi giờ mỗi em. **Chưa chạy với AI thật.**
 - #27 gom Speaking theo `extra.topic` (dữ liệu có sẵn). #30 gợi ý phát triển ý: thêm trường `ideas` vào lượt gọi nâng cấp Writing, không thêm lượt gọi.
 - Chấm bài nhúng trang bài sửa (`?embed=1`).
 - Kiểm: 38 hành vi cũ, 13 từ vựng, 10 chấm bài và chủ đề đều đạt; ai-smoke 48/48; review-smoke 16/16.
 - Vẫn chờ chủ dự án: band bài dưới 26 câu (nay ghi ≈), nút Tải CSV khi quyền xuất dữ liệu tắt.
+- **Đợt sửa sau phiếu chấm vòng 5 (chưa chấm lại):** đổi Bài đọc / Câu hỏi nhớ chỗ; chạm ô trống mở danh sách đáp án; bằng chứng nằm trên khung giải thích, có nút câu kế; phóng to hình đề; hỏi lại trước khi rút ngắn giờ học; hộp giao đề ghi ai đã làm, ai đang có bài; dấu "chưa mở xem" và phím J/K ở Chấm bài; Báo cáo gọi là band trung bình, ghi n/4 kỹ năng; AL-05 tính theo số phần của đề (10 phút mỗi section, 20 phút mỗi passage); ô tích đất sét; cài đặt hỏi khi chưa lưu; câu chép sau khi xem mẫu không tính là tự viết đúng.
+- Kiểm: r4act 19, r4b 19, voc 14, r5 10, r5f 13 đều đạt; ai-smoke, review-smoke đạt; so 25 màn dashboard với bản cũ cho cả admin và giáo viên.
+- **Tin mà sai:** cảnh báo "làm qua loa" bắt oan vì đề lẻ mang giờ của cả đề (3600 giây cho 711 đề Listening một section, 7200 giây cho 194 đề Reading một passage trên production).
+- Còn lại: giờ làm của đề lẻ trên production; tên dạng câu lấy theo nguồn YouPass có thể sai (điền tóm tắt ghi là điền ghi chú); chữ kỹ thuật trong Cài đặt; chưa thử điện thoại thật, Safari, AI thật cho từ vựng.
