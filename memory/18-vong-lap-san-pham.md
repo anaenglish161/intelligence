@@ -221,7 +221,7 @@ Artifact `BzfVq3fCDsuGEu5j8CjGrp`. Lời nhắn hai chiều (`teacher_note`, th�
 - Máy thử: đổi symlink mã xong phải khởi động lại `php -S` (opcache giữ đường dẫn cũ, tệp tĩnh thành 302, làm khoá tài khoản vì vượt hạn mức).
 
 ### Vòng 2.2: việc đã quyết khi làm
-- Bài Reading/Listening làm dưới 1/5 thời gian thật và đúng dưới 40% thì **không tính vào trung bình**, vẫn hiện trong danh sách với nhãn "Làm qua loa" (`Reports::rushed()`). Chờ chủ dự án xác nhận.
+- Bài Reading/Listening làm dưới 1/5 thời gian thật và đúng dưới 40% thì **không tính vào trung bình**, vẫn hiện trong danh sách với nhãn "Làm qua loa" (`Reports::rushed()`). Đã chốt: D-73.
 - Giáo viên mở Reading/Listening ngay trong dashboard (khung nhúng, giữ thanh số câu).
 - Che trang khi rời cửa sổ chỉ áp ở trang có đề.
 
@@ -236,7 +236,14 @@ Artifact `BzfVq3fCDsuGEu5j8CjGrp`. Lời nhắn hai chiều (`teacher_note`, th�
 - **Bài học:** (1) `node --check` không bắt tên biến sai: luôn chạy eslint `no-undef` trước khi giao chấm; (2) mỗi bộ lọc phải có phép kiểm cho **kết quả rỗng** và cho tải lại ngay ở trạng thái đó; (3) phép kiểm in ra giá trị rỗng thì chưa tính là đạt; (4) điểm tuyệt đối trôi theo từng lượt người chấm, muốn chọn bản thì cho **so mù hai bản cạnh nhau**.
 
 ### So mù 1.6 với 2.3 đã sửa (chọn bản cuối loạt 2.x)
-Hai người chấm mới, không biết bản nào mới, thứ tự đảo nhau: học viên (điện thoại, máy tính bảng) và giáo viên (máy tính). **Cả hai chọn 2.3 ở cả 10/10 khu vực.** Hơn rõ: làm bài và kết quả, Tổng quan, Chấm bài, Giao bài; các phần khác hơn ít. Đề xuất: dùng 2.3, **chờ chủ dự án duyệt deploy**.
+Hai người chấm mới, không biết bản nào mới, thứ tự đảo nhau: học viên (điện thoại, máy tính bảng) và giáo viên (máy tính). **Cả hai chọn 2.3 ở cả 10/10 khu vực.** Hơn rõ: làm bài và kết quả, Tổng quan, Chấm bài, Giao bài; các phần khác hơn ít. Chủ dự án duyệt deploy 2.3.
 - Người so mù còn tìm ra: ô lọc ngày đòi dấu "/" mà bàn phím số không có; ô tìm đè bộ lọc ở 1180; "Bài kế" từ Listening/Reading văng khỏi dashboard. Đã sửa, có phép kiểm (r31, r32).
 - **Bài học:** cùng một bản, điểm tuyệt đối nói "không hơn", so cạnh nhau nói "hơn rõ". Từ nay mỗi vòng có thêm một lượt so mù với bản đang chạy.
 - Artifact 2.3: https://claude.ai/artifact/FJmUgzQL5brevbqGt1G9AA
+
+### Deploy 2.3 (2026-12-28, 0 giờ 20 giờ Việt Nam)
+- `wordpress` main `447c59b`, mia-core 0.21.0, Actions 52143683743 thành công. Không đổi cơ sở dữ liệu.
+- Trước deploy: chạy các truy vấn mới (chỉ đọc) trên MySQL thật, vì máy thử dùng SQLite.
+- Sau deploy: 14 tệp JS/CSS khớp repo; trang đăng nhập máy tính/điện thoại không lỗi; 7 API dashboard trả đủ (179 bài, 197 bài giao, 556 đề Reading, 30 Dictation); 0 tài khoản bị khoá. **Chưa kiểm** bằng tài khoản học viên thật.
+- Quay về 1.6: `git revert` các commit sau `d5684ce`.
+- **Còn lại:** Listening chưa có lời giải tiếng Việt; soạn đề vẫn là WordPress; bài bỏ trống quá nửa thì trang kết quả không hiện band nhưng danh sách vẫn hiện; báo lỗi #20.

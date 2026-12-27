@@ -81,6 +81,7 @@ Nguyên tắc: quyết định ở đây **không được thay đổi** khi tri
 | D-70 | Khối nổi chỉ ở chỗ bấm được | (2026-12-27, làm rõ D-65) Nút, thẻ bài, tab giữ khối dày mức C, có thể rõ hơn; khung chỉ chứa nội dung thì bóng nhẹ. Không làm phẳng. Duyệt bằng ảnh cạnh nhau. | Chốt |
 | D-71 | Tên hiện ra ngoài | (2026-12-27) Tab trình duyệt và thẻ xem trước link: **Mia English**, có ảnh và câu giới thiệu. | Chốt |
 | D-72 | Xưng hô | (2026-12-27) Gọi học viên là **"em" ở mọi nơi** (giao diện, thông báo, nhận xét AI). Với giáo viên và quản trị thì tránh xưng hô. | Chốt |
+| D-73 | Bài làm qua loa | (2026-12-28) Bài Reading/Listening **làm qua loa** (dưới 1/5 thời gian thật và đúng dưới 40%) không tính vào band trung bình, xu hướng và dạng câu yếu; vẫn hiện trong danh sách với nhãn. Duyệt cùng lệnh deploy bản 2.3 (câu hỏi duyệt nêu rõ cách tính này). Lúc deploy: 7/136 bài của học viên bị loại, cả 7 đúng 0 câu. | Chốt |
 
 ## B. Quyết định mới chốt qua phỏng vấn (2026-12-08)
 
