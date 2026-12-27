@@ -178,3 +178,9 @@ Artifact `BzfVq3fCDsuGEu5j8CjGrp`. Lời nhắn hai chiều (`teacher_note`, th�
 - Bản vá sau khi chấm **chưa được chấm lại** (chỉ qua bài kiểm tự động). Điểm thấp nhất 7,5 của 1.5 do câu chú thích "L Nghe, R Đọc…" dài ra làm trang Học viên trôi ngang trên điện thoại: đổi chữ cũng phải đo lại bề rộng.
 - Không phần nào đạt 9. Điểm đi ngang từ 1.2: mỗi vòng sửa hết lỗi cũ thì người chấm mới tìm ra lỗi nhỏ khác. Muốn lên tiếp nên thử với học viên thật thay vì thêm vòng chấm bằng AI.
 - Chờ duyệt deploy: nhánh `claude/practical-fermi-7vvsjy` của `wordpress` (và `design`).
+
+## Vòng 1.6 (2026-12-27, bản cuối trước khi lên site)
+- **Góp ý chủ dự án: khung chọn kỹ năng nhảy khi đổi tab.** Hai nguyên nhân: thanh cuộn của trang hiện/ẩn (lệch 5–10px) và thanh cuộn riêng của cột trái (hẹp 10px). 24 người chấm trước không ai nêu, vì trình duyệt thử giấu thanh cuộn (`--hide-scrollbars` là mặc định của Playwright). Từ nay đo bằng `ignoreDefaultArgs: ['--hide-scrollbars']`; bài kiểm `base/rail.js`, `base/still.js`.
+- Quy tắc: `html { scrollbar-gutter: stable }`; hộp thoại có tab neo mép trên; trên điện thoại bộ lọc nằm dưới ô tìm, không đẩy ô tìm.
+- Hạn nộp gõ dạng `dd/mm/yyyy hh:mm` kể cả trình duyệt tiếng Anh; hạn vô nghĩa (32/13) bị từ chối thay vì tự lăn sang tháng khác.
+- Đếm request để khoá tài khoản bỏ qua `me/`, `notifications`, `vocab` (dữ liệu của chính em, không có đề).
