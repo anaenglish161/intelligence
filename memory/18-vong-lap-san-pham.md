@@ -197,3 +197,17 @@ Artifact `BzfVq3fCDsuGEu5j8CjGrp`. Lời nhắn hai chiều (`teacher_note`, th�
 - Kiểm sau deploy: trang đăng nhập (máy tính, điện thoại) không lỗi; API dashboard trả đủ; 5 tệp JS/CSS khớp repo. **Chưa kiểm** bằng tài khoản học viên thật trên site.
 - Báo lỗi #17–#19, #21–#34 đánh dấu xong; #20 để mở.
 - Quay về bản cũ: `git revert` về `dbb8d07`; KHÔNG đổi lại múi giờ nếu chỉ lùi code (hạn đã đúng giờ Việt Nam).
+
+## Loạt 2.x (từ 2026-12-27): hết vẻ "AI làm"
+
+**Nguồn:** video "17 Design Polish Tips to Give Claude" (đã xem hình, chép lời), các danh sách dấu hiệu AI slop (supercharge.design, yage.ai, Kosta Canatselis).
+**Bài toán viết lại:** điểm 1.x đi ngang quanh 8 vì vá từng lỗi. Đo 72 màn cho thấy Mia đạt phần lớn 17 mẹo; vẻ lắp ghép đến từ **quá nhiều kiểu cùng lúc** (37 kiểu chữ, khung chứa nổi hơn cả nút) và chữ thừa.
+**Bằng chứng ngược:** danh sách cấm chỉ đẩy sang mặc định kế tiếp và chỉ sửa triệu chứng; khuôn quen (vị trí menu, bảng, form) có lợi cho người dùng. Nên: giữ khuôn quen, chỉ bỏ thứ không có lý do, dồn sức cho dấu ấn thật (gạch đỏ → tô xanh trong bài sửa).
+**Đã chốt:** D-69 đến D-72.
+
+**Bộ luật thêm:**
+- Chữ: 14 16 18 20 28 40 56 px, đậm 400/600/700. Không dưới 14 ngoài chỗ rất chật trên điện thoại.
+- Bóng: bấm được thì nổi (`--mia-shadow-clay*`), chỉ chứa nội dung thì `--mia-card-shadow` (clay-panel).
+- Không câu mô tả nhắc lại tab hay tiêu đề ngay cạnh. Chỗ trống dùng một dòng chữ, không biểu tượng ngôi sao, không emoji.
+- Chữ trong bảng thẳng mép với tiêu đề khung; dải nền tràn ra hai bên.
+- Ảnh hay câu dùng ở nơi công khai: tự đặt, không trích bài học viên.

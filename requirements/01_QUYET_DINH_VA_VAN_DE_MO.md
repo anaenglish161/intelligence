@@ -77,6 +77,10 @@ Nguyên tắc: quyết định ở đây **không được thay đổi** khi tri
 | D-66 | Trang đầu học viên | (2026-12-26) Giá trị số một: **mở ra biết hôm nay làm gì**. Trang /assigned/ xếp việc theo thứ tự (trễ hoặc sắp hạn → bài sửa mới → từ cần ôn → bài gần hạn nhất), có vạch tiến độ trong ngày. Điện thoại và máy tính bảng dùng **thanh 4 mục ở đáy** (Bài tập, Kết quả, Từ vựng, Thêm). Khu học viên được đổi bố cục mạnh; dashboard giữ khung và mọi chức năng (D-63). | Chốt |
 | D-67 | Tên đề và quyền CSV | (2026-12-26) Khi hiển thị bỏ cụm "MIA Collect –" đầu tên đề (dữ liệu giữ nguyên). Nút Tải CSV ở Báo cáo chỉ hiện với quyền Xuất dữ liệu. **Giữ nguyên** band ước lượng của bài dưới 26 câu ở phía giáo viên và giờ làm của đề lẻ (chủ dự án không chọn đổi). Lên site thật khi xong cả loạt vòng 1.x, vẫn hỏi trước (D-58). | Chốt |
 | D-68 | Lên site bản 1.6 | (2026-12-27, bổ sung D-57) Múi giờ: **bài còn hạn và chưa làm giữ hạn học viên đang nhìn thấy** (lúc hỏi là 18 bài của 5 em, 29/12 khoảng 19:32); mọi hạn khác lùi 7 giờ như D-57. 6 lượt làm đề 3984 (#55, 58, 59, 92, 94, 99) **giữ nguyên điểm**. Đề Writing ghi tối thiểu 151 từ **sửa thành 150**. Đưa lên ngay sau khi chủ dự án duyệt artifact 1.6, khi không có em nào đang làm bài, sao lưu trước. **Đã deploy 2026-12-27 (mia-core 0.20.0, `d5684ce`).** | Chốt |
+| D-69 | Loạt 2.x: hết vẻ "AI làm" | (2026-12-27, từ video "17 Design Polish Tips") Hướng **bớt và thống nhất**: ít kiểu chữ, ít kiểu bóng, bỏ phần thừa, nổi dấu ấn riêng của Mia. Không đổi diện mạo mạnh. 3 vòng (2.1–2.3). | Chốt |
+| D-70 | Khối nổi chỉ ở chỗ bấm được | (2026-12-27, làm rõ D-65) Nút, thẻ bài, tab giữ khối dày mức C, có thể rõ hơn; khung chỉ chứa nội dung thì bóng nhẹ. Không làm phẳng. Duyệt bằng ảnh cạnh nhau. | Chốt |
+| D-71 | Tên hiện ra ngoài | (2026-12-27) Tab trình duyệt và thẻ xem trước link: **Mia English**, có ảnh và câu giới thiệu. | Chốt |
+| D-72 | Xưng hô | (2026-12-27) Gọi học viên là **"em" ở mọi nơi** (giao diện, thông báo, nhận xét AI). Với giáo viên và quản trị thì tránh xưng hô. | Chốt |
 
 ## B. Quyết định mới chốt qua phỏng vấn (2026-12-08)
 
