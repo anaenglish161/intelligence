@@ -184,3 +184,7 @@ Artifact `BzfVq3fCDsuGEu5j8CjGrp`. Lời nhắn hai chiều (`teacher_note`, th�
 - Quy tắc: `html { scrollbar-gutter: stable }`; hộp thoại có tab neo mép trên; trên điện thoại bộ lọc nằm dưới ô tìm, không đẩy ô tìm.
 - Hạn nộp gõ dạng `dd/mm/yyyy hh:mm` kể cả trình duyệt tiếng Anh; hạn vô nghĩa (32/13) bị từ chối thay vì tự lăn sang tháng khác.
 - Đếm request để khoá tài khoản bỏ qua `me/`, `notifications`, `vocab` (dữ liệu của chính em, không có đề).
+- Điểm 1.6 (thấp nhất của 4 người, chấm TRƯỚC khi vá lần cuối): Bài của tôi 8,2; Làm bài 7,9; Writing 8,4; Speaking 8,2; Từ vựng 8,1; Tổng quan 7,9; Chấm bài 7,6; Giao bài 7,9; Báo cáo 8,2; Quản trị 8,0; hành trình 8,1. Không lỗi nặng; cả 4 người xác nhận khung chính đứng yên.
+- **Giờ Việt Nam ở mọi máy:** trước đó hạn hiện theo múi giờ của máy nhưng lưu theo giờ Việt Nam, nên máy để giờ Mỹ chỉ mở "Đổi hạn" rồi xác nhận là lệch hạn thật. JS dùng `M.vn()` / `M.fromVn()` (UTC+7 cố định). Bài kiểm `base/r24.js` chạy với `America/Los_Angeles`.
+- Bảng có cột cố định: `M.table( { still: true } )` + `width`. Khung chỉ giữ chiều cao khi đang cuộn, không để khoảng trống.
+- mia-core lên 0.20.0. Chờ chủ dự án duyệt artifact 1.6 rồi deploy theo D-68.
