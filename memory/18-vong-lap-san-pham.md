@@ -224,3 +224,13 @@ Artifact `BzfVq3fCDsuGEu5j8CjGrp`. Lời nhắn hai chiều (`teacher_note`, th�
 - Bài Reading/Listening làm dưới 1/5 thời gian thật và đúng dưới 40% thì **không tính vào trung bình**, vẫn hiện trong danh sách với nhãn "Làm qua loa" (`Reports::rushed()`). Chờ chủ dự án xác nhận.
 - Giáo viên mở Reading/Listening ngay trong dashboard (khung nhúng, giữ thanh số câu).
 - Che trang khi rời cửa sổ chỉ áp ở trang có đề.
+
+### Vòng 2.2 (artifact https://claude.ai/artifact/HcFeKb4qC1sh5U1Pui4oqS)
+Điểm thấp nhất của 4 người: 8,0 7,8 8,3 8,0 7,6 8,1 8,0 7,9 8,2 7,7, hành trình 8,0. Không lỗi nặng, chưa vượt 1.6.
+
+### Vòng 2.3
+Điểm thấp nhất của 4 người, chấm TRƯỚC khi sửa lỗi: 8,2 8,2 8,2 8,2 8,2 7,9 8,2 **6,3** 8,3 8,0, hành trình 7,4.
+- Lỗi nặng tự gây: `tests.js` dùng `fq` ngoài phạm vi, nên kết quả lọc rỗng làm thẻ đề cũ nằm nguyên và vẫn giao được; tải lại thì hỏng trang. 3/4 người chấm gặp. Đã sửa.
+- Vòng sửa tự gây thêm một lỗi (`const esc` che hàm `esc`), bộ kiểm bắt được trước khi ra ngoài.
+- Được: một cách đếm việc trong ngày; Theo dõi "Theo đề"; ô điền khi xem lại chảy như câu văn; phím Tab ở trong hộp thoại; nút Aa trên dashboard; ngày sinh sai bị từ chối; ghi chú nháp không mất.
+- **Bài học:** (1) `node --check` không bắt tên biến sai: luôn chạy eslint `no-undef` trước khi giao chấm; (2) mỗi bộ lọc phải có phép kiểm cho **kết quả rỗng** và cho tải lại ngay ở trạng thái đó; (3) phép kiểm in ra giá trị rỗng thì chưa tính là đạt; (4) điểm tuyệt đối trôi theo từng lượt người chấm, muốn chọn bản thì cho **so mù hai bản cạnh nhau**.
