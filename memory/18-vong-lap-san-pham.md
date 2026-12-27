@@ -211,3 +211,16 @@ Artifact `BzfVq3fCDsuGEu5j8CjGrp`. Lời nhắn hai chiều (`teacher_note`, th�
 - Không câu mô tả nhắc lại tab hay tiêu đề ngay cạnh. Chỗ trống dùng một dòng chữ, không biểu tượng ngôi sao, không emoji.
 - Chữ trong bảng thẳng mép với tiêu đề khung; dải nền tràn ra hai bên.
 - Ảnh hay câu dùng ở nơi công khai: tự đặt, không trích bài học viên.
+
+### Vòng 2.1 (artifact https://claude.ai/artifact/6ERX4F66XekoDCAvR792yr)
+Điểm thấp nhất của 4 người. Mốc 2.0 (bản 1.6): 8,3 8,4 8,2 8,2 8,3 8,1 7,6 8,0 8,2 8,0, hành trình 8,2. Vòng 2.1: 8,2 7,6 8,2 8,2 7,8 7,8 7,9 7,7 8,3 7,2, hành trình 8,1. **Không lên.**
+- Được: khuôn danh sách chung, xưng "em", bài sửa trên máy tính bảng, nhắc câu hỏi chờ trả lời.
+- Tự gây: nút Báo lỗi có chữ đè ô câu 21; chữ "tài khoản này" dài hơn "bạn" làm vỡ cột email; gộp cỡ chữ làm mất luật `data-size="l"`.
+- **Bài học:** (1) thêm chữ vào nút đặt `position: fixed` thì phải đo phần tử nằm trên cùng ở mọi kỹ năng, không chỉ kỹ năng đang xem; (2) đổi một chuỗi dịch thì tìm mọi chỗ dùng và mở ảnh 390; (3) gỡ một thuộc tính trạng thái thì grep CSS dựa vào nó.
+- Lỗi có sẵn trên site thật: lọc ngày 31/13 làm máy chủ trả 500 (`DateTimeImmutable` ném lỗi). Sửa bằng `Practice::is_day()`.
+- Máy thử: đổi symlink mã xong phải khởi động lại `php -S` (opcache giữ đường dẫn cũ, tệp tĩnh thành 302, làm khoá tài khoản vì vượt hạn mức).
+
+### Vòng 2.2: việc đã quyết khi làm
+- Bài Reading/Listening làm dưới 1/5 thời gian thật và đúng dưới 40% thì **không tính vào trung bình**, vẫn hiện trong danh sách với nhãn "Làm qua loa" (`Reports::rushed()`). Chờ chủ dự án xác nhận.
+- Giáo viên mở Reading/Listening ngay trong dashboard (khung nhúng, giữ thanh số câu).
+- Che trang khi rời cửa sổ chỉ áp ở trang có đề.
