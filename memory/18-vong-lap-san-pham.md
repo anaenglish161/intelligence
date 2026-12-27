@@ -234,3 +234,9 @@ Artifact `BzfVq3fCDsuGEu5j8CjGrp`. Lời nhắn hai chiều (`teacher_note`, th�
 - Vòng sửa tự gây thêm một lỗi (`const esc` che hàm `esc`), bộ kiểm bắt được trước khi ra ngoài.
 - Được: một cách đếm việc trong ngày; Theo dõi "Theo đề"; ô điền khi xem lại chảy như câu văn; phím Tab ở trong hộp thoại; nút Aa trên dashboard; ngày sinh sai bị từ chối; ghi chú nháp không mất.
 - **Bài học:** (1) `node --check` không bắt tên biến sai: luôn chạy eslint `no-undef` trước khi giao chấm; (2) mỗi bộ lọc phải có phép kiểm cho **kết quả rỗng** và cho tải lại ngay ở trạng thái đó; (3) phép kiểm in ra giá trị rỗng thì chưa tính là đạt; (4) điểm tuyệt đối trôi theo từng lượt người chấm, muốn chọn bản thì cho **so mù hai bản cạnh nhau**.
+
+### So mù 1.6 với 2.3 đã sửa (chọn bản cuối loạt 2.x)
+Hai người chấm mới, không biết bản nào mới, thứ tự đảo nhau: học viên (điện thoại, máy tính bảng) và giáo viên (máy tính). **Cả hai chọn 2.3 ở cả 10/10 khu vực.** Hơn rõ: làm bài và kết quả, Tổng quan, Chấm bài, Giao bài; các phần khác hơn ít. Đề xuất: dùng 2.3, **chờ chủ dự án duyệt deploy**.
+- Người so mù còn tìm ra: ô lọc ngày đòi dấu "/" mà bàn phím số không có; ô tìm đè bộ lọc ở 1180; "Bài kế" từ Listening/Reading văng khỏi dashboard. Đã sửa, có phép kiểm (r31, r32).
+- **Bài học:** cùng một bản, điểm tuyệt đối nói "không hơn", so cạnh nhau nói "hơn rõ". Từ nay mỗi vòng có thêm một lượt so mù với bản đang chạy.
+- Artifact 2.3: https://claude.ai/artifact/FJmUgzQL5brevbqGt1G9AA
