@@ -29,3 +29,4 @@
 - [ ] Sổ từ vựng, tra từ, đề full mock test, thống kê nâng cao (Dictation/Shadowing: xong ở đợt 11)
 - [ ] Lỗi site tìm thấy 2026-12-26 (múi giờ UTC làm lệch hạn nộp, lọc ngày, đếm từ Speaking, script BRD-01): phiếu `memory/19-phieu-loi-site-2026-12-26.md`, giao phiên nâng sản phẩm
 - [ ] `work-loop`: xét lại sau 3 đợt bug report (ADR 0016)
+- [x] Bản 1.6 (loạt vòng 1.1–1.6: bài sửa, trang Hôm nay, từ vựng viết câu, clay mức C, múi giờ Việt Nam): mia-core 0.20.0, deploy 2026-12-27 (`memory/18-vong-lap-san-pham.md`)
