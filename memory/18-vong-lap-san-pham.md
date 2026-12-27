@@ -163,3 +163,18 @@ Artifact `BzfVq3fCDsuGEu5j8CjGrp`. Lời nhắn hai chiều (`teacher_note`, th�
 - Thẻ "Dạng câu còn yếu" trống trên máy thử là do bài nạp mẫu thiếu `attempt_answers`; production có 151/153 bài đủ (đã truy vấn).
 - Giữ xưng "em" trong nhận xét của AI theo `06-plan-ai-grading-security.md`, dù người chấm nêu lệch với "bạn" trên giao diện.
 - Bài kiểm mới: `base/r18.js` (14), `base/r19.js` (10).
+- Điểm 1.5 (thấp nhất của 4 người): Bài của tôi 8,4; Làm bài 7,9; Writing 8,3; Speaking 8,2; Từ vựng 7,9; Tổng quan 7,5; Chấm bài 8,2; Giao bài 8,0; Báo cáo 8,1; Quản trị 7,8; hành trình 8,1. Không lỗi nặng.
+
+## Kết loạt 1.x (2026-12-27)
+| Vòng | TB điểm thấp nhất | TB cả 4 phiếu | Lỗi vừa |
+|---|---|---|---|
+| 1.1 | 7,82 | 8,03 | 29 |
+| 1.2 | 7,99 | 8,19 | 22 |
+| 1.3 | 7,91 | 8,11 | 24 |
+| 1.4 | 7,99 | 8,25 | 17 |
+| 1.5 | 8,04 | 8,21 | 14 |
+
+- **Chọn 1.5 kèm bản vá.** Trung bình thấp nhất cao nhất loạt, ít lỗi vừa nhất, và giữ mọi sửa chữa của các vòng trước. Riêng TB cả 4 phiếu thì 1.4 nhỉnh hơn 0,04, nằm trong mức dao động giữa các nhóm người chấm.
+- Bản vá sau khi chấm **chưa được chấm lại** (chỉ qua bài kiểm tự động). Điểm thấp nhất 7,5 của 1.5 do câu chú thích "L Nghe, R Đọc…" dài ra làm trang Học viên trôi ngang trên điện thoại: đổi chữ cũng phải đo lại bề rộng.
+- Không phần nào đạt 9. Điểm đi ngang từ 1.2: mỗi vòng sửa hết lỗi cũ thì người chấm mới tìm ra lỗi nhỏ khác. Muốn lên tiếp nên thử với học viên thật thay vì thêm vòng chấm bằng AI.
+- Chờ duyệt deploy: nhánh `claude/practical-fermi-7vvsjy` của `wordpress` (và `design`).
