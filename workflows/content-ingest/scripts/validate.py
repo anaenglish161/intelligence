@@ -7,7 +7,7 @@ from pathlib import Path
 
 INTERACTIONS = {"choice", "multi_choice", "select", "gap", "essay", "speech", "dictation", "shadow"}
 AUTO = {"choice", "multi_choice", "select", "gap"}
-SKILLS = {"reading", "listening", "writing", "speaking", "dictation", "shadowing"}
+SKILLS = {"reading", "listening", "writing", "speaking", "dictation", "shadowing", "vocabulary", "grammar"}
 BLOCKS = {"html", "passage", "audio", "image", "video"}
 
 
@@ -68,7 +68,7 @@ def validate_envelope(e):
     if not str(e.get("title", "")).strip():
         err.append("title is required")
     if e.get("skill") not in SKILLS:
-        err.append("skill must be reading|listening|writing|speaking|dictation|shadowing")
+        err.append("skill must be reading|listening|writing|speaking|dictation|shadowing|vocabulary|grammar")
     return err + validate_content(e.get("content"))
 
 

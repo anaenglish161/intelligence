@@ -29,3 +29,5 @@
 - [ ] Sổ từ vựng, tra từ, đề full mock test, thống kê nâng cao (Dictation/Shadowing: xong ở đợt 11)
 - [ ] Lỗi site tìm thấy 2026-12-26 (múi giờ UTC làm lệch hạn nộp, lọc ngày, đếm từ Speaking, script BRD-01): phiếu `memory/19-phieu-loi-site-2026-12-26.md`, giao phiên nâng sản phẩm
 - [ ] `work-loop`: xét lại sau 3 đợt bug report (ADR 0016)
+- [x] Edmicro: bộ chuyển đổi, lớp chỉ hiện khi được giao, lọc nguồn, kỹ năng Từ vựng/Ngữ pháp (D-62, mia-core 0.22.0, `memory/20-edmicro-nguon-thu-hai.md`)
+- [ ] Edmicro: nạp Cambridge 21 (Nháp) sau khi chủ dự án xác nhận giấy phép Cambridge và dung lượng Hostinger; Flashcard làm riêng

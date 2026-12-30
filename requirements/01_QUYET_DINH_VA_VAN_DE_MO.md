@@ -70,6 +70,7 @@ Nguyên tắc: quyết định ở đây **không được thay đổi** khi tri
 | D-59 | Workflow Claude chấm nháp | (2026-12-26, hệ quả D-56) `workflows/grading` **ngừng dùng**; giữ rubric để tham khảo. | Chốt |
 | D-60 | Màu focus | (2026-12-26, thay REQUIREMENT_01 §16) Viền focus **giữ navy**; xanh da trời không đạt tương phản 3:1. | Chốt |
 | D-61 | Quy trình làm việc của Claude | (2026-12-26) Áp dụng skill **`work-loop`** cho vá lỗi, phát triển, nâng cấp (ADR 0016). **Tự áp dụng, chủ dự án không phải nhắc**: môi trường cloud "MIA WEBSITE" cài lời nhắc vào mỗi yêu cầu (`.claude/hooks/`). | Chốt |
+| D-62 | Nguồn đề Edmicro | (2026-12-30) Giấy phép gồm đăng lại (chủ dự án chốt). Học viên **chỉ thấy đề Edmicro khi được giao**, kể cả khi tắt chế độ giao bài. Đề nhập luôn là Nháp. Thêm kỹ năng Từ vựng, Ngữ pháp (không band). Tính năng mới duy nhất: Flashcard, làm riêng. **Còn mở:** giấy phép có gồm sách và audio Cambridge không. | Chốt |
 
 ## B. Quyết định mới chốt qua phỏng vấn (2026-12-08)
 

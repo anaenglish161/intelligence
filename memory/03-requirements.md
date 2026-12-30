@@ -63,6 +63,7 @@
 ## Chốt thêm (2026-12-03, nhóm 5: nhân rộng — học viên, nhập liệu, MCP)
 Nguồn và phạm vi
 - Nguồn YouPass: **đã có giấy phép** (2026-12-03). Lấy trực tiếp từ API YouPass hoặc trình duyệt đã đăng nhập; dữ liệu cào trên ổ D chỉ để thử, không thuộc luồng vận hành.
+- Nguồn Edmicro: **giấy phép gồm đăng lại** (chủ dự án chốt, 2026-12-30, D-62). Sách và audio Cambridge: chưa xác nhận riêng.
 - Đợt đầu chỉ làm giao diện **IELTS**. Database thiết kế chung cho mọi chương trình (Starters/Movers/Flyers, KET/PET, tiếng Trung HSK/YCT…).
 - Loại nội dung: chỉ đề luyện thi như YouPass; bài học, video, flashcard, bài tập giao về làm sau.
 - Đổi CPT `mia_test` → **`mia_item`**, thêm phân loại Chương trình / Cấp độ / Ngôn ngữ đích (URL `/tests/`, `/test/...` giữ nguyên).

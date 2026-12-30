@@ -22,7 +22,7 @@ Mô hình dữ liệu: repo `design`, `docs/architecture/data-model.md` (schema 
 | Trường | Quy tắc |
 |---|---|
 | `source` | `<nguồn>:<mã>`, chỉ `a-z0-9_-` trước dấu `:`. Giữ **cố định** cho cùng một đề, để lần sau cập nhật đúng đề đó |
-| `skill` | `reading` / `listening` / `writing` / `speaking` |
+| `skill` | `reading` / `listening` / `writing` / `speaking` / `vocabulary` / `grammar` (hai kỹ năng cuối: điểm thô, không band) |
 | `program` | slug trong taxonomy `mia_program`: `academic`, `general` (thêm chương trình mới trong wp-admin trước) |
 | `kind` | `practice` (từng phần) hoặc `full` (mock test) |
 | `task` | Writing `1`/`2`, Speaking `1`/`2`/`3` (dùng cho bộ lọc Task/Part) |
@@ -54,6 +54,7 @@ có N phần tử, chiếm N số câu), `select` (chọn từ `group.options`: 
 | Excel / Google Sheets mẫu | Giáo viên soạn hàng loạt | `adapters/sheet.md`, `templates/sheet-template.csv`, `scripts/sheet_to_items.py` |
 | YouPass (API, có giấy phép) | Vận hành: `adapters/youpass/sync.py`, skill `content-sync` | `adapters/youpass.md` |
 | YouPass Dictation + Shadowing (có giấy phép) | Bài nghe – chép, nói đuổi (skill `dictation`/`shadowing`); tab YouPass đã đăng nhập + MCP `mia_raw_ticket` / `mia_import_drills` | `adapters/youpass-drills.md` |
+| Edmicro (có giấy phép, dữ liệu trên máy chủ dự án) | Nguồn thứ hai; học viên chỉ thấy khi được giao (D-62) | `adapters/edmicro.md` |
 
 ## 4. Không làm
 - Không xuất bản thay admin. Không xoá đề (xoá trong wp-admin).
