@@ -6,19 +6,48 @@ Without --send it only checks the envelopes and the files and prints what would 
 /ingest/media (the server returns the existing one when it already has the same bytes), its mia-file: address in the test
 is replaced by the site's, then the test goes to /ingest. Addresses already received are kept in
 <edmicro-folder>/export/_media-<host>.json, so a run that stopped can be started again.
-A site older than mia-core 0.22.0 is refused: it has no assigned-only rule, so students would see these tests (D-62).
+Files are sent in 2 MB pieces: the host refuses large requests. A site older than mia-core 0.22.2 is refused (no pieces; before
+0.22.0 also no assigned-only rule, so students would see these tests, D-62).
 Auth: see scripts/ingest.py. Never print or save the credentials.
 """
-import argparse, base64, json, re, sys
+import argparse, base64, hashlib, json, re, sys, time
 from pathlib import Path
+from urllib.error import URLError
 from urllib.parse import urlsplit
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[2] / "scripts"))
 from ingest import post  # noqa: E402
 from validate import validate_envelope  # noqa: E402
 
-MIN = (0, 22, 0)
+MIN = (0, 22, 2)
+PIECE = 2_000_000
 REF = re.compile(r"mia-file:((?:media|img)/[\w.-]+)")
+
+
+def send(site, path, body):
+    """post() with a few retries when the connection drops."""
+    for wait in (3, 15, 60, None):
+        try:
+            res = post(site, path, body)
+            if res.get("error") not in (429, 500, 502, 503, 504) or wait is None:
+                return res
+        except (URLError, OSError) as e:
+            if wait is None:
+                return {"error": str(e)}
+        time.sleep(wait)
+
+
+def upload(site, path):
+    data = path.read_bytes()
+    sha, parts = hashlib.sha1(data).hexdigest(), -(-len(data) // PIECE)
+    for tries in range(3):
+        for i in range(parts):
+            res = send(site, "ingest/media", {"filename": "edmicro-" + path.name, "upload": sha, "part": i + 1, "parts": parts, "base64": base64.b64encode(data[i * PIECE:(i + 1) * PIECE]).decode()})
+            if "error" in res:
+                break
+        if res.get("url"):
+            break
+    return res
 
 
 def main():
@@ -53,7 +82,7 @@ def main():
 
     version = str(post(a.site, "status", method="GET").get("version", ""))
     if tuple(int(x) for x in re.findall(r"\d+", version)[:3]) < MIN:
-        sys.exit(f"{a.site} runs mia-core {version or '?'}: 0.22.0 or newer is needed (assigned-only rule).")
+        sys.exit(f"{a.site} runs mia-core {version or '?'}: 0.22.2 or newer is needed.")
     cache = a.root / "export" / f"_media-{urlsplit(a.site).netloc.replace(':', '-')}.json"
     urls = json.loads(cache.read_text("utf-8")) if cache.exists() else {}
     count = {}
@@ -61,7 +90,7 @@ def main():
         blob, res = json.dumps(env["content"], ensure_ascii=False), None
         for ref in dict.fromkeys(REF.findall(blob)):
             if ref not in urls:
-                res = post(a.site, "ingest/media", {"filename": "edmicro-" + Path(ref).name, "base64": base64.b64encode(media[ref].read_bytes()).decode()})
+                res = upload(a.site, media[ref])
                 if not res.get("url"):
                     break
                 urls[ref] = res["url"]
@@ -69,7 +98,7 @@ def main():
             res = None
         if res is None:
             content = json.loads(REF.sub(lambda m: urls[m.group(1)], blob))
-            res = post(a.site, "ingest", {**{k: v for k, v in env.items() if k != "files"}, "content": content, "publish": False})
+            res = send(a.site, "ingest", {**{k: v for k, v in env.items() if k != "files"}, "content": content, "publish": False})
         k = res.get("result", "failed")
         count[k] = count.get(k, 0) + 1
         print(f"{k:9} {env['source']} " + (f"item {res['item_id']} [{res['status']}]" if "result" in res else json.dumps(res, ensure_ascii=False)[:300]), flush=True)
