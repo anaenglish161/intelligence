@@ -657,6 +657,7 @@ def content_title(trees):
 
 
 TITLES = json.loads((Path(__file__).parent / "titles.json").read_text(encoding="utf-8"))  # parts the source left untitled
+ANSWERS = json.loads((Path(__file__).parent / "answers.json").read_text(encoding="utf-8"))  # wrong keys in the source, checked against the passage
 
 
 def title_of(row, trees):
@@ -731,6 +732,9 @@ def convert(root, media, row):
         g["title"] = f"Questions {ns[0]}-{end}" if end > ns[0] else f"Question {ns[0]}"
     label = {"reading": "Passage", "listening": "Part"}.get(skill, "Part")
     env["content"] = {"schema_version": 2, "sections": [{"key": "p1", "title": re.sub(r"^\[[^\]]*\] - ", "", env["title"]) or f"{label} {env['part'] or 1}", "blocks": blocks, "groups": p.groups}], "extra": {"course": row["course"]}}
+    for g in p.groups:
+        for q in g["questions"]:
+            q["answer"] = ANSWERS.get(src, {}).get(str(q["number"]), q.get("answer"))
     env["files"] = sorted(p.used)
     return [env]
 

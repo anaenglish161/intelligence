@@ -8,10 +8,13 @@ Quyết định: D-62. Cách chạy: `workflows/content-ingest/adapters/edmicro.
   kỹ năng Từ vựng, Ngữ pháp (điểm thô, không band); bài không có đoạn đọc hiện một cột.
 - Kiểm: `tools/source-smoke.php` (81 mục, chế độ giao bài bật và tắt, có gọi trang thật qua HTTP).
 
+- mia-core 0.22.1: nhãn YP / ED (D-63). 0.22.2: nhận file theo từng mẩu.
+- **Đã nạp và xuất bản 5.387 đề, 1.235 file (3,39 GB)** theo yêu cầu của chủ dự án (2026-12-30): Speaking 2.199, Reading 867, Listening 729, Ngữ pháp 614, Từ vựng 572, Writing 406. Đối chiếu đủ đề, đủ file; 4.915 đề YouPass không đổi.
+
 ## Chưa làm
-- **Chưa nạp đề Edmicro nào lên production.** Chờ chủ dự án: giấy phép có gồm sách và audio Cambridge không; gói Hostinger còn bao nhiêu chỗ (nạp hết cần thêm khoảng 3,9 GB).
 - Flashcard: việc riêng, cần mockup cho chủ dự án xem trước.
-- Upload audio base64 (khoảng 12 MB/file) mới thử trên site máy, chưa thử giới hạn của Hostinger.
+- Chưa xem bằng tài khoản học viên thật trên production (đã kiểm trên site máy; người chưa đăng nhập bị chặn trên production).
+- Chưa đọc được dung lượng còn lại của gói Hostinger; site tăng thêm khoảng 3,4 GB.
 
 ## Bài học
 - WordPress nhớ kết quả danh sách theo câu SQL. Điều kiện phụ thuộc bảng riêng (bài giao) phải ghi **giá trị** vào câu SQL, nếu dùng truy vấn con thì vừa giao bài xong danh sách vẫn cũ.
